@@ -1,3 +1,4 @@
+import VoiceDetector from './components/VoiceDetector';
 import { useState } from 'react';
 import { Activity, Mic, Calendar, History, LogOut } from 'lucide-react';
 import AuthForm from './components/AuthForm';
@@ -8,6 +9,7 @@ export default function App() {
     return saved ? JSON.parse(saved) : null;
   });
   const [activeTab, setActiveTab] = useState('check');
+  const [voiceMetrics, setVoiceMetrics] = useState(null);
 
   const handleLogout = () => {
     localStorage.removeItem('thyropulse_token');
@@ -68,10 +70,13 @@ export default function App() {
       {/* Main Content Area */}
       <main className="max-w-5xl mx-auto px-4 py-8">
         {activeTab === 'check' && (
-          <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 text-center text-slate-400">
-            Voice & Camera Detector coming up next!
-          </div>
-        )}
+  <div className="space-y-6">
+    <VoiceDetector
+      voiceMetrics={voiceMetrics}
+      onVoiceComplete={setVoiceMetrics}
+    />
+  </div>
+)}
         {activeTab === 'cycles' && (
           <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 text-center text-slate-400">
             Monthly Cycle Tracker coming up next!
