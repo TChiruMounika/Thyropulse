@@ -1,3 +1,6 @@
+import API from './api';
+import CameraCheck from './components/CameraCheck';
+import ReliefReport from './components/ReliefReport';
 import VoiceDetector from './components/VoiceDetector';
 import { useState } from 'react';
 import { Activity, Mic, Calendar, History, LogOut } from 'lucide-react';
@@ -10,6 +13,25 @@ export default function App() {
   });
   const [activeTab, setActiveTab] = useState('check');
   const [voiceMetrics, setVoiceMetrics] = useState(null);
+  const [cameraResult, setCameraResult] = useState(null);
+const [report, setReport] = useState(null);
+const [analyzing, setAnalyzing] = useState(false);
+
+const handleAnalyze = async () => {
+  if (!voiceMetrics && !cameraResult) return;
+  setAnalyzing(true);
+  try {
+    const { data } = await API.post('/assessment/analyze', {
+      voiceMetrics: voiceMetrics || { voiceScore: 0 },
+      cameraResult: cameraResult || { cameraScore: 0, swellingDetected: false, notes: 'Skipped' },
+    });
+    setReport(data);
+  } catch (err) {
+    alert(err.response?.data?.message || 'Failed to generate report');
+  } finally {
+    setAnalyzing(false);
+  }
+};
 
   const handleLogout = () => {
     localStorage.removeItem('thyropulse_token');
@@ -71,10 +93,29 @@ export default function App() {
       <main className="max-w-5xl mx-auto px-4 py-8">
         {activeTab === 'check' && (
   <div className="space-y-6">
-    <VoiceDetector
-      voiceMetrics={voiceMetrics}
-      onVoiceComplete={setVoiceMetrics}
-    />
+    <div className="grid lg:grid-cols-2 gap-6">
+      <VoiceDetector
+        voiceMetrics={voiceMetrics}
+        onVoiceComplete={setVoiceMetrics}
+      />
+      <CameraCheck
+        cameraResult={cameraResult}
+        onCameraComplete={setCameraResult}
+      />
+    </div>
+
+    <div className="flex justify-center">
+      <button
+        type="button"
+        disabled={(!voiceMetrics && !cameraResult) || analyzing}
+        onClick={handleAnalyze}
+        className="bg-teal-500 hover:bg-teal-400 disabled:opacity-40 text-slate-950 font-bold px-8 py-3 rounded-xl shadow-lg transition cursor-pointer"
+      >
+        {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+      </button>
+    </div>
+
+    <ReliefReport report={report} />
   </div>
 )}
         {activeTab === 'cycles' && (
