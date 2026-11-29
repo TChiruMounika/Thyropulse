@@ -49,6 +49,13 @@ client/
       hero.png
       react.svg
       vite.svg
+    components/
+      AuthForm.jsx
+      CameraCheck.jsx
+      CycleTracker.jsx
+      HistoryPanel.jsx
+      ReliefReport.jsx
+      VoiceDetector.jsx
     api.js
     App.css
     App.jsx
@@ -78,6 +85,7 @@ server/
   package.json
   seedRemedies.js
 .gitignore
+README.md
 </directory_structure>
 
 <files>
@@ -120,6 +128,473 @@ This section contains the contents of the repository's files.
 
 <file path="client/src/assets/vite.svg">
 <svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="client/src/components/AuthForm.jsx">
+import { useState } from 'react';
+import { Activity, Mail, Lock, User } from 'lucide-react';
+import API from '../api';
+
+export default function AuthForm({ onAuthSuccess }) {
+  const [isLogin, setIsLogin] = useState(true);
+  const [form, setForm] = useState({ name: '', email: '', password: '' });
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError('');
+    setLoading(true);
+
+    try {
+      const endpoint = isLogin ? '/auth/login' : '/auth/register';
+      const payload = isLogin
+        ? { email: form.email, password: form.password }
+        : form;
+
+      const { data } = await API.post(endpoint, payload);
+      localStorage.setItem('thyropulse_token', data.token);
+      localStorage.setItem('thyropulse_user', JSON.stringify(data.user));
+      onAuthSuccess(data.user);
+    } catch (err) {
+      setError(err.response?.data?.message || 'Something went wrong. Please try again.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="min-h-screen flex items-center justify-center px-4">
+      <div className="w-full max-w-md bg-slate-900/90 border border-slate-800 rounded-2xl p-8 shadow-2xl">
+        <div className="flex items-center justify-center gap-2 mb-2">
+          <Activity className="w-7 h-7 text-teal-400" />
+          <h1 className="text-2xl font-bold tracking-tight text-white">ThyroPulse</h1>
+        </div>
+        <p className="text-center text-sm text-slate-400 mb-6">
+          Voice & Vision Thyroid Strain Screening + Cycle Tracker
+        </p>
+
+        {error && (
+          <div className="mb-4 p-3 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-sm">
+            {error}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="space-y-4">
+          {!isLogin && (
+            <div>
+              <label className="block text-xs font-medium text-slate-400 mb-1">Full Name</label>
+              <div className="relative">
+                <User className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
+                <input
+                  type="text"
+                  required
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  placeholder="Enter your name"
+                  className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
+                />
+              </div>
+            </div>
+          )}
+
+          <div>
+            <label className="block text-xs font-medium text-slate-400 mb-1">Email</label>
+            <div className="relative">
+              <Mail className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
+              <input
+                type="email"
+                required
+                value={form.email}
+                onChange={(e) => setForm({ ...form, email: e.target.value })}
+                placeholder="you@example.com"
+                className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-medium text-slate-400 mb-1">Password</label>
+            <div className="relative">
+              <Lock className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
+              <input
+                type="password"
+                required
+                minLength={6}
+                value={form.password}
+                onChange={(e) => setForm({ ...form, password: e.target.value })}
+                placeholder="••••••••"
+                className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
+              />
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full bg-teal-500 hover:bg-teal-400 disabled:opacity-50 text-slate-950 font-semibold py-2.5 rounded-lg transition cursor-pointer"
+          >
+            {loading ? 'Please wait...' : isLogin ? 'Sign In' : 'Create Account'}
+          </button>
+        </form>
+
+        <p className="text-center text-sm text-slate-400 mt-6">
+          {isLogin ? "Don't have an account?" : 'Already have an account?'}{' '}
+          <button
+            type="button"
+            onClick={() => {
+              setIsLogin(!isLogin);
+              setError('');
+            }}
+            className="text-teal-400 hover:underline font-medium cursor-pointer"
+          >
+            {isLogin ? 'Sign up' : 'Sign in'}
+          </button>
+        </p>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/components/CycleTracker.jsx">
+import { useState, useEffect } from 'react';
+import { Calendar, PlusCircle, AlertCircle, CheckCircle2 } from 'lucide-react';
+import API from '../api';
+
+const SYMPTOM_OPTIONS = [
+  'Neck Tightness',
+  'Fatigue',
+  'Mood Swings',
+  'Voice Hoarseness',
+  'Cramps',
+  'Cold Sensitivity',
+];
+
+export default function CycleTracker() {
+  const [summary, setSummary] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [submitting, setSubmitting] = useState(false);
+  const [form, setForm] = useState({
+    startDate: '',
+    endDate: '',
+    flowIntensity: 'Medium',
+    symptoms: [],
+  });
+
+  const fetchSummary = async () => {
+    try {
+      const { data } = await API.get('/cycles/summary');
+      setSummary(data);
+    } catch (err) {
+      console.error('Failed to load cycle summary:', err);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchSummary();
+  }, []);
+
+  const toggleSymptom = (symptom) => {
+    setForm((prev) => ({
+      ...prev,
+      symptoms: prev.symptoms.includes(symptom)
+        ? prev.symptoms.filter((s) => s !== symptom)
+        : [...prev.symptoms, symptom],
+    }));
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!form.startDate) return;
+    setSubmitting(true);
+
+    try {
+      await API.post('/cycles', form);
+      setForm({ startDate: '', endDate: '', flowIntensity: 'Medium', symptoms: [] });
+      await fetchSummary();
+    } catch (err) {
+      alert(err.response?.data?.message || 'Failed to save cycle log');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const formatDate = (d) =>
+    d ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—';
+
+  return (
+    <div className="space-y-6">
+      {/* Top Summary Cards */}
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
+          <p className="text-xs text-slate-400">Average Cycle Length</p>
+          <p className="text-2xl font-bold text-white mt-1">
+            {summary?.avgCycleLength ?? 28} <span className="text-sm font-normal text-slate-400">days</span>
+          </p>
+        </div>
+
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
+          <p className="text-xs text-slate-400">Predicted Next Cycle</p>
+          <p className="text-2xl font-bold text-teal-400 mt-1">
+            {summary?.predictedNextDate ? formatDate(summary.predictedNextDate) : 'Log 1st cycle'}
+          </p>
+        </div>
+
+        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
+          <p className="text-xs text-slate-400">Regularity Status</p>
+          {summary?.irregularCount > 0 ? (
+            <p className="text-sm font-semibold text-amber-400 mt-2 flex items-center gap-1.5">
+              <AlertCircle className="w-4 h-4 shrink-0" />
+              {summary.irregularCount} irregular cycle(s) flagged
+            </p>
+          ) : (
+            <p className="text-sm font-semibold text-emerald-400 mt-2 flex items-center gap-1.5">
+              <CheckCircle2 className="w-4 h-4 shrink-0" />
+              Within normal range (21–35d)
+            </p>
+          )}
+        </div>
+      </div>
+
+      {/* Log New Cycle Form */}
+      <form
+        onSubmit={handleSubmit}
+        className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 space-y-4"
+      >
+        <h2 className="text-lg font-semibold text-white flex items-center gap-2">
+          <PlusCircle className="w-5 h-5 text-teal-400" />
+          Log Monthly Cycle
+        </h2>
+
+        <div className="grid sm:grid-cols-3 gap-4">
+          <div>
+            <label className="block text-xs text-slate-400 mb-1">Start Date *</label>
+            <input
+              type="date"
+              required
+              value={form.startDate}
+              onChange={(e) => setForm({ ...form, startDate: e.target.value })}
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs text-slate-400 mb-1">End Date (Optional)</label>
+            <input
+              type="date"
+              value={form.endDate}
+              onChange={(e) => setForm({ ...form, endDate: e.target.value })}
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs text-slate-400 mb-1">Flow Intensity</label>
+            <select
+              value={form.flowIntensity}
+              onChange={(e) => setForm({ ...form, flowIntensity: e.target.value })}
+              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
+            >
+              <option value="Light">Light</option>
+              <option value="Medium">Medium</option>
+              <option value="Heavy">Heavy</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label className="block text-xs text-slate-400 mb-2">Thyroid-Linked Symptoms</label>
+          <div className="flex flex-wrap gap-2">
+            {SYMPTOM_OPTIONS.map((symptom) => {
+              const active = form.symptoms.includes(symptom);
+              return (
+                <button
+                  key={symptom}
+                  type="button"
+                  onClick={() => toggleSymptom(symptom)}
+                  className={`text-xs px-3 py-1.5 rounded-full border transition cursor-pointer ${
+                    active
+                      ? 'bg-teal-500/20 border-teal-400 text-teal-300'
+                      : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
+                  }`}
+                >
+                  {symptom}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          disabled={submitting}
+          className="bg-teal-500 hover:bg-teal-400 disabled:opacity-50 text-slate-950 font-semibold text-sm px-5 py-2.5 rounded-lg transition cursor-pointer"
+        >
+          {submitting ? 'Saving...' : 'Save Cycle Entry'}
+        </button>
+      </form>
+
+      {/* Past Cycle Logs */}
+      <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
+        <h3 className="text-base font-semibold text-white flex items-center gap-2 mb-4">
+          <Calendar className="w-4 h-4 text-teal-400" />
+          Cycle History
+        </h3>
+
+        {loading ? (
+          <p className="text-sm text-slate-400">Loading cycle history...</p>
+        ) : !summary?.logs?.length ? (
+          <p className="text-sm text-slate-400">No cycles logged yet. Add your first entry above.</p>
+        ) : (
+          <div className="space-y-3">
+            {summary.logs.map((log) => (
+              <div
+                key={log._id}
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-950/70 border border-slate-800"
+              >
+                <div>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-sm font-semibold text-white">
+                      {formatDate(log.startDate)}
+                      {log.endDate ? ` → ${formatDate(log.endDate)}` : ''}
+                    </span>
+                    <span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">
+                      {log.flowIntensity} Flow
+                    </span>
+                    {log.isIrregular && (
+                      <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400">
+                        Irregular ({log.cycleLengthDays}d)
+                      </span>
+                    )}
+                  </div>
+                  {log.symptoms?.length > 0 && (
+                    <p className="text-xs text-slate-400 mt-1">
+                      Symptoms: {log.symptoms.join(', ')}
+                    </p>
+                  )}
+                </div>
+
+                {log.cycleLengthDays && !log.isIrregular && (
+                  <span className="text-xs font-medium text-teal-400">
+                    {log.cycleLengthDays}-day cycle
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/components/HistoryPanel.jsx">
+import { useState, useEffect } from 'react';
+import { History, Mic, Camera, Sparkles } from 'lucide-react';
+import API from '../api';
+
+export default function HistoryPanel() {
+  const [history, setHistory] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchHistory = async () => {
+      try {
+        const { data } = await API.get('/assessment/history');
+        setHistory(data);
+      } catch (err) {
+        console.error('Failed to fetch assessment history:', err);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchHistory();
+  }, []);
+
+  const badgeStyles = {
+    Mild: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
+    Moderate: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+    Severe: 'bg-red-500/15 text-red-400 border-red-500/30',
+  };
+
+  return (
+    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
+      <h2 className="text-lg font-semibold text-white flex items-center gap-2 mb-5">
+        <History className="w-5 h-5 text-teal-400" />
+        Past Voice & Camera Screenings
+      </h2>
+
+      {loading ? (
+        <p className="text-sm text-slate-400">Loading your past reports...</p>
+      ) : history.length === 0 ? (
+        <p className="text-sm text-slate-400">
+          No screenings recorded yet. Run your first check in the Instant Check tab!
+        </p>
+      ) : (
+        <div className="space-y-4">
+          {history.map((item) => (
+            <div
+              key={item._id}
+              className="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-3"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-xs text-slate-400">
+                  {new Date(item.createdAt).toLocaleString('en-IN', {
+                    day: 'numeric',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                  })}
+                </span>
+
+                <div className="flex items-center gap-2">
+                  <span className="text-sm font-bold text-white">
+                    Score: {item.totalSeverityScore}/100
+                  </span>
+                  <span
+                    className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
+                      badgeStyles[item.severityLevel] || badgeStyles.Mild
+                    }`}
+                  >
+                    {item.severityLevel}
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-4 text-xs text-slate-300">
+                <span className="flex items-center gap-1.5">
+                  <Mic className="w-3.5 h-3.5 text-teal-400" />
+                  Voice: {item.voiceMetrics?.voiceScore ?? 0}/100
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Camera className="w-3.5 h-3.5 text-teal-400" />
+                  Camera: {item.cameraResult?.cameraScore ?? 0}/100
+                </span>
+              </div>
+
+              {item.suggestedRemedies?.length > 0 && (
+                <div className="pt-2 border-t border-slate-800/80 flex items-start gap-2 text-xs text-slate-400">
+                  <Sparkles className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />
+                  <span>
+                    Suggested:{' '}
+                    <strong className="text-slate-200 font-medium">
+                      {item.suggestedRemedies.map((r) => r.title).join(' • ')}
+                    </strong>
+                  </span>
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 </file>
 
 <file path="client/src/api.js">
@@ -325,131 +800,6 @@ export default API;
     border-right-color: var(--border);
   }
 }
-</file>
-
-<file path="client/src/App.jsx">
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
-
-function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
-}
-
-export default App
 </file>
 
 <file path="client/src/index.css">
@@ -1015,6 +1365,599 @@ client/dist/
 client/build/
 </file>
 
+<file path="README.md">
+# ThyroPulse
+
+A full-stack MERN application (**React, Node.js, Express, MongoDB**) for thyroid throat-strain screening, instant relief recommendations, and monthly menstrual cycle tracking.
+
+## Features
+- **Voice Strain Detector:** 5-second Web Audio API recorder with a live waveform canvas that extracts average pitch, pitch variance (jitter proxy), and high-frequency noise ratio to compute a vocal strain score.
+- **Webcam Neck Check:** Guided front-neck camera capture with contour symmetry screening and a red-flag swelling/tenderness toggle.
+- **Composite Severity & Instant Relief Engine:** Combines voice (60%) and camera (40%) scores to classify strain as **Mild, Moderate, or Severe**, and immediately serves matching **Mudras**, **home remedies**, or an **ENT/Endocrinologist alert** from MongoDB.
+- **Monthly Cycle Tracker:** Logs period dates, flow intensity, and thyroid-linked symptoms, auto-calculates average cycle length, predicts the next cycle, and flags irregularities (<21 or >35 days).
+- **Screening History & Auth:** JWT-authenticated personal dashboard with a timeline of past reports.
+
+## Tech Stack
+- **Frontend:** React (Vite), Tailwind CSS, Axios, Lucide Icons, Web Audio API
+- **Backend:** Node.js, Express, JWT, bcryptjs
+- **Database:** MongoDB, Mongoose
+
+## Setup & Run Locally
+
+### 1. Backend
+```bash
+cd server
+npm install
+node seedRemedies.js
+npm run dev
+</file>
+
+<file path="client/src/components/CameraCheck.jsx">
+import { useState, useRef, useEffect } from 'react';
+import { Camera, RotateCcw, CheckCircle2, AlertTriangle } from 'lucide-react';
+
+export default function CameraCheck({ onCameraComplete, cameraResult }) {
+  const [isStreaming, setIsStreaming] = useState(false);
+  const [snapshot, setSnapshot] = useState(null);
+  const [swellingNoticed, setSwellingNoticed] = useState(false);
+  const [error, setError] = useState('');
+
+  const videoRef = useRef(null);
+  const canvasRef = useRef(null);
+  const streamRef = useRef(null);
+
+  useEffect(() => {
+    return () => stopCamera();
+  }, []);
+
+  const stopCamera = () => {
+    if (streamRef.current) {
+      streamRef.current.getTracks().forEach((t) => t.stop());
+      streamRef.current = null;
+    }
+    setIsStreaming(false);
+  };
+
+  const startCamera = async () => {
+    setError('');
+    setSnapshot(null);
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: 'user', width: 480, height: 360 },
+      });
+      streamRef.current = stream;
+      setIsStreaming(true);
+      setTimeout(() => {
+        if (videoRef.current) {
+          videoRef.current.srcObject = stream;
+        }
+      }, 100);
+    } catch (err) {
+      setError('Camera access denied. Please allow webcam permissions and try again.');
+    }
+  };
+
+  const captureAndAnalyze = () => {
+    const video = videoRef.current;
+    const canvas = canvasRef.current;
+    if (!video || !canvas) return;
+
+    const ctx = canvas.getContext('2d');
+    canvas.width = 320;
+    canvas.height = 240;
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+
+    const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+    setSnapshot(dataUrl);
+    stopCamera();
+
+    // Lightweight symmetry check on the lower-center neck region
+    const roiX = 80;
+    const roiY = 100;
+    const roiW = 160;
+    const roiH = 100;
+    const imgData = ctx.getImageData(roiX, roiY, roiW, roiH).data;
+
+    let leftSum = 0;
+    let rightSum = 0;
+    const halfW = roiW / 2;
+
+    for (let y = 0; y < roiH; y++) {
+      for (let x = 0; x < roiW; x++) {
+        const idx = (y * roiW + x) * 4;
+        const brightness = (imgData[idx] + imgData[idx + 1] + imgData[idx + 2]) / 3;
+        if (x < halfW) leftSum += brightness;
+        else rightSum += brightness;
+      }
+    }
+
+    const avgLeft = leftSum / (halfW * roiH);
+    const avgRight = rightSum / (halfW * roiH);
+    const asymmetryDiff = Math.abs(avgLeft - avgRight);
+
+    // Map asymmetry (0–40 brightness diff) into a 0–75 base score; swelling toggle adds 30
+    const symmetryScore = Math.min(75, Math.round((asymmetryDiff / 40) * 75));
+    const cameraScore = Math.min(100, symmetryScore + (swellingNoticed ? 30 : 0));
+
+    const notes = swellingNoticed
+      ? 'Visible lower-neck swelling or tenderness flagged by user.'
+      : asymmetryDiff > 22
+      ? 'Slight lower-neck contour asymmetry detected in frame.'
+      : 'Lower-neck contour appears symmetrical.';
+
+    onCameraComplete({
+      swellingDetected: swellingNoticed || cameraScore >= 75,
+      cameraScore,
+      notes,
+    });
+  };
+
+  const handleSwellingToggle = (checked) => {
+    setSwellingNoticed(checked);
+    if (cameraResult) {
+      const updatedScore = checked
+        ? Math.min(100, cameraResult.cameraScore + 30)
+        : Math.max(0, cameraResult.cameraScore - 30);
+      onCameraComplete({
+        ...cameraResult,
+        swellingDetected: checked || updatedScore >= 75,
+        cameraScore: updatedScore,
+        notes: checked
+          ? 'Visible lower-neck swelling or tenderness flagged by user.'
+          : 'Lower-neck contour appears symmetrical.',
+      });
+    }
+  };
+
+  return (
+    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
+      <div className="flex items-center justify-between mb-3">
+        <div>
+          <h2 className="text-lg font-semibold text-white flex items-center gap-2">
+            <Camera className="w-5 h-5 text-teal-400" />
+            Step 2: Webcam Neck Check
+          </h2>
+          <p className="text-xs text-slate-400 mt-0.5">
+            Align your lower neck inside the guide box in good lighting and capture a snapshot.
+          </p>
+        </div>
+        {cameraResult && (
+          <span className="flex items-center gap-1 text-xs font-medium text-teal-400 bg-teal-500/10 border border-teal-500/30 px-2.5 py-1 rounded-full">
+            <CheckCircle2 className="w-3.5 h-3.5" /> Captured
+          </span>
+        )}
+      </div>
+
+      {/* Camera / Snapshot Frame */}
+      <div className="relative rounded-xl overflow-hidden border border-slate-800 bg-slate-950 h-56 flex items-center justify-center mb-4">
+        {isStreaming ? (
+          <>
+            <video
+              ref={videoRef}
+              autoPlay
+              playsInline
+              muted
+              className="w-full h-full object-cover"
+            />
+            {/* Neck Alignment Guide Overlay */}
+            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+              <div className="w-40 h-28 border-2 border-dashed border-teal-400/80 rounded-xl flex items-end justify-center pb-1">
+                <span className="text-[10px] bg-slate-950/80 text-teal-300 px-2 py-0.5 rounded">
+                  Align Lower Neck Here
+                </span>
+              </div>
+            </div>
+          </>
+        ) : snapshot ? (
+          <img src={snapshot} alt="Neck check snapshot" className="w-full h-full object-cover" />
+        ) : (
+          <p className="text-xs text-slate-500">Camera preview will appear here</p>
+        )}
+        <canvas ref={canvasRef} className="hidden" />
+      </div>
+
+      {error && (
+        <div className="mb-4 p-2.5 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-xs">
+          {error}
+        </div>
+      )}
+
+      {/* Optional Red-Flag Toggle */}
+      <label className="flex items-center gap-2.5 text-xs text-slate-300 mb-4 cursor-pointer select-none">
+        <input
+          type="checkbox"
+          checked={swellingNoticed}
+          onChange={(e) => handleSwellingToggle(e.target.checked)}
+          className="w-4 h-4 accent-teal-500 rounded cursor-pointer"
+        />
+        <span className="flex items-center gap-1.5">
+          <AlertTriangle className="w-3.5 h-3.5 text-amber-400" />
+          I notice visible neck swelling, tenderness on touch, or difficulty swallowing
+        </span>
+      </label>
+
+      {/* Controls */}
+      <div className="flex items-center gap-3">
+        {!isStreaming ? (
+          <button
+            type="button"
+            onClick={startCamera}
+            className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg border border-slate-700 transition cursor-pointer"
+          >
+            {snapshot ? <RotateCcw className="w-4 h-4" /> : <Camera className="w-4 h-4" />}
+            {snapshot ? 'Retake Neck Photo' : 'Open Camera'}
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={captureAndAnalyze}
+            className="flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
+          >
+            <Camera className="w-4 h-4" />
+            Capture & Screen Neck
+          </button>
+        )}
+      </div>
+
+      {cameraResult && (
+        <div className="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+          <span className="text-slate-400">{cameraResult.notes}</span>
+          <span className="font-bold text-teal-400">
+            Visual Score: {cameraResult.cameraScore} / 100
+          </span>
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/components/ReliefReport.jsx">
+import { Sparkles, AlertTriangle, Clock, ShieldAlert } from 'lucide-react';
+
+export default function ReliefReport({ report }) {
+  if (!report) return null;
+
+  const badgeStyles = {
+    Mild: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
+    Moderate: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+    Severe: 'bg-red-500/15 text-red-400 border-red-500/30',
+  };
+
+  return (
+    <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 space-y-6">
+      {/* Header & Score */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-800">
+        <div>
+          <p className="text-xs uppercase tracking-wider text-slate-400 font-semibold">
+            Composite Screening Report
+          </p>
+          <div className="flex items-center gap-3 mt-1">
+            <span className="text-3xl font-bold text-white">
+              {report.totalSeverityScore}
+              <span className="text-base text-slate-500 font-normal"> / 100</span>
+            </span>
+            <span
+              className={`text-xs font-semibold px-3 py-1 rounded-full border ${
+                badgeStyles[report.severityLevel] || badgeStyles.Mild
+              }`}
+            >
+              {report.severityLevel} Strain
+            </span>
+          </div>
+        </div>
+
+        <div className="flex gap-4 text-xs">
+          <div className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2">
+            <p className="text-slate-400">Voice (60%)</p>
+            <p className="font-bold text-white">{report.voiceMetrics?.voiceScore ?? 0}/100</p>
+          </div>
+          <div className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2">
+            <p className="text-slate-400">Camera (40%)</p>
+            <p className="font-bold text-white">{report.cameraResult?.cameraScore ?? 0}/100</p>
+          </div>
+        </div>
+      </div>
+
+      {/* Instant Relief Suggestions */}
+      <div>
+        <h3 className="text-base font-semibold text-white flex items-center gap-2 mb-4">
+          <Sparkles className="w-4 h-4 text-teal-400" />
+          What To Do Immediately
+        </h3>
+
+        <div className="grid md:grid-cols-2 gap-4">
+          {report.suggestedRemedies?.map((remedy) => {
+            const isAlert = remedy.category === 'Medical Alert';
+            return (
+              <div
+                key={remedy._id}
+                className={`rounded-xl p-4 border ${
+                  isAlert
+                    ? 'bg-red-500/10 border-red-500/30'
+                    : 'bg-slate-950/80 border-slate-800'
+                }`}
+              >
+                <div className="flex items-start justify-between gap-2 mb-2">
+                  <h4 className="font-semibold text-sm text-white flex items-center gap-1.5">
+                    {isAlert && <AlertTriangle className="w-4 h-4 text-red-400 shrink-0" />}
+                    {remedy.title}
+                  </h4>
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 shrink-0">
+                    {remedy.category}
+                  </span>
+                </div>
+
+                <ul className="space-y-1.5 text-xs text-slate-300 list-disc pl-4 mb-3">
+                  {remedy.steps?.map((step, i) => (
+                    <li key={i}>{step}</li>
+                  ))}
+                </ul>
+
+                {remedy.durationMins > 0 && (
+                  <p className="text-[11px] text-teal-400 flex items-center gap-1">
+                    <Clock className="w-3 h-3" /> Recommended duration: {remedy.durationMins} mins
+                  </p>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Medical Disclaimer */}
+      <div className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] text-slate-400">
+        <ShieldAlert className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" />
+        <p>
+          <strong>Wellness Screening Aid Only:</strong> This report estimates vocal strain and
+          visible neck contour—it is not a medical diagnosis. Never change thyroid medication
+          without consulting an Endocrinologist or ENT specialist.
+        </p>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/components/VoiceDetector.jsx">
+import { useState, useRef, useEffect } from 'react';
+import { Mic, Square, RotateCcw, CheckCircle2 } from 'lucide-react';
+
+export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
+  const [isRecording, setIsRecording] = useState(false);
+  const [countdown, setCountdown] = useState(5);
+  const [error, setError] = useState('');
+
+  const canvasRef = useRef(null);
+  const audioCtxRef = useRef(null);
+  const streamRef = useRef(null);
+  const animFrameRef = useRef(null);
+  const timerRef = useRef(null);
+
+  // Store acoustic samples during the 5-second recording
+  const samplesRef = useRef({ pitches: [], noiseRatios: [] });
+
+  useEffect(() => {
+    return () => stopCleanup();
+  }, []);
+
+  const stopCleanup = () => {
+    if (animFrameRef.current) cancelAnimationFrame(animFrameRef.current);
+    if (timerRef.current) clearInterval(timerRef.current);
+    if (streamRef.current) {
+      streamRef.current.getTracks().forEach((t) => t.stop());
+    }
+    if (audioCtxRef.current && audioCtxRef.current.state !== 'closed') {
+      audioCtxRef.current.close();
+    }
+  };
+
+  const startRecording = async () => {
+    setError('');
+    samplesRef.current = { pitches: [], noiseRatios: [] };
+    setCountdown(5);
+
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      streamRef.current = stream;
+
+      const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      audioCtxRef.current = audioCtx;
+
+      const source = audioCtx.createMediaStreamSource(stream);
+      const analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 2048;
+      source.connect(analyser);
+
+      setIsRecording(true);
+
+      const timeData = new Uint8Array(analyser.fftSize);
+      const freqData = new Uint8Array(analyser.frequencyBinCount);
+      const sampleRate = audioCtx.sampleRate;
+
+      const drawAndAnalyze = () => {
+        animFrameRef.current = requestAnimationFrame(drawAndAnalyze);
+        analyser.getByteTimeDomainData(timeData);
+        analyser.getByteFrequencyData(freqData);
+
+        // 1. Draw live waveform
+        const canvas = canvasRef.current;
+        if (canvas) {
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#020617';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = '#2dd4bf';
+          ctx.beginPath();
+
+          const sliceWidth = canvas.width / timeData.length;
+          let x = 0;
+          for (let i = 0; i < timeData.length; i++) {
+            const v = timeData[i] / 128.0;
+            const y = (v * canvas.height) / 2;
+            if (i === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+            x += sliceWidth;
+          }
+          ctx.lineTo(canvas.width, canvas.height / 2);
+          ctx.stroke();
+        }
+
+        // 2. Extract dominant frequency (pitch proxy) & high-freq noise ratio
+        let maxVal = 0;
+        let maxIndex = 0;
+        let totalEnergy = 0;
+        let highFreqEnergy = 0;
+        const binHz = sampleRate / analyser.fftSize;
+
+        for (let i = 2; i < freqData.length; i++) {
+          const val = freqData[i];
+          const hz = i * binHz;
+          totalEnergy += val;
+          if (hz > 2500) highFreqEnergy += val;
+          if (hz >= 80 && hz <= 600 && val > maxVal) {
+            maxVal = val;
+            maxIndex = i;
+          }
+        }
+
+        // Only record frames where the user is actually vocalizing
+        if (maxVal > 45 && totalEnergy > 500) {
+          samplesRef.current.pitches.push(maxIndex * binHz);
+          samplesRef.current.noiseRatios.push(highFreqEnergy / totalEnergy);
+        }
+      };
+
+      drawAndAnalyze();
+
+      // 5-second countdown
+      let remaining = 5;
+      timerRef.current = setInterval(() => {
+        remaining -= 1;
+        setCountdown(remaining);
+        if (remaining <= 0) {
+          finishRecording();
+        }
+      }, 1000);
+    } catch (err) {
+      setError('Microphone access denied. Please allow mic permissions and try again.');
+      setIsRecording(false);
+    }
+  };
+
+  const finishRecording = () => {
+    stopCleanup();
+    setIsRecording(false);
+
+    const { pitches, noiseRatios } = samplesRef.current;
+
+    if (pitches.length < 5) {
+      setError('Voice was too quiet to analyze. Please hold a steady "Ahhhh" closer to the mic.');
+      return;
+    }
+
+    const avgPitch = Math.round(pitches.reduce((a, b) => a + b, 0) / pitches.length);
+    const variance =
+      pitches.reduce((sum, p) => sum + Math.pow(p - avgPitch, 2), 0) / pitches.length;
+    const pitchVariance = Math.round(Math.sqrt(variance)); // Std dev in Hz
+
+    const avgNoise = noiseRatios.reduce((a, b) => a + b, 0) / noiseRatios.length;
+    const noiseRatio = Number(avgNoise.toFixed(3));
+
+    // Convert acoustic instability into a 0-100 vocal strain score
+    const pitchComponent = Math.min(60, (pitchVariance / 45) * 60);
+    const noiseComponent = Math.min(40, (noiseRatio / 0.35) * 40);
+    const voiceScore = Math.min(100, Math.round(pitchComponent + noiseComponent));
+
+    onVoiceComplete({
+      avgPitch,
+      pitchVariance,
+      noiseRatio,
+      voiceScore,
+    });
+  };
+
+  return (
+    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
+      <div className="flex items-center justify-between mb-3">
+        <div>
+          <h2 className="text-lg font-semibold text-white flex items-center gap-2">
+            <Mic className="w-5 h-5 text-teal-400" />
+            Step 1: Voice Strain Check
+          </h2>
+          <p className="text-xs text-slate-400 mt-0.5">
+            Click record and hold a steady &ldquo;Ahhhh&rdquo; sound for 5 seconds.
+          </p>
+        </div>
+        {voiceMetrics && !isRecording && (
+          <span className="flex items-center gap-1 text-xs font-medium text-teal-400 bg-teal-500/10 border border-teal-500/30 px-2.5 py-1 rounded-full">
+            <CheckCircle2 className="w-3.5 h-3.5" /> Captured
+          </span>
+        )}
+      </div>
+
+      {/* Live Waveform Canvas */}
+      <div className="relative rounded-xl overflow-hidden border border-slate-800 bg-slate-950 mb-4">
+        <canvas ref={canvasRef} width={600} height={110} className="w-full h-28 block" />
+        {isRecording && (
+          <div className="absolute top-2 right-3 bg-red-500/20 border border-red-500/40 text-red-400 text-xs font-semibold px-2.5 py-1 rounded-full animate-pulse">
+            Recording... {countdown}s
+          </div>
+        )}
+      </div>
+
+      {error && (
+        <div className="mb-4 p-2.5 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-xs">
+          {error}
+        </div>
+      )}
+
+      {/* Controls */}
+      <div className="flex items-center gap-3">
+        {!isRecording ? (
+          <button
+            type="button"
+            onClick={startRecording}
+            className="flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
+          >
+            {voiceMetrics ? <RotateCcw className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
+            {voiceMetrics ? 'Re-record Voice' : 'Start 5s Voice Check'}
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={finishRecording}
+            className="flex items-center gap-2 bg-red-500 hover:bg-red-400 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
+          >
+            <Square className="w-4 h-4" />
+            Stop Early
+          </button>
+        )}
+      </div>
+
+      {/* Extracted Metrics Preview */}
+      {voiceMetrics && !isRecording && (
+        <div className="grid grid-cols-3 gap-3 mt-4 pt-4 border-t border-slate-800">
+          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
+            <p className="text-[11px] text-slate-400">Avg Pitch</p>
+            <p className="text-base font-bold text-white">{voiceMetrics.avgPitch} Hz</p>
+          </div>
+          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
+            <p className="text-[11px] text-slate-400">Pitch Wobble</p>
+            <p className="text-base font-bold text-white">±{voiceMetrics.pitchVariance} Hz</p>
+          </div>
+          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
+            <p className="text-[11px] text-slate-400">Vocal Strain Score</p>
+            <p className="text-base font-bold text-teal-400">{voiceMetrics.voiceScore} / 100</p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
 <file path="server/index.js">
 const express = require('express');
 const cors = require('cors');
@@ -1037,6 +1980,137 @@ app.use('/api/cycles', require('./routes/cycles'));
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+</file>
+
+<file path="client/src/App.jsx">
+import CycleTracker from './components/CycleTracker';
+import HistoryPanel from './components/HistoryPanel';
+import API from './api';
+import CameraCheck from './components/CameraCheck';
+import ReliefReport from './components/ReliefReport';
+import VoiceDetector from './components/VoiceDetector';
+import { useState } from 'react';
+import { Activity, Mic, Calendar, History, LogOut } from 'lucide-react';
+import AuthForm from './components/AuthForm';
+
+export default function App() {
+  const [user, setUser] = useState(() => {
+    const saved = localStorage.getItem('thyropulse_user');
+    return saved ? JSON.parse(saved) : null;
+  });
+  const [activeTab, setActiveTab] = useState('check');
+  const [voiceMetrics, setVoiceMetrics] = useState(null);
+  const [cameraResult, setCameraResult] = useState(null);
+const [report, setReport] = useState(null);
+const [analyzing, setAnalyzing] = useState(false);
+
+const handleAnalyze = async () => {
+  if (!voiceMetrics && !cameraResult) return;
+  setAnalyzing(true);
+  try {
+    const { data } = await API.post('/assessment/analyze', {
+      voiceMetrics: voiceMetrics || { voiceScore: 0 },
+      cameraResult: cameraResult || { cameraScore: 0, swellingDetected: false, notes: 'Skipped' },
+    });
+    setReport(data);
+  } catch (err) {
+    alert(err.response?.data?.message || 'Failed to generate report');
+  } finally {
+    setAnalyzing(false);
+  }
+};
+
+  const handleLogout = () => {
+    localStorage.removeItem('thyropulse_token');
+    localStorage.removeItem('thyropulse_user');
+    setUser(null);
+  };
+
+  if (!user) {
+    return <AuthForm onAuthSuccess={setUser} />;
+  }
+
+  const tabs = [
+    { id: 'check', label: 'Instant Check', icon: Mic },
+    { id: 'cycles', label: 'Cycle Tracker', icon: Calendar },
+    { id: 'history', label: 'History', icon: History },
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#090d16] text-slate-100">
+      {/* Top Navbar */}
+      <header className="border-b border-slate-800 bg-slate-900/70 backdrop-blur sticky top-0 z-10">
+        <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <Activity className="w-6 h-6 text-teal-400" />
+            <span className="font-bold text-lg tracking-tight">ThyroPulse</span>
+          </div>
+
+          <nav className="flex items-center gap-1">
+            {tabs.map(({ id, label, icon: Icon }) => (
+              <button
+                key={id}
+                onClick={() => setActiveTab(id)}
+                className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition cursor-pointer ${
+                  activeTab === id
+                    ? 'bg-teal-500/15 text-teal-400 border border-teal-500/30'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/60'
+                }`}
+              >
+                <Icon className="w-4 h-4" />
+                <span className="hidden sm:inline">{label}</span>
+              </button>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-3">
+            <span className="text-xs text-slate-400 hidden md:inline">Hi, {user.name}</span>
+            <button
+              onClick={handleLogout}
+              className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-red-400 px-2.5 py-1.5 rounded-lg border border-slate-800 hover:border-red-500/30 transition cursor-pointer"
+            >
+              <LogOut className="w-3.5 h-3.5" />
+              Logout
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Main Content Area */}
+      <main className="max-w-5xl mx-auto px-4 py-8">
+        {activeTab === 'check' && (
+  <div className="space-y-6">
+    <div className="grid lg:grid-cols-2 gap-6">
+      <VoiceDetector
+        voiceMetrics={voiceMetrics}
+        onVoiceComplete={setVoiceMetrics}
+      />
+      <CameraCheck
+        cameraResult={cameraResult}
+        onCameraComplete={setCameraResult}
+      />
+    </div>
+
+    <div className="flex justify-center">
+      <button
+        type="button"
+        disabled={(!voiceMetrics && !cameraResult) || analyzing}
+        onClick={handleAnalyze}
+        className="bg-teal-500 hover:bg-teal-400 disabled:opacity-40 text-slate-950 font-bold px-8 py-3 rounded-xl shadow-lg transition cursor-pointer"
+      >
+        {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+      </button>
+    </div>
+
+    <ReliefReport report={report} />
+  </div>
+)}
+        {activeTab === 'cycles' && <CycleTracker />}
+{activeTab === 'history' && <HistoryPanel />}
+      </main>
+    </div>
+  );
+}
 </file>
 
 </files>

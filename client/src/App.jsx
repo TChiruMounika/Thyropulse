@@ -1,3 +1,5 @@
+import CycleTracker from './components/CycleTracker';
+import HistoryPanel from './components/HistoryPanel';
 import API from './api';
 import CameraCheck from './components/CameraCheck';
 import ReliefReport from './components/ReliefReport';
@@ -118,16 +120,8 @@ const handleAnalyze = async () => {
     <ReliefReport report={report} />
   </div>
 )}
-        {activeTab === 'cycles' && (
-          <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 text-center text-slate-400">
-            Monthly Cycle Tracker coming up next!
-          </div>
-        )}
-        {activeTab === 'history' && (
-          <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 text-center text-slate-400">
-            Scan History coming up next!
-          </div>
-        )}
+        {activeTab === 'cycles' && <CycleTracker />}
+{activeTab === 'history' && <HistoryPanel />}
       </main>
     </div>
   );
