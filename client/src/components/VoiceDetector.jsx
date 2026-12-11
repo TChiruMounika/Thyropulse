@@ -62,11 +62,11 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
         const canvas = canvasRef.current;
         if (canvas) {
           const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#f4fbfa';
+          ctx.fillStyle = '#F6F0FF';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
 
           ctx.lineWidth = 2;
-          ctx.strokeStyle = '#0d9488';
+          ctx.strokeStyle = '#8B6CF6';
           ctx.beginPath();
 
           const sliceWidth = canvas.width / timeData.length;
@@ -157,21 +157,19 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
   };
 
   return (
-    <div className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-teal-500/12 rounded-3xl p-6 shadow-[var(--shadow-glass)] card-hover">
+    <div className="tp-card tp-card-hover p-[26px]">
       <div className="flex items-center justify-between mb-3 gap-2">
         <div>
-          <h2 className="font-display text-lg font-semibold text-slate-900 flex items-center gap-2.5">
-            <span className="p-1.5 rounded-xl bg-violet-50 border border-violet-100 text-violet-600">
-              <Mic className="w-4 h-4" />
-            </span>
+          <h2 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2">
+            <Mic className="w-5 h-5 text-[#6D4AE0] shrink-0" />
             Step 1: Voice Strain Check
           </h2>
-          <p className="text-xs text-slate-600 mt-1">
+          <p className="text-[14px] text-[#5A5280] mt-1">
             Click record and hold a steady &ldquo;Ahhhh&rdquo; sound for 5 seconds.
           </p>
         </div>
         {voiceMetrics && !isRecording && (
-          <span className="flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full shrink-0 animate-badge-pop">
+          <span className="flex items-center gap-1 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full shrink-0 tp-pop">
             <CheckCircle2 className="w-3.5 h-3.5" /> Captured
           </span>
         )}
@@ -179,20 +177,19 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
 
       {/* Live Waveform Canvas */}
       <div
-        className={`relative rounded-2xl overflow-hidden border bg-[#f4fbfa] mb-4 shadow-inner transition-all duration-300 ${
-          isRecording ? 'border-teal-400 ring-4 ring-teal-400/20' : 'border-teal-200/80'
-        }`}
+        className="relative rounded-[16px] overflow-hidden mb-4 border border-[#6D4AE0]/18"
+        style={{ background: 'rgba(246, 240, 255, 0.85)' }}
       >
         <canvas ref={canvasRef} width={600} height={110} className="w-full h-28 block" />
         {isRecording && (
-          <div className="absolute top-2.5 right-3 bg-rose-50/95 border border-rose-200 text-rose-600 text-xs font-semibold px-3 py-1 rounded-full shadow-xs animate-pulse">
+          <div className="absolute top-2.5 right-3 bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs font-semibold px-3 py-1 rounded-full shadow-xs animate-pulse">
             Recording... {countdown}s
           </div>
         )}
       </div>
 
       {error && (
-        <div className="mb-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs animate-field-enter">
+        <div className="mb-4 p-3 rounded-[12px] bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs tp-field-enter">
           {error}
         </div>
       )}
@@ -200,46 +197,68 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
       {/* Controls */}
       <div className="flex items-center gap-3">
         {!isRecording ? (
-          <button
-            type="button"
-            onClick={startRecording}
-            className="btn-shimmer flex items-center gap-2 bg-gradient-to-r from-teal-500 via-cyan-500 to-sky-500 hover:from-teal-400 hover:via-cyan-400 hover:to-sky-400 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-[var(--shadow-primary-btn)] hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/30"
-          >
-            {voiceMetrics ? <RotateCcw className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
-            {voiceMetrics ? 'Re-record Voice' : 'Start 5s Voice Check'}
-          </button>
+          <div className="flex items-center gap-3">
+            <div className="relative inline-flex items-center justify-center">
+              <span
+                aria-hidden="true"
+                className="tp-ring absolute inset-0 rounded-full pointer-events-none"
+                style={{ background: '#6D4AE0' }}
+              />
+              <button
+                type="button"
+                onClick={startRecording}
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.30)',
+                }}
+                className="relative w-12 h-12 rounded-full flex items-center justify-center text-white hover:brightness-105 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+              >
+                {voiceMetrics ? <RotateCcw className="w-5 h-5" /> : <Mic className="w-5 h-5" />}
+              </button>
+            </div>
+            <span className="text-sm font-semibold text-[#2A2150]">
+              {voiceMetrics ? 'Re-record Voice' : 'Start 5s Voice Check'}
+            </span>
+          </div>
         ) : (
-          <div className="relative inline-flex items-center">
-            <span
-              aria-hidden="true"
-              className="animate-pulse-ring absolute -inset-1.5 rounded-2xl bg-rose-400/35 pointer-events-none"
-            />
-            <button
-              type="button"
-              onClick={finishRecording}
-              className="relative flex items-center gap-2 bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-400 hover:to-pink-400 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-rose-500/30 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-rose-500/30"
-            >
-              <Square className="w-4 h-4" />
-              Stop Early
-            </button>
+          <div className="flex items-center gap-3">
+            <div className="relative inline-flex items-center justify-center">
+              <span
+                aria-hidden="true"
+                className="tp-ring absolute inset-0 rounded-full pointer-events-none"
+                style={{ background: '#6D4AE0' }}
+              />
+              <button
+                type="button"
+                onClick={finishRecording}
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.30)',
+                }}
+                className="relative w-12 h-12 rounded-full flex items-center justify-center text-white hover:brightness-105 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+              >
+                <Square className="w-4 h-4" />
+              </button>
+            </div>
+            <span className="text-sm font-semibold text-[#BE123C]">Stop Early</span>
           </div>
         )}
       </div>
 
       {/* Extracted Metrics Preview */}
       {voiceMetrics && !isRecording && (
-        <div className="grid grid-cols-3 gap-3 mt-4 pt-4 border-t border-teal-100 stagger-children">
-          <div className="bg-white/90 rounded-2xl p-3 border border-teal-100/90 shadow-2xs">
-            <p className="text-[11px] font-medium text-slate-500">Avg Pitch</p>
-            <p className="text-base font-bold text-slate-900 mt-0.5">{voiceMetrics.avgPitch} Hz</p>
+        <div className="grid grid-cols-3 gap-3 mt-4 pt-4 border-t border-[#6D4AE0]/18">
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Avg Pitch</p>
+            <p className="text-base font-bold text-[#2A2150] mt-0.5">{voiceMetrics.avgPitch} Hz</p>
           </div>
-          <div className="bg-white/90 rounded-2xl p-3 border border-teal-100/90 shadow-2xs">
-            <p className="text-[11px] font-medium text-slate-500">Pitch Wobble</p>
-            <p className="text-base font-bold text-slate-900 mt-0.5">±{voiceMetrics.pitchVariance} Hz</p>
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Pitch Wobble</p>
+            <p className="text-base font-bold text-[#2A2150] mt-0.5">±{voiceMetrics.pitchVariance} Hz</p>
           </div>
-          <div className="bg-white/90 rounded-2xl p-3 border border-violet-100 shadow-2xs">
-            <p className="text-[11px] font-medium text-slate-500">Vocal Strain Score</p>
-            <p className="text-base font-bold text-violet-600 mt-0.5">{voiceMetrics.voiceScore} / 100</p>
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Vocal Strain Score</p>
+            <p className="text-base font-bold text-[#6D4AE0] mt-0.5">{voiceMetrics.voiceScore} / 100</p>
           </div>
         </div>
       )}

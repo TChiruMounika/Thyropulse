@@ -7,6 +7,7 @@ import VoiceDetector from './components/VoiceDetector';
 import { useState } from 'react';
 import { Activity, Mic, Calendar, History, LogOut } from 'lucide-react';
 import AuthForm from './components/AuthForm';
+import BackgroundScene from './components/BackgroundScene';
 
 export default function App() {
   const [user, setUser] = useState(() => {
@@ -52,48 +53,75 @@ const handleAnalyze = async () => {
   ];
 
   return (
-    <div className="min-h-screen relative overflow-x-hidden bg-gradient-to-br from-[#F4FBFA] via-[#EEF4FF] to-[#F8F1FF] text-slate-900">
-      {/* Ambient Floating Gradient Orbs */}
-      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0" aria-hidden="true">
-        <div className="animate-orb-slow absolute -top-28 -left-24 w-96 h-96 rounded-full bg-teal-200/45 blur-3xl" />
-        <div className="animate-orb-reverse absolute top-1/3 -right-28 w-[28rem] h-[28rem] rounded-full bg-violet-200/40 blur-3xl" />
-        <div className="animate-orb-slow absolute -bottom-32 left-1/3 w-96 h-96 rounded-full bg-sky-200/45 blur-3xl" />
-      </div>
+    <div
+      className="min-h-screen relative overflow-x-hidden text-[#2A2150]"
+      style={{ background: 'linear-gradient(135deg,#FBF5FF 0%,#FFF1F6 55%,#FFF6EC 100%)', backgroundAttachment: 'fixed' }}
+    >
+      <BackgroundScene />
 
       {/* Top Navbar */}
-      <header className="border-b border-teal-100/80 bg-white/75 backdrop-blur-xl sticky top-0 z-20 shadow-[0_4px_24px_-10px_rgba(13,148,136,0.12)]">
-        <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5 group">
-            <span className="p-1.5 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-500 text-white shadow-sm shadow-teal-500/25 group-hover:scale-105 transition-transform duration-200">
-              <Activity className="w-5 h-5" />
+      <header
+        className="sticky top-0 z-20 backdrop-blur-md"
+        style={{
+          height: 72,
+          background: 'rgba(255, 255, 255, 0.72)',
+          borderBottom: '1px solid rgba(109, 74, 224, 0.18)',
+        }}
+      >
+        <div className="max-w-5xl mx-auto px-4 h-full flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span
+              className="w-[38px] h-[38px] rounded-[12px] flex items-center justify-center shrink-0"
+              style={{
+                background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                boxShadow: '0 8px 20px rgba(109, 74, 224, 0.30)',
+              }}
+            >
+              <Activity className="w-5 h-5 text-white" />
             </span>
-            <span className="font-display font-bold text-lg tracking-tight bg-gradient-to-r from-teal-600 via-cyan-600 to-violet-600 bg-clip-text text-transparent">
+            <span className="font-bold text-[20px] tracking-[-0.01em] text-[#2A2150]">
               ThyroPulse
             </span>
           </div>
 
-          <nav className="flex items-center gap-1 sm:gap-1.5 bg-slate-100/70 p-1 rounded-2xl border border-white/80 shadow-inner">
+          <nav
+            className="flex items-center gap-1"
+            style={{
+              padding: 5,
+              borderRadius: 999,
+              background: 'rgba(255, 255, 255, 0.65)',
+              border: '1px solid rgba(109, 74, 224, 0.18)',
+            }}
+          >
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`group relative flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-xl text-sm font-medium transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 ${
+                style={
                   activeTab === id
-                    ? 'bg-white text-teal-700 shadow-sm shadow-teal-500/10 ring-1 ring-teal-500/15 after:scale-x-100'
-                    : 'text-slate-600 hover:text-teal-700 hover:bg-white/60 after:scale-x-0'
-                } after:content-[''] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-0.5 after:rounded-full after:bg-gradient-to-r after:from-teal-500 after:to-violet-500 after:transition-transform after:duration-300 after:ease-out`}
+                    ? {
+                        background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                        boxShadow: '0 6px 16px rgba(109, 74, 224, 0.30)',
+                      }
+                    : undefined
+                }
+                className={`flex items-center gap-2 px-[14px] sm:px-[18px] py-[9px] min-h-[44px] sm:min-h-0 rounded-full text-[14px] transition-all duration-250 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0] ${
+                  activeTab === id
+                    ? 'text-white font-semibold'
+                    : 'text-[#5A5280] font-medium bg-transparent hover:text-[#2A2150] hover:bg-white/60'
+                }`}
               >
-                <Icon className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
+                <Icon className="w-4 h-4 shrink-0" />
                 <span className="hidden sm:inline">{label}</span>
               </button>
             ))}
           </nav>
 
           <div className="flex items-center gap-3">
-            <span className="text-xs font-medium text-slate-600 hidden md:inline">Hi, {user.name}</span>
+            <span className="text-[13px] font-medium text-[#5A5280] hidden md:inline">Hi, {user.name}</span>
             <button
               onClick={handleLogout}
-              className="flex items-center gap-1.5 text-xs font-medium text-slate-600 hover:text-rose-600 bg-white/80 hover:bg-rose-50/90 px-3 py-1.5 rounded-xl border border-slate-200/90 hover:border-rose-200 shadow-2xs transition-all duration-200 active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-400/40"
+              className="flex items-center gap-1.5 text-xs font-medium text-[#5A5280] hover:text-[#BE123C] bg-white/70 hover:bg-[#FFE4E6]/80 px-3 min-h-[44px] rounded-[10px] border border-[#6D4AE0]/18 hover:border-[#FECDD3] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
             >
               <LogOut className="w-3.5 h-3.5" />
               Logout
@@ -105,7 +133,7 @@ const handleAnalyze = async () => {
       {/* Main Content Area */}
       <main className="relative z-10 max-w-5xl mx-auto px-4 py-8">
         {activeTab === 'check' && (
-  <div className="space-y-6 animate-tab-enter">
+  <div className="space-y-6 tp-tab-enter">
     <div className="grid lg:grid-cols-2 gap-6">
       <VoiceDetector
         voiceMetrics={voiceMetrics}
@@ -122,11 +150,30 @@ const handleAnalyze = async () => {
         type="button"
         disabled={(!voiceMetrics && !cameraResult) || analyzing}
         onClick={handleAnalyze}
-        className={`btn-shimmer bg-gradient-to-r from-teal-500 via-cyan-500 to-violet-500 hover:from-teal-400 hover:via-cyan-400 hover:to-violet-400 disabled:opacity-45 disabled:hover:translate-y-0 disabled:cursor-not-allowed text-white font-semibold px-8 py-3.5 rounded-2xl shadow-[var(--shadow-primary-btn)] hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/30 ${
-          analyzing ? 'btn-shimmer-loading animate-pulse' : ''
+        style={{
+          padding: '16px 36px',
+          borderRadius: 16,
+          boxShadow: '0 14px 30px rgba(109, 74, 224, 0.30)',
+        }}
+        className={`tp-btn-primary relative overflow-hidden min-h-[52px] text-[16px] font-bold text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:[&_.tp-sh]:hidden cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0] ${
+          analyzing ? 'animate-pulse' : ''
         }`}
       >
-        {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+        <span
+          aria-hidden="true"
+          className="absolute inset-0 pointer-events-none overflow-hidden rounded-[16px]"
+          style={{ transform: 'skewX(-20deg)' }}
+        >
+          <span
+            className="tp-sh block h-full w-[60px]"
+            style={{
+              background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent)',
+            }}
+          />
+        </span>
+        <span className="relative z-10">
+          {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+        </span>
       </button>
     </div>
 
@@ -134,12 +181,12 @@ const handleAnalyze = async () => {
   </div>
 )}
         {activeTab === 'cycles' && (
-          <div className="animate-tab-enter">
+          <div className="tp-tab-enter">
             <CycleTracker />
           </div>
         )}
 {activeTab === 'history' && (
-          <div className="animate-tab-enter">
+          <div className="tp-tab-enter">
             <HistoryPanel />
           </div>
         )}

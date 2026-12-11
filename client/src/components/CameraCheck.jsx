@@ -115,28 +115,59 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
   };
 
   return (
-    <div className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-teal-500/12 rounded-3xl p-6 shadow-[var(--shadow-glass)] card-hover">
+    <div className="tp-card tp-card-hover p-[26px]">
       <div className="flex items-center justify-between mb-3 gap-2">
         <div>
-          <h2 className="font-display text-lg font-semibold text-slate-900 flex items-center gap-2.5">
-            <span className="p-1.5 rounded-xl bg-teal-50 border border-teal-100 text-teal-600">
-              <Camera className="w-4 h-4" />
-            </span>
+          <h2 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2">
+            <Camera className="w-5 h-5 text-[#6D4AE0] shrink-0" />
             Step 2: Webcam Neck Check
           </h2>
-          <p className="text-xs text-slate-600 mt-1">
+          <p className="text-[14px] text-[#5A5280] mt-1">
             Align your lower neck inside the guide box in good lighting and capture a snapshot.
           </p>
         </div>
         {cameraResult && (
-          <span className="flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full shrink-0 animate-badge-pop">
+          <span className="flex items-center gap-1 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full shrink-0 tp-pop">
             <CheckCircle2 className="w-3.5 h-3.5" /> Captured
           </span>
         )}
       </div>
 
       {/* Camera / Snapshot Frame */}
-      <div className="relative rounded-2xl overflow-hidden border border-teal-200/80 bg-gradient-to-br from-teal-50/70 via-white to-sky-50/70 h-56 flex items-center justify-center mb-4 shadow-inner">
+      <div
+        className="relative rounded-[16px] overflow-hidden h-56 flex items-center justify-center mb-4"
+        style={{
+          background: 'rgba(246, 240, 255, 0.85)',
+          border: '1px dashed #6D4AE0',
+        }}
+      >
+        {/* Decorative Neck/Head Outline + Scan Line */}
+        {!snapshot && (
+          <>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 180 140"
+              className="absolute inset-0 w-full h-full pointer-events-none"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <g fill="none" stroke="#6D4AE0" strokeOpacity="0.22" strokeWidth="2" strokeDasharray="4 4">
+                <ellipse cx="90" cy="44" rx="26" ry="30" />
+                <path d="M74 72 C74 88 70 100 54 114 L38 126" />
+                <path d="M106 72 C106 88 110 100 126 114 L142 126" />
+                <path d="M76 92 Q90 102 104 92" />
+              </g>
+            </svg>
+            <div
+              aria-hidden="true"
+              className="tp-sc pointer-events-none absolute inset-x-0 h-[3px]"
+              style={{
+                background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                boxShadow: '0 0 14px #6D4AE0',
+              }}
+            />
+          </>
+        )}
+
         {isStreaming ? (
           <>
             <video
@@ -148,12 +179,8 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
             />
             {/* Neck Alignment Guide Overlay */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-              <div className="relative overflow-hidden w-40 h-28 border-2 border-dashed border-teal-400/90 rounded-2xl flex items-end justify-center pb-1.5 shadow-[0_0_24px_rgba(20,184,166,0.28)]">
-                <div
-                  aria-hidden="true"
-                  className="animate-scan-line absolute top-0 inset-x-0 h-0.5 bg-gradient-to-r from-transparent via-teal-400 to-transparent shadow-[0_0_8px_rgba(45,212,191,0.9)]"
-                />
-                <span className="relative text-[10px] font-semibold bg-white/90 backdrop-blur-xs text-teal-700 px-2.5 py-0.5 rounded-full shadow-xs">
+              <div className="w-40 h-28 border-2 border-dashed border-[#6D4AE0]/80 rounded-[16px] flex items-end justify-center pb-1.5">
+                <span className="text-[10px] font-semibold bg-white/90 text-[#6D4AE0] px-2.5 py-0.5 rounded-full shadow-xs">
                   Align Lower Neck Here
                 </span>
               </div>
@@ -162,27 +189,27 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
         ) : snapshot ? (
           <img src={snapshot} alt="Neck check snapshot" className="w-full h-full object-cover" />
         ) : (
-          <p className="text-xs text-slate-500 font-medium">Camera preview will appear here</p>
+          <p className="relative z-10 text-xs text-[#5A5280] font-medium">Camera preview will appear here</p>
         )}
         <canvas ref={canvasRef} className="hidden" />
       </div>
 
       {error && (
-        <div className="mb-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs animate-field-enter">
+        <div className="mb-4 p-3 rounded-[12px] bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs tp-field-enter">
           {error}
         </div>
       )}
 
       {/* Optional Red-Flag Toggle */}
-      <label className="flex items-center gap-2.5 text-xs text-slate-700 mb-4 cursor-pointer select-none">
+      <label className="flex items-center gap-2.5 text-xs text-[#2A2150] mb-4 cursor-pointer select-none min-h-[44px]">
         <input
           type="checkbox"
           checked={swellingNoticed}
           onChange={(e) => handleSwellingToggle(e.target.checked)}
-          className="w-4 h-4 accent-teal-600 rounded cursor-pointer"
+          className="w-4 h-4 accent-[#6D4AE0] rounded cursor-pointer"
         />
         <span className="flex items-center gap-1.5">
-          <AlertTriangle className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+          <AlertTriangle className="w-3.5 h-3.5 text-[#92400E] shrink-0" />
           I notice visible neck swelling, tenderness on touch, or difficulty swallowing
         </span>
       </label>
@@ -193,7 +220,7 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
           <button
             type="button"
             onClick={startCamera}
-            className="flex items-center gap-2 bg-white hover:bg-teal-50/80 text-teal-700 font-semibold text-sm px-5 py-2.5 rounded-xl border border-teal-200 hover:border-teal-300 shadow-2xs hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/20"
+            className="tp-btn-outline flex items-center gap-2 font-semibold text-sm px-4 py-2.5 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
           >
             {snapshot ? <RotateCcw className="w-4 h-4" /> : <Camera className="w-4 h-4" />}
             {snapshot ? 'Retake Neck Photo' : 'Open Camera'}
@@ -202,7 +229,7 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
           <button
             type="button"
             onClick={captureAndAnalyze}
-            className="btn-shimmer flex items-center gap-2 bg-gradient-to-r from-teal-500 via-cyan-500 to-sky-500 hover:from-teal-400 hover:via-cyan-400 hover:to-sky-400 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-[var(--shadow-primary-btn)] hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/30"
+            className="tp-btn-outline flex items-center gap-2 font-semibold text-sm px-4 py-2.5 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
           >
             <Camera className="w-4 h-4" />
             Capture & Screen Neck
@@ -211,9 +238,9 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
       </div>
 
       {cameraResult && (
-        <div className="mt-4 pt-4 border-t border-teal-100 flex items-center justify-between gap-3 text-xs animate-field-enter">
-          <span className="text-slate-600">{cameraResult.notes}</span>
-          <span className="font-bold text-teal-700 shrink-0">
+        <div className="mt-4 pt-4 border-t border-[#6D4AE0]/18 flex items-center justify-between gap-3 text-xs tp-field-enter">
+          <span className="text-[#5A5280]">{cameraResult.notes}</span>
+          <span className="font-bold text-[#6D4AE0] shrink-0">
             Visual Score: {cameraResult.cameraScore} / 100
           </span>
         </div>

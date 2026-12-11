@@ -1,60 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  /* Fonts */
-  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --color-ink: #2A2150;
+  --color-muted: #5A5280;
+  --color-accent: #6D4AE0;
+  --color-accent-2: #A23FB8;
+  --color-pair-a: #8B6CF6;
+  --color-pair-b: #E879B9;
+  --color-peach: #FFD9A8;
+  --color-lavender-panel: #F6F0FF;
+}
 
-  /* Background & Surface Tokens */
-  --color-canvas-mint: #f4fbfa;
-  --color-canvas-sky: #eef4ff;
-  --color-canvas-lavender: #f8f1ff;
-  --color-surface-glass: rgba(255, 255, 255, 0.78);
-  --color-surface-card: rgba(255, 255, 255, 0.88);
-
-  /* Primary Teal / Aqua Scale (50-900) */
-  --color-teal-50: #f0fdfa;
-  --color-teal-100: #ccfbf1;
-  --color-teal-200: #99f6e4;
-  --color-teal-300: #5eead4;
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
-  --color-teal-600: #0d9488;
-  --color-teal-700: #0f766e;
-  --color-teal-800: #115e59;
-  --color-teal-900: #134e4a;
-
-  /* Secondary Lavender / Violet */
-  --color-violet-50: #f5f3ff;
-  --color-violet-100: #ede9fe;
-  --color-violet-200: #ddd6fe;
-  --color-violet-400: #a78bfa;
-  --color-violet-500: #8b5cf6;
-  --color-violet-600: #7c3aed;
-  --color-violet-700: #6d28d9;
-
-  /* Cycle Accent Rose / Peach */
-  --color-rose-50: #fff1f2;
-  --color-rose-100: #ffe4e6;
-  --color-rose-200: #fecdd3;
-  --color-rose-400: #fb7185;
-  --color-rose-500: #f43f5e;
-  --color-rose-600: #e11d48;
-  --color-rose-700: #be123c;
-  --color-peach-100: #ffedd5;
-  --color-peach-400: #fb923c;
-
-  /* Neutral Ink Tokens */
-  --color-ink-900: #0f172a;
-  --color-ink-700: #334155;
-  --color-ink-600: #475569;
-  --color-ink-500: #64748b;
-
-  /* Layered Teal Shadows */
-  --shadow-glass: 0 12px 36px -12px rgba(13, 148, 136, 0.14), 0 4px 16px -4px rgba(15, 23, 42, 0.04);
-  --shadow-glass-hover: 0 20px 44px -14px rgba(13, 148, 136, 0.22), 0 8px 20px -6px rgba(124, 58, 237, 0.08);
-  --shadow-primary-btn: 0 10px 24px -6px rgba(20, 184, 166, 0.42), 0 4px 12px -2px rgba(56, 189, 248, 0.25);
-  --shadow-rose-btn: 0 10px 24px -6px rgba(244, 63, 94, 0.35), 0 4px 12px -2px rgba(251, 146, 60, 0.22);
+:root {
+  --tp-ink: #2A2150;
+  --tp-muted: #5A5280;
+  --tp-accent: #6D4AE0;
+  --tp-accent-2: #A23FB8;
+  --tp-grad: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  --tp-pair-grad: linear-gradient(135deg, #8B6CF6, #E879B9);
+  --tp-shadow-primary: rgba(109, 74, 224, 0.30);
+  --tp-shadow-card: 0 18px 44px rgba(109, 74, 224, 0.14);
+  --tp-hairline: rgba(109, 74, 224, 0.18);
+  --tp-panel-tint: rgba(246, 240, 255, 0.85);
+  --tp-focus-ring: 0 0 0 4px rgba(109, 74, 224, 0.15);
 }
 
 @layer base {
@@ -65,21 +34,17 @@
 
   body {
     min-height: 100vh;
-    background: linear-gradient(135deg, #f4fbfa 0%, #eef4ff 52%, #f8f1ff 100%);
+    background: linear-gradient(135deg, #FBF5FF 0%, #FFF1F6 55%, #FFF6EC 100%);
     background-attachment: fixed;
-    color: var(--color-ink-900);
-    font-family: var(--font-sans);
+    color: #2A2150;
+    font-family: "Manrope", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  h1, h2, h3, h4, .font-display {
-    font-family: var(--font-display);
-  }
-
   ::selection {
-    background-color: rgba(45, 212, 191, 0.28);
-    color: #0f766e;
+    background-color: #D7B8FF;
+    color: #2A2150;
   }
 
   input[type="date"],
@@ -87,274 +52,601 @@
     color-scheme: light;
   }
 
-  /* Custom Thin Scrollbar */
   ::-webkit-scrollbar {
     width: 7px;
     height: 7px;
   }
 
   ::-webkit-scrollbar-track {
-    background: rgba(240, 253, 250, 0.65);
+    background: rgba(246, 240, 255, 0.7);
   }
 
   ::-webkit-scrollbar-thumb {
-    background: rgba(20, 184, 166, 0.35);
+    background: rgba(139, 108, 246, 0.38);
     border-radius: 9999px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: rgba(13, 148, 136, 0.55);
+    background: rgba(109, 74, 224, 0.62);
   }
 }
 
-/* GPU-Accelerated Keyframes (transform & opacity only) */
-@keyframes float-orb-slow {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(28px, -22px, 0) scale(1.06);
-  }
-}
-
-@keyframes float-orb-reverse {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(-24px, 26px, 0) scale(0.95);
-  }
-}
-
-@keyframes tab-enter {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 12px, 0);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-@keyframes card-enter {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 16px, 0) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-}
-
-@keyframes field-enter {
-  from {
-    opacity: 0;
-    transform: translate3d(0, -8px, 0) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-}
-
-@keyframes stagger-item {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 10px, 0);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-@keyframes badge-pop {
-  0% {
-    opacity: 0;
-    transform: scale(0.8);
-  }
-  70% {
-    opacity: 1;
-    transform: scale(1.06);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes bar-fill {
-  from {
-    transform: scaleX(0);
-    opacity: 0.4;
-  }
-  to {
-    transform: scaleX(1);
-    opacity: 1;
-  }
-}
-
-@keyframes pulse-ring {
-  0% {
-    transform: scale(0.95);
-    opacity: 0.65;
-  }
-  70% {
-    transform: scale(1.22);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1.25);
-    opacity: 0;
-  }
-}
-
-@keyframes scan-line {
-  0%, 100% {
-    transform: translate3d(0, 0, 0);
-    opacity: 0.35;
-  }
-  50% {
-    transform: translate3d(0, 96px, 0);
-    opacity: 0.9;
-  }
-}
-
-@keyframes shimmer-sweep {
-  0% {
-    transform: translate3d(-130%, 0, 0) skewX(-18deg);
-  }
-  100% {
-    transform: translate3d(230%, 0, 0) skewX(-18deg);
-  }
-}
-
-@keyframes gradient-shift {
-  0%, 100% {
-    transform: translate3d(0, 0, 0);
-    opacity: 0.95;
-  }
-  50% {
-    transform: translate3d(0, -1px, 0);
-    opacity: 1;
-  }
-}
-
-/* Animation Utility Classes */
-.animate-orb-slow {
-  animation: float-orb-slow 16s ease-in-out infinite;
-  will-change: transform;
-}
-
-.animate-orb-reverse {
-  animation: float-orb-reverse 20s ease-in-out infinite;
-  will-change: transform;
-}
-
-.animate-tab-enter {
-  animation: tab-enter 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-card-enter {
-  animation: card-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-field-enter {
-  animation: field-enter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-badge-pop {
-  animation: badge-pop 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
-}
-
-.animate-bar-fill {
-  transform-origin: left center;
-  animation: bar-fill 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
-}
-
-.animate-pulse-ring {
-  animation: pulse-ring 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-}
-
-.animate-scan-line {
-  animation: scan-line 2.6s ease-in-out infinite;
-  will-change: transform, opacity;
-}
-
-.animate-logo-pulse {
-  animation: gradient-shift 4s ease-in-out infinite;
-}
-
-/* Staggered Children Entrance */
-.stagger-children > * {
-  animation: stagger-item 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-.stagger-children > *:nth-child(1) { animation-delay: 40ms; }
-.stagger-children > *:nth-child(2) { animation-delay: 100ms; }
-.stagger-children > *:nth-child(3) { animation-delay: 160ms; }
-.stagger-children > *:nth-child(4) { animation-delay: 220ms; }
-.stagger-children > *:nth-child(5) { animation-delay: 280ms; }
-.stagger-children > *:nth-child(6) { animation-delay: 340ms; }
-.stagger-children > *:nth-child(n+7) { animation-delay: 380ms; }
-
-/* Shimmer Sweep Button Helper */
-.btn-shimmer {
-  position: relative;
-  overflow: hidden;
-}
-
-.btn-shimmer::after {
-  content: "";
+/* =========================================================
+   Lavender Dawn Background & Mockup Animations (Section 4c)
+   ========================================================= */
+.tp-o {
   position: absolute;
-  inset: 0;
-  width: 45%;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.35) 50%,
-    transparent 100%
-  );
-  transform: translate3d(-130%, 0, 0) skewX(-18deg);
-  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(64px);
+  opacity: .75;
+}
+.tp-o1 { animation: tp-f1 14s ease-in-out infinite alternate; }
+.tp-o2 { animation: tp-f2 18s ease-in-out infinite alternate; }
+.tp-o3 { animation: tp-f3 22s ease-in-out infinite alternate; }
+@keyframes tp-f1 { to { transform: translate(140px, 90px) scale(1.2); } }
+@keyframes tp-f2 { to { transform: translate(-160px, 70px) scale(.85); } }
+@keyframes tp-f3 { to { transform: translate(90px, -100px) scale(1.15); } }
+
+.tp-ring { animation: tp-rg 2.4s ease-out infinite; }
+@keyframes tp-rg {
+  0% { transform: scale(.85); opacity: .55; }
+  100% { transform: scale(1.7); opacity: 0; }
 }
 
-.btn-shimmer:not(:disabled):hover::after {
-  animation: shimmer-sweep 0.85s ease-out forwards;
+.tp-sc { animation: tp-sn 3.2s ease-in-out infinite alternate; }
+@keyframes tp-sn {
+  from { top: 0; }
+  to { top: calc(100% - 3px); }
 }
 
-.btn-shimmer-loading::after {
-  animation: shimmer-sweep 1.2s ease-in-out infinite !important;
+.tp-sh { animation: tp-shm 3.5s ease-in-out infinite; }
+@keyframes tp-shm {
+  0% { transform: translateX(-120%); }
+  60%, 100% { transform: translateX(320%); }
 }
 
-/* Interactive Card Micro-Interaction */
-.card-hover {
-  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
-              border-color 0.25s ease-out;
+.tp-br {
+  animation: tp-br 6s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+@keyframes tp-br { to { transform: scale(1.06) rotate(1.5deg); } }
+
+.tp-sec {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sec 4s ease-out infinite;
+}
+@keyframes tp-sec {
+  0% { transform: scale(.7); opacity: .6; }
+  100% { transform: scale(3); opacity: 0; }
 }
 
-.card-hover:hover {
+.tp-bob { animation: tp-bob 7s ease-in-out infinite alternate; }
+@keyframes tp-bob { to { transform: translateY(-14px) rotate(3deg); } }
+
+.tp-helix { animation: tp-hx 10s linear infinite; }
+@keyframes tp-hx { to { transform: translateY(-240px); } }
+
+.tp-ecg {
+  stroke-dasharray: 260 940;
+  animation: tp-ec 5s linear infinite;
+}
+@keyframes tp-ec {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1200; }
+}
+
+.tp-cell {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .8);
+  animation: tp-rs 20s linear infinite;
+}
+@keyframes tp-rs {
+  0% { transform: translate(0, 0); opacity: 0; }
+  10% { opacity: .6; }
+  90% { opacity: .5; }
+  100% { transform: translate(30px, -780px); opacity: 0; }
+}
+
+/* =========================================================
+   Lavender Dawn UI Surface & Interactive Tokens
+   ========================================================= */
+.tp-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+  box-shadow: 0 18px 44px rgba(109, 74, 224, 0.14);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.tp-card-hover:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-glass-hover);
+  box-shadow: 0 24px 54px rgba(109, 74, 224, 0.20);
 }
 
-/* Reduced Motion Accessibility */
+.tp-btn-primary {
+  background: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(109, 74, 224, 0.30);
+  transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease, opacity 200ms ease;
+}
+.tp-btn-primary:not(:disabled):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 14px 30px rgba(109, 74, 224, 0.36);
+}
+.tp-btn-primary:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.tp-btn-outline {
+  background: #ffffff;
+  color: #6D4AE0;
+  border: 1px solid #6D4AE0;
+  border-radius: 12px;
+  min-height: 44px;
+  transition: transform 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+.tp-btn-outline:hover {
+  background: rgba(246, 240, 255, 0.9);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(109, 74, 224, 0.14);
+}
+.tp-btn-outline:active {
+  transform: scale(0.97);
+}
+
+.tp-input {
+  background: #ffffff;
+  border: 1px solid rgba(109, 74, 224, 0.18);
+  border-radius: 12px;
+  color: #2A2150;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.tp-input:focus {
+  outline: none;
+  border-color: #6D4AE0;
+  box-shadow: 0 0 0 4px rgba(109, 74, 224, 0.15);
+}
+
+/* View & Card Entrances */
+@keyframes tp-tab-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-tab-enter {
+  animation: tp-tab-up 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-auth-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.tp-auth-enter {
+  animation: tp-auth-in 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-fade-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-field-enter {
+  animation: tp-fade-in 240ms ease-out both;
+}
+
+@keyframes tp-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-fade-up {
+  animation: tp-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-pop {
+  0% { opacity: 0; transform: scale(0.8); }
+  70% { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.tp-pop {
+  animation: tp-pop 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-bar-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.tp-bar-fill {
+  transform-origin: left center;
+  animation: tp-bar-fill 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* =========================================================
+   Relief Report Remedy Cards & Step List Sync (Section 6)
+   ========================================================= */
+.tp-remedy {
+  animation: tp-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tp-remedy:hover * {
+  animation-play-state: paused;
+}
+
+.tp-steps {
+  counter-reset: tp-step;
+  list-style: none;
+  padding-left: 0;
+}
+
+.tp-step {
+  counter-increment: tp-step;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  color: #5A5280;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.tp-step::before {
+  content: counter(tp-step);
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  box-shadow: 0 4px 10px rgba(109, 74, 224, 0.25);
+}
+
+/* Highlight each step for 100/N % of the N*4s loop */
+@keyframes tp-glow-2 {
+  0%, 49% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  50%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-2 {
+  0%, 49% { transform: scale(1.1); }
+  50%, 100% { transform: scale(1); }
+}
+.tp-steps-2 .tp-step {
+  animation: tp-glow-2 8s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-2 .tp-step::before {
+  animation: tp-badge-2 8s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+@keyframes tp-glow-3 {
+  0%, 32.5% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  33.3%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-3 {
+  0%, 32.5% { transform: scale(1.1); }
+  33.3%, 100% { transform: scale(1); }
+}
+.tp-steps-3 .tp-step {
+  animation: tp-glow-3 12s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-3 .tp-step::before {
+  animation: tp-badge-3 12s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+@keyframes tp-glow-4 {
+  0%, 24.5% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  25%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-4 {
+  0%, 24.5% { transform: scale(1.1); }
+  25%, 100% { transform: scale(1); }
+}
+.tp-steps-4 .tp-step {
+  animation: tp-glow-4 16s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-4 .tp-step::before {
+  animation: tp-badge-4 16s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+/* =========================================================
+   RemedyVisual Scene Animations (Section 6.3)
+   ========================================================= */
+.tp-breath-orb {
+  transform-origin: center;
+  animation: tp-breath 8s ease-in-out infinite;
+}
+@keyframes tp-breath {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.18); opacity: 0.95; }
+}
+
+.tp-touch-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-tglow 1.6s ease-out infinite;
+}
+@keyframes tp-tglow {
+  0% { transform: scale(0.6); opacity: 0.7; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* Cross-fade phase labels/captions (2-phase = 8s, 3-phase = 12s) */
+@keyframes tp-p2-1 {
+  0%, 46% { opacity: 1; }
+  50%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes tp-p2-2 {
+  0%, 46% { opacity: 0; }
+  50%, 96% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes tp-p3-1 {
+  0%, 30% { opacity: 1; }
+  34%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes tp-p3-2 {
+  0%, 30% { opacity: 0; }
+  34%, 63% { opacity: 1; }
+  67%, 100% { opacity: 0; }
+}
+@keyframes tp-p3-3 {
+  0%, 63% { opacity: 0; }
+  67%, 96% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.tp-p2-1 { animation: tp-p2-1 8s ease-in-out infinite; }
+.tp-p2-2 { animation: tp-p2-2 8s ease-in-out infinite; }
+.tp-p3-1 { animation: tp-p3-1 12s ease-in-out infinite; }
+.tp-p3-2 { animation: tp-p3-2 12s ease-in-out infinite; }
+.tp-p3-3 { animation: tp-p3-3 12s ease-in-out infinite; }
+
+/* Shankh Mudra (12s) */
+.tp-sk-rhand {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sk-rhand 12s ease-in-out infinite;
+}
+@keyframes tp-sk-rhand {
+  0% { transform: translateX(42px); opacity: 0.4; }
+  12%, 62% { transform: translateX(0); opacity: 1; }
+  72%, 96% { transform: translate(0, -10px); opacity: 1; }
+  100% { transform: translateX(42px); opacity: 0.4; }
+}
+.tp-sk-fingers {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: tp-sk-fingers 12s ease-in-out infinite;
+}
+@keyframes tp-sk-fingers {
+  0%, 8% { transform: rotate(22deg) scaleX(0.95); }
+  20%, 92% { transform: rotate(0deg) scaleX(1); }
+  100% { transform: rotate(22deg) scaleX(0.95); }
+}
+.tp-sk-mid {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-sk-mid 12s ease-in-out infinite;
+}
+@keyframes tp-sk-mid {
+  0%, 32% { transform: translateY(14px) scaleY(0.65); }
+  42%, 92% { transform: translateY(0) scaleY(1); }
+  100% { transform: translateY(14px) scaleY(0.65); }
+}
+.tp-sk-rthumb {
+  transform-box: fill-box;
+  transform-origin: 10% 80%;
+  animation: tp-sk-rthumb 12s ease-in-out infinite;
+}
+@keyframes tp-sk-rthumb {
+  0%, 32% { transform: rotate(28deg); }
+  44%, 92% { transform: rotate(0deg); }
+  100% { transform: rotate(28deg); }
+}
+.tp-sk-hands {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sk-hands 12s ease-in-out infinite;
+}
+@keyframes tp-sk-hands {
+  0%, 64% { transform: translateY(4px); }
+  74%, 94% { transform: translateY(-10px); }
+  100% { transform: translateY(4px); }
+}
+
+/* Udana Vayu Mudra (12s) */
+.tp-ud-f1 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out infinite;
+}
+.tp-ud-f2 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out 0.3s infinite;
+}
+.tp-ud-f3 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out 0.6s infinite;
+}
+@keyframes tp-ud-curl {
+  0%, 6% { transform: rotate(0deg) scaleY(1); }
+  18%, 90% { transform: rotate(34deg) translate(8px, 14px) scaleY(0.72); }
+  100% { transform: rotate(0deg) scaleY(1); }
+}
+
+/* Hydration (8s) */
+.tp-hy-glass {
+  transform-box: fill-box;
+  transform-origin: 70% 80%;
+  animation: tp-hy-tilt 8s ease-in-out infinite;
+}
+@keyframes tp-hy-tilt {
+  0%, 16% { transform: rotate(0deg) translate(0, 0); }
+  26%, 44% { transform: rotate(-28deg) translate(-10px, -6px); }
+  52%, 100% { transform: rotate(0deg) translate(0, 0); }
+}
+.tp-hy-water {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: tp-hy-level 8s ease-in-out infinite;
+}
+@keyframes tp-hy-level {
+  0% { transform: scaleY(0.35); }
+  16% { transform: scaleY(1); }
+  44% { transform: scaleY(0.45); }
+  100% { transform: scaleY(0.95); }
+}
+.tp-slash-draw {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: tp-slash 8s ease-in-out infinite;
+}
+@keyframes tp-slash {
+  0%, 50% { stroke-dashoffset: 80; }
+  64%, 95% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 80; }
+}
+
+/* Gargle & Tea (8s) */
+.tp-salt-drop {
+  animation: tp-salt 4s ease-in infinite;
+}
+@keyframes tp-salt {
+  0% { transform: translateY(-18px); opacity: 0; }
+  25% { opacity: 1; }
+  80% { transform: translateY(20px); opacity: 0.9; }
+  100% { transform: translateY(24px); opacity: 0; }
+}
+.tp-bubble {
+  animation: tp-bub 2.2s ease-out infinite;
+}
+@keyframes tp-bub {
+  0% { transform: translateY(6px) scale(0.7); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: translateY(-16px) scale(1.2); opacity: 0; }
+}
+
+/* Steam & Vocal Rest (12s) */
+.tp-wisp {
+  stroke-dasharray: 48;
+  animation: tp-wisp 3s ease-in-out infinite;
+}
+@keyframes tp-wisp {
+  0% { stroke-dashoffset: 48; transform: translateY(6px); opacity: 0; }
+  45% { stroke-dashoffset: 0; opacity: 0.85; }
+  100% { stroke-dashoffset: -48; transform: translateY(-12px); opacity: 0; }
+}
+.tp-compress-glow {
+  animation: tp-cglow 2.6s ease-in-out infinite;
+}
+@keyframes tp-cglow {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+/* Clinic Visit (8s, <1Hz calm pulse) */
+.tp-cal-dot1 { animation: tp-cdot 8s ease-in-out 0s infinite; }
+.tp-cal-dot2 { animation: tp-cdot 8s ease-in-out 0.6s infinite; }
+.tp-cal-dot3 { animation: tp-cdot 8s ease-in-out 1.2s infinite; }
+@keyframes tp-cdot {
+  0%, 48% { opacity: 0.25; transform: scale(0.85); }
+  56%, 92% { opacity: 1; transform: scale(1.15); }
+  100% { opacity: 0.25; transform: scale(0.85); }
+}
+
+/* =========================================================
+   Reduced Motion Accessibility (Sections 4c & 6.5)
+   ========================================================= */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .tp-o,
+  .tp-ring,
+  .tp-sc,
+  .tp-sh,
+  .tp-br,
+  .tp-sec,
+  .tp-bob,
+  .tp-helix,
+  .tp-ecg,
+  .tp-cell,
+  .tp-tab-enter,
+  .tp-auth-enter,
+  .tp-field-enter,
+  .tp-fade-up,
+  .tp-pop,
+  .tp-bar-fill,
+  .tp-remedy,
+  .tp-breath-orb,
+  .tp-touch-glow,
+  .tp-p2-1,
+  .tp-p2-2,
+  .tp-p3-1,
+  .tp-p3-2,
+  .tp-p3-3,
+  .tp-sk-rhand,
+  .tp-sk-fingers,
+  .tp-sk-mid,
+  .tp-sk-rthumb,
+  .tp-sk-hands,
+  .tp-ud-f1,
+  .tp-ud-f2,
+  .tp-ud-f3,
+  .tp-hy-glass,
+  .tp-hy-water,
+  .tp-slash-draw,
+  .tp-salt-drop,
+  .tp-bubble,
+  .tp-wisp,
+  .tp-compress-glow,
+  .tp-cal-dot1,
+  .tp-cal-dot2,
+  .tp-cal-dot3,
+  .tp-steps-2 .tp-step,
+  .tp-steps-2 .tp-step::before,
+  .tp-steps-3 .tp-step,
+  .tp-steps-3 .tp-step::before,
+  .tp-steps-4 .tp-step,
+  .tp-steps-4 .tp-step::before {
+    animation: none !important;
   }
 
-  .card-hover:hover {
+  .tp-card-hover:hover {
     transform: none;
+  }
+
+  /* Leave step list un-highlighted */
+  .tp-step {
+    background-color: transparent !important;
+    color: #5A5280 !important;
+    font-weight: 500 !important;
+  }
+
+  /* Show final completed pose in RemedyVisual */
+  .tp-rm-hide {
+    opacity: 0 !important;
+  }
+  .tp-rm-final {
+    opacity: 1 !important;
+  }
+  .tp-slash-draw {
+    stroke-dashoffset: 0 !important;
   }
 }

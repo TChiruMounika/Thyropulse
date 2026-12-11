@@ -68,30 +68,36 @@ export default function CycleTracker() {
   return (
     <div className="space-y-6">
       {/* Top Summary Cards */}
-      <div className="grid sm:grid-cols-3 gap-4 stagger-children">
-        <div className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-rose-500/12 rounded-3xl p-5 shadow-[0_12px_32px_-12px_rgba(244,63,94,0.12)] card-hover">
-          <p className="text-xs font-medium text-slate-500">Average Cycle Length</p>
-          <p className="font-display text-2xl font-bold text-slate-900 mt-1">
-            {summary?.avgCycleLength ?? 28} <span className="text-sm font-normal text-slate-500">days</span>
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div className="tp-card tp-card-hover p-5 tp-fade-up" style={{ animationDelay: '0ms' }}>
+          <p className="text-xs font-medium text-[#5A5280]">Average Cycle Length</p>
+          <p className="text-2xl font-bold text-[#2A2150] mt-1">
+            {summary?.avgCycleLength ?? 28} <span className="text-sm font-normal text-[#5A5280]">days</span>
           </p>
         </div>
 
-        <div className="bg-gradient-to-br from-rose-50/90 via-white/85 to-orange-50/85 backdrop-blur-xl border border-white/90 ring-1 ring-rose-500/15 rounded-3xl p-5 shadow-[0_12px_32px_-12px_rgba(244,63,94,0.14)] card-hover">
-          <p className="text-xs font-medium text-slate-500">Predicted Next Cycle</p>
-          <p className="font-display text-2xl font-bold bg-gradient-to-r from-rose-600 to-orange-500 bg-clip-text text-transparent mt-1">
+        <div
+          className="tp-card tp-card-hover p-5 tp-fade-up"
+          style={{
+            animationDelay: '80ms',
+            background: 'linear-gradient(135deg, rgba(255,241,246,0.92), rgba(255,217,168,0.38))',
+          }}
+        >
+          <p className="text-xs font-medium text-[#5A5280]">Predicted Next Cycle</p>
+          <p className="text-2xl font-bold bg-gradient-to-r from-[#A23FB8] to-[#E879B9] bg-clip-text text-transparent mt-1">
             {summary?.predictedNextDate ? formatDate(summary.predictedNextDate) : 'Log 1st cycle'}
           </p>
         </div>
 
-        <div className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-rose-500/12 rounded-3xl p-5 shadow-[0_12px_32px_-12px_rgba(244,63,94,0.12)] card-hover">
-          <p className="text-xs font-medium text-slate-500">Regularity Status</p>
+        <div className="tp-card tp-card-hover p-5 tp-fade-up" style={{ animationDelay: '160ms' }}>
+          <p className="text-xs font-medium text-[#5A5280]">Regularity Status</p>
           {summary?.irregularCount > 0 ? (
-            <p className="text-sm font-semibold text-amber-600 mt-2 flex items-center gap-1.5">
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#92400E] bg-[#FEF3C7] border border-[#FDE68A] px-3 py-1 rounded-full mt-2">
               <AlertCircle className="w-4 h-4 shrink-0" />
               {summary.irregularCount} irregular cycle(s) flagged
             </p>
           ) : (
-            <p className="text-sm font-semibold text-emerald-600 mt-2 flex items-center gap-1.5">
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full mt-2">
               <CheckCircle2 className="w-4 h-4 shrink-0" />
               Within normal range (21–35d)
             </p>
@@ -102,43 +108,41 @@ export default function CycleTracker() {
       {/* Log New Cycle Form */}
       <form
         onSubmit={handleSubmit}
-        className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-rose-500/12 rounded-3xl p-6 space-y-4 shadow-[0_12px_36px_-12px_rgba(244,63,94,0.12)]"
+        className="tp-card p-[26px] space-y-4"
       >
-        <h2 className="font-display text-lg font-semibold text-slate-900 flex items-center gap-2.5">
-          <span className="p-1.5 rounded-xl bg-rose-50 border border-rose-100 text-rose-500">
-            <PlusCircle className="w-4 h-4" />
-          </span>
+        <h2 className="text-[20px] font-bold tracking-[-0.01em] text-[#2A2150] flex items-center gap-2">
+          <PlusCircle className="w-5 h-5 text-[#E879B9]" />
           Log Monthly Cycle
         </h2>
 
         <div className="grid sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">Start Date *</label>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">Start Date *</label>
             <input
               type="date"
               required
               value={form.startDate}
               onChange={(e) => setForm({ ...form, startDate: e.target.value })}
-              className="w-full bg-white/95 border border-slate-200 rounded-xl px-3.5 py-2 text-sm text-slate-900 shadow-2xs focus:outline-none focus:border-rose-400 focus:ring-4 focus:ring-rose-500/15 transition-all duration-200"
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">End Date (Optional)</label>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">End Date (Optional)</label>
             <input
               type="date"
               value={form.endDate}
               onChange={(e) => setForm({ ...form, endDate: e.target.value })}
-              className="w-full bg-white/95 border border-slate-200 rounded-xl px-3.5 py-2 text-sm text-slate-900 shadow-2xs focus:outline-none focus:border-rose-400 focus:ring-4 focus:ring-rose-500/15 transition-all duration-200"
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">Flow Intensity</label>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">Flow Intensity</label>
             <select
               value={form.flowIntensity}
               onChange={(e) => setForm({ ...form, flowIntensity: e.target.value })}
-              className="w-full bg-white/95 border border-slate-200 rounded-xl px-3.5 py-2 text-sm text-slate-900 shadow-2xs focus:outline-none focus:border-rose-400 focus:ring-4 focus:ring-rose-500/15 transition-all duration-200"
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
             >
               <option value="Light">Light</option>
               <option value="Medium">Medium</option>
@@ -148,7 +152,7 @@ export default function CycleTracker() {
         </div>
 
         <div>
-          <label className="block text-xs font-medium text-slate-700 mb-2">Thyroid-Linked Symptoms</label>
+          <label className="block text-xs font-semibold text-[#2A2150] mb-2">Thyroid-Linked Symptoms</label>
           <div className="flex flex-wrap gap-2">
             {SYMPTOM_OPTIONS.map((symptom) => {
               const active = form.symptoms.includes(symptom);
@@ -157,10 +161,18 @@ export default function CycleTracker() {
                   key={symptom}
                   type="button"
                   onClick={() => toggleSymptom(symptom)}
-                  className={`text-xs px-3.5 py-1.5 rounded-full border transition-all duration-200 active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-400/40 ${
+                  style={
                     active
-                      ? 'bg-gradient-to-r from-rose-500/15 to-orange-400/15 border-rose-300 text-rose-700 font-semibold shadow-2xs'
-                      : 'bg-white border-slate-200 text-slate-600 hover:border-rose-200 hover:text-rose-700 hover:bg-rose-50/40'
+                      ? {
+                          background: 'linear-gradient(135deg, rgba(232, 121, 185, 0.18), rgba(255, 217, 168, 0.55))',
+                          borderColor: '#E879B9',
+                        }
+                      : undefined
+                  }
+                  className={`text-xs min-h-[44px] px-4 py-2 rounded-full border transition-all duration-200 active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E879B9] ${
+                    active
+                      ? 'text-[#2A2150] font-semibold shadow-2xs'
+                      : 'bg-white border-[#6D4AE0]/18 text-[#5A5280] hover:border-[#E879B9] hover:text-[#2A2150] hover:bg-[#FFF1F6]'
                   }`}
                 >
                   {symptom}
@@ -173,58 +185,62 @@ export default function CycleTracker() {
         <button
           type="submit"
           disabled={submitting}
-          className={`btn-shimmer bg-gradient-to-r from-rose-500 via-pink-500 to-orange-400 hover:from-rose-400 hover:via-pink-400 hover:to-orange-300 disabled:opacity-50 disabled:hover:translate-y-0 text-white font-semibold text-sm px-6 py-2.5 rounded-xl shadow-[var(--shadow-rose-btn)] hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-rose-500/30 ${
-            submitting ? 'btn-shimmer-loading' : ''
-          }`}
+          style={{
+            background: 'linear-gradient(135deg, #E879B9, #A23FB8)',
+            boxShadow: '0 10px 24px rgba(232, 121, 185, 0.35)',
+          }}
+          className="min-h-[44px] hover:-translate-y-0.5 hover:brightness-105 active:scale-[0.97] disabled:opacity-50 disabled:hover:translate-y-0 text-white font-semibold text-sm px-6 py-2.5 rounded-[12px] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E879B9]"
         >
           {submitting ? 'Saving...' : 'Save Cycle Entry'}
         </button>
       </form>
 
       {/* Past Cycle Logs */}
-      <div className="bg-white/80 backdrop-blur-xl border border-white/90 ring-1 ring-rose-500/12 rounded-3xl p-6 shadow-[0_12px_36px_-12px_rgba(244,63,94,0.12)]">
-        <h3 className="font-display text-base font-semibold text-slate-900 flex items-center gap-2.5 mb-4">
-          <span className="p-1.5 rounded-xl bg-rose-50 border border-rose-100 text-rose-500">
-            <Calendar className="w-4 h-4" />
-          </span>
+      <div className="tp-card p-[26px]">
+        <h3 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2 mb-4">
+          <Calendar className="w-5 h-5 text-[#E879B9]" />
           Cycle History
         </h3>
 
         {loading ? (
-          <p className="text-sm text-slate-500 animate-pulse">Loading cycle history...</p>
+          <p className="text-sm text-[#5A5280] animate-pulse">Loading cycle history...</p>
         ) : !summary?.logs?.length ? (
-          <p className="text-sm text-slate-500">No cycles logged yet. Add your first entry above.</p>
+          <p className="text-sm text-[#5A5280]">No cycles logged yet. Add your first entry above.</p>
         ) : (
-          <div className="space-y-3 stagger-children">
-            {summary.logs.map((log) => (
+          <div className="space-y-3">
+            {summary.logs.map((log, index) => (
               <div
                 key={log._id}
-                className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-white/90 border border-rose-100/90 shadow-2xs card-hover"
+                style={{ animationDelay: `${index * 80}ms` }}
+                className="tp-fade-up tp-card-hover flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-[18px] bg-white/90 border border-[#6D4AE0]/18"
               >
                 <div>
                   <div className="flex items-center gap-2 flex-wrap">
-                    <span className="text-sm font-semibold text-slate-900">
+                    <span className="text-sm font-semibold text-[#2A2150]">
                       {formatDate(log.startDate)}
                       {log.endDate ? ` → ${formatDate(log.endDate)}` : ''}
                     </span>
-                    <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-100">
+                    <span
+                      className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border border-[#FFD9A8]"
+                      style={{ background: '#FFEBD6', color: '#9A4B0C' }}
+                    >
                       {log.flowIntensity} Flow
                     </span>
                     {log.isIrregular && (
-                      <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700">
+                      <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#FEF3C7] border border-[#FDE68A] text-[#92400E]">
                         Irregular ({log.cycleLengthDays}d)
                       </span>
                     )}
                   </div>
                   {log.symptoms?.length > 0 && (
-                    <p className="text-xs text-slate-600 mt-1">
+                    <p className="text-xs text-[#5A5280] mt-1">
                       Symptoms: {log.symptoms.join(', ')}
                     </p>
                   )}
                 </div>
 
                 {log.cycleLengthDays && !log.isIrregular && (
-                  <span className="text-xs font-semibold text-rose-600">
+                  <span className="text-xs font-semibold text-[#A23FB8]">
                     {log.cycleLengthDays}-day cycle
                   </span>
                 )}
