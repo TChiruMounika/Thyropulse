@@ -52,37 +52,48 @@ const handleAnalyze = async () => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#090d16] text-slate-100">
+    <div className="min-h-screen relative overflow-x-hidden bg-gradient-to-br from-[#F4FBFA] via-[#EEF4FF] to-[#F8F1FF] text-slate-900">
+      {/* Ambient Floating Gradient Orbs */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0" aria-hidden="true">
+        <div className="animate-orb-slow absolute -top-28 -left-24 w-96 h-96 rounded-full bg-teal-200/45 blur-3xl" />
+        <div className="animate-orb-reverse absolute top-1/3 -right-28 w-[28rem] h-[28rem] rounded-full bg-violet-200/40 blur-3xl" />
+        <div className="animate-orb-slow absolute -bottom-32 left-1/3 w-96 h-96 rounded-full bg-sky-200/45 blur-3xl" />
+      </div>
+
       {/* Top Navbar */}
-      <header className="border-b border-slate-800 bg-slate-900/70 backdrop-blur sticky top-0 z-10">
-        <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Activity className="w-6 h-6 text-teal-400" />
-            <span className="font-bold text-lg tracking-tight">ThyroPulse</span>
+      <header className="border-b border-teal-100/80 bg-white/75 backdrop-blur-xl sticky top-0 z-20 shadow-[0_4px_24px_-10px_rgba(13,148,136,0.12)]">
+        <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5 group">
+            <span className="p-1.5 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-500 text-white shadow-sm shadow-teal-500/25 group-hover:scale-105 transition-transform duration-200">
+              <Activity className="w-5 h-5" />
+            </span>
+            <span className="font-display font-bold text-lg tracking-tight bg-gradient-to-r from-teal-600 via-cyan-600 to-violet-600 bg-clip-text text-transparent">
+              ThyroPulse
+            </span>
           </div>
 
-          <nav className="flex items-center gap-1">
+          <nav className="flex items-center gap-1 sm:gap-1.5 bg-slate-100/70 p-1 rounded-2xl border border-white/80 shadow-inner">
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition cursor-pointer ${
+                className={`group relative flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-xl text-sm font-medium transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 ${
                   activeTab === id
-                    ? 'bg-teal-500/15 text-teal-400 border border-teal-500/30'
-                    : 'text-slate-400 hover:text-white hover:bg-slate-800/60'
-                }`}
+                    ? 'bg-white text-teal-700 shadow-sm shadow-teal-500/10 ring-1 ring-teal-500/15 after:scale-x-100'
+                    : 'text-slate-600 hover:text-teal-700 hover:bg-white/60 after:scale-x-0'
+                } after:content-[''] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-0.5 after:rounded-full after:bg-gradient-to-r after:from-teal-500 after:to-violet-500 after:transition-transform after:duration-300 after:ease-out`}
               >
-                <Icon className="w-4 h-4" />
+                <Icon className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
                 <span className="hidden sm:inline">{label}</span>
               </button>
             ))}
           </nav>
 
           <div className="flex items-center gap-3">
-            <span className="text-xs text-slate-400 hidden md:inline">Hi, {user.name}</span>
+            <span className="text-xs font-medium text-slate-600 hidden md:inline">Hi, {user.name}</span>
             <button
               onClick={handleLogout}
-              className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-red-400 px-2.5 py-1.5 rounded-lg border border-slate-800 hover:border-red-500/30 transition cursor-pointer"
+              className="flex items-center gap-1.5 text-xs font-medium text-slate-600 hover:text-rose-600 bg-white/80 hover:bg-rose-50/90 px-3 py-1.5 rounded-xl border border-slate-200/90 hover:border-rose-200 shadow-2xs transition-all duration-200 active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-400/40"
             >
               <LogOut className="w-3.5 h-3.5" />
               Logout
@@ -92,9 +103,9 @@ const handleAnalyze = async () => {
       </header>
 
       {/* Main Content Area */}
-      <main className="max-w-5xl mx-auto px-4 py-8">
+      <main className="relative z-10 max-w-5xl mx-auto px-4 py-8">
         {activeTab === 'check' && (
-  <div className="space-y-6">
+  <div className="space-y-6 animate-tab-enter">
     <div className="grid lg:grid-cols-2 gap-6">
       <VoiceDetector
         voiceMetrics={voiceMetrics}
@@ -111,7 +122,9 @@ const handleAnalyze = async () => {
         type="button"
         disabled={(!voiceMetrics && !cameraResult) || analyzing}
         onClick={handleAnalyze}
-        className="bg-teal-500 hover:bg-teal-400 disabled:opacity-40 text-slate-950 font-bold px-8 py-3 rounded-xl shadow-lg transition cursor-pointer"
+        className={`btn-shimmer bg-gradient-to-r from-teal-500 via-cyan-500 to-violet-500 hover:from-teal-400 hover:via-cyan-400 hover:to-violet-400 disabled:opacity-45 disabled:hover:translate-y-0 disabled:cursor-not-allowed text-white font-semibold px-8 py-3.5 rounded-2xl shadow-[var(--shadow-primary-btn)] hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/30 ${
+          analyzing ? 'btn-shimmer-loading animate-pulse' : ''
+        }`}
       >
         {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
       </button>
@@ -120,8 +133,16 @@ const handleAnalyze = async () => {
     <ReliefReport report={report} />
   </div>
 )}
-        {activeTab === 'cycles' && <CycleTracker />}
-{activeTab === 'history' && <HistoryPanel />}
+        {activeTab === 'cycles' && (
+          <div className="animate-tab-enter">
+            <CycleTracker />
+          </div>
+        )}
+{activeTab === 'history' && (
+          <div className="animate-tab-enter">
+            <HistoryPanel />
+          </div>
+        )}
       </main>
     </div>
   );
