@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --color-ink: #2A2150;
   --color-muted: #5A5280;
   --color-accent: #6D4AE0;
@@ -37,7 +37,7 @@
     background: linear-gradient(135deg, #FBF5FF 0%, #FFF1F6 55%, #FFF6EC 100%);
     background-attachment: fixed;
     color: #2A2150;
-    font-family: "Manrope", system-ui, sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
