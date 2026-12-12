@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import API from '../api';
 import BackgroundScene from './BackgroundScene';
+import HeroParticles from './hero/HeroParticles';
 
 export default function AuthForm({ onAuthSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
@@ -57,8 +58,8 @@ export default function AuthForm({ onAuthSuccess }) {
         <header
           className="sticky top-0 z-30 h-[84px] px-[20px] md:px-[56px] backdrop-blur-md"
           style={{
-            background: 'rgba(251, 245, 255, 0.7)',
-            borderBottom: '1px solid rgba(109, 74, 224, 0.12)',
+            background: 'rgba(251, 245, 255, 0.88)',
+            borderBottom: '1px solid rgba(109, 74, 224, 0.14)',
           }}
         >
           <div className="max-w-[1320px] mx-auto h-full flex items-center justify-between gap-4">
@@ -111,211 +112,7 @@ export default function AuthForm({ onAuthSuccess }) {
         </header>
 
         {/* 3.2 Hero */}
-        <section className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-10 lg:py-12 min-h-[620px] grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] items-center gap-10">
-          <div>
-            <div
-              className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full text-[13px] font-bold text-[#6D4AE0] mb-6"
-              style={{
-                background: 'rgba(255, 255, 255, 0.75)',
-                border: '1px solid rgba(109, 74, 224, 0.18)',
-              }}
-            >
-              <span className="tp-dot w-2 h-2 rounded-full bg-[#E879B9] shrink-0" aria-hidden="true" />
-              <span>Voice &amp; Vision Thyroid Strain Screening</span>
-            </div>
-
-            <h1 className="text-[40px] sm:text-[52px] lg:text-[64px] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#2A2150] mb-5">
-              Hear what your
-              <br />
-              <span
-                className="bg-clip-text text-transparent"
-                style={{ backgroundImage: 'linear-gradient(135deg, #6D4AE0, #D1479B)' }}
-              >
-                thyroid is telling you.
-              </span>
-            </h1>
-
-            <p className="text-[18px] text-[#5A5280] max-w-[520px] leading-relaxed mb-8">
-              A 5-second voice recording and a neck photo give you an instant strain score, plus mudras and home remedies you can start right away.
-            </p>
-
-            <div className="flex flex-wrap items-center gap-4 mb-5">
-              <a
-                href="#signin"
-                className="tp-btn-primary relative overflow-hidden inline-flex items-center justify-center text-[17px] font-bold text-white rounded-[16px] px-[34px] py-[16px] min-h-[52px] focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
-              >
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-0 pointer-events-none overflow-hidden rounded-[16px]"
-                  style={{ transform: 'skewX(-20deg)' }}
-                >
-                  <span
-                    className="tp-sh block h-full w-[60px]"
-                    style={{
-                      background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent)',
-                    }}
-                  />
-                </span>
-                <span className="relative z-10">Get started</span>
-              </a>
-
-              <a
-                href="#how"
-                className="inline-flex items-center justify-center text-[16px] font-bold text-[#6D4AE0] rounded-[16px] px-7 py-3.5 min-h-[52px] border-[1.5px] border-[#6D4AE0] hover:bg-white hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
-                style={{ background: 'rgba(255, 255, 255, 0.8)' }}
-              >
-                See how it works
-              </a>
-            </div>
-
-            <p className="text-[13px] text-[#5A5280]">
-              Wellness screening aid only, not a medical diagnosis.
-            </p>
-          </div>
-
-          {/* Hero Visual (4.2) */}
-          <div className="flex items-center justify-center">
-            <svg
-              viewBox="0 0 560 560"
-              width="560"
-              height="560"
-              aria-hidden="true"
-              style={{ width: 'min(100%, 560px)', height: 'auto', overflow: 'visible' }}
-            >
-              <circle cx="280" cy="290" r="250" fill="none" stroke="rgba(109,74,224,.16)" strokeDasharray="4 10" />
-              <circle className="tp-hl" cx="280" cy="300" r="190" fill="rgba(215,184,255,.35)" />
-              <g
-                transform="translate(118 140) scale(2.7)"
-                fill="none"
-                stroke="url(#yg)"
-                strokeWidth="2.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <circle cx="60" cy="24" r="10" />
-                <path d="M60 36V76M60 46L32 68M60 46L88 68M60 80L22 94L48 100M60 80L98 94L72 100" />
-                <circle cx="30" cy="70" r="3.5" />
-                <circle cx="90" cy="70" r="3.5" />
-                <path d="M12 106H108" strokeWidth="2" opacity=".5" />
-              </g>
-              <circle className="tp-ch" cx="280" cy="268" r="46" fill="#E879B9" fillOpacity=".3" />
-              <g transform="translate(280 270) scale(.34) translate(-100 -90)">
-                <circle className="tp-sec" cx="100" cy="90" r="34" fill="none" stroke="#8B6CF6" strokeWidth="3" />
-                <circle
-                  className="tp-sec"
-                  cx="100"
-                  cy="90"
-                  r="34"
-                  fill="none"
-                  stroke="#E879B9"
-                  strokeWidth="3"
-                  style={{ animationDelay: '-2s' }}
-                />
-                <ellipse
-                  cx="62"
-                  cy="90"
-                  rx="26"
-                  ry="58"
-                  transform="rotate(-10 62 90)"
-                  fill="url(#tg)"
-                  stroke="#8B6CF6"
-                  strokeOpacity=".8"
-                  strokeWidth="3"
-                />
-                <ellipse
-                  cx="138"
-                  cy="90"
-                  rx="26"
-                  ry="58"
-                  transform="rotate(10 138 90)"
-                  fill="url(#tg)"
-                  stroke="#8B6CF6"
-                  strokeOpacity=".8"
-                  strokeWidth="3"
-                />
-                <rect
-                  x="76"
-                  y="84"
-                  width="48"
-                  height="16"
-                  rx="8"
-                  fill="url(#tg)"
-                  stroke="#8B6CF6"
-                  strokeOpacity=".8"
-                  strokeWidth="3"
-                />
-              </g>
-              <ellipse cx="96" cy="100" rx="26" ry="17" fill="url(#tg)" stroke="#8B6CF6" strokeWidth="2" />
-              <path d="M96 117v14" stroke="#8B6CF6" strokeWidth="3" strokeLinecap="round" />
-              <text
-                x="96"
-                y="152"
-                fontSize="12"
-                textAnchor="middle"
-                fill="#5A5280"
-                fontFamily="Manrope,sans-serif"
-                fontWeight="600"
-              >
-                Pituitary
-              </text>
-              <path
-                className="tp-fl"
-                d="M118 112Q190 170 262 252"
-                fill="none"
-                stroke="#8B6CF6"
-                strokeWidth="2"
-                strokeDasharray="6 8"
-              />
-              <circle r="5" fill="#8B6CF6" className="tp-smil-dot">
-                <animateMotion dur="3s" repeatCount="indefinite" path="M118 112Q190 170 262 252" />
-              </circle>
-              <circle cx="190" cy="176" r="5" fill="#8B6CF6" className="tp-smil-static" />
-              <text
-                x="180"
-                y="160"
-                fontSize="12"
-                fill="#5A5280"
-                fontFamily="Manrope,sans-serif"
-                fontWeight="700"
-              >
-                TSH
-              </text>
-              <path
-                className="tp-fl"
-                d="M302 262Q410 250 480 340"
-                fill="none"
-                stroke="#E879B9"
-                strokeWidth="2"
-                strokeDasharray="6 8"
-              />
-              <circle r="5" fill="#E879B9" className="tp-smil-dot">
-                <animateMotion dur="3.4s" repeatCount="indefinite" path="M302 262Q410 250 480 340" />
-              </circle>
-              <circle cx="395" cy="286" r="5" fill="#E879B9" className="tp-smil-static" />
-              <text
-                x="410"
-                y="268"
-                fontSize="12"
-                fill="#5A5280"
-                fontFamily="Manrope,sans-serif"
-                fontWeight="700"
-              >
-                T3 · T4
-              </text>
-              <text
-                x="280"
-                y="500"
-                fontSize="13"
-                textAnchor="middle"
-                fill="#5A5280"
-                fontFamily="Manrope,sans-serif"
-                fontWeight="600"
-              >
-                Throat chakra · Vishuddha
-              </text>
-            </svg>
-          </div>
-        </section>
+        <HeroParticles />
 
         {/* 3.4 Features Row */}
         <section id="features" className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-12">

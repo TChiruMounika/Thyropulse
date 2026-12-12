@@ -51,10 +51,12 @@ client/
       vite.svg
     components/
       AuthForm.jsx
+      BackgroundScene.jsx
       CameraCheck.jsx
       CycleTracker.jsx
       HistoryPanel.jsx
       ReliefReport.jsx
+      RemedyVisual.jsx
       VoiceDetector.jsx
     api.js
     App.css
@@ -91,10 +93,6 @@ README.md
 <files>
 This section contains the contents of the repository's files.
 
-<file path="client/public/favicon.svg">
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" fill="none" viewBox="0 0 48 46"><path fill="#863bff" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z" style="fill:#863bff;fill:color(display-p3 .5252 .23 1);fill-opacity:1"/><mask id="a" width="48" height="46" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M25.842 44.938c-.664.844-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.183c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.498 0-3.579-1.842-3.579H1.133c-.92 0-1.456-1.04-.92-1.787L9.91.473c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.578 1.842 3.578h11.377c.943 0 1.473 1.088.89 1.832L25.843 44.94z" style="fill:#000;fill-opacity:1"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#ede6ff" rx="5.508" ry="14.704" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -4.47 31.516)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#ede6ff" rx="10.399" ry="29.851" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -39.328 7.883)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#7e14ff" rx="5.508" ry="30.487" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -25.913 -14.639)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -32.644 -3.334)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -34.34 30.47)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#ede6ff" rx="14.072" ry="22.078" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="rotate(93.35 24.506 48.493)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx=".387" cy="8.972" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(39.51 .387 8.972)"/></g><g filter="url(#k)"><ellipse cx="47.523" cy="-6.092" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 47.523 -6.092)"/></g><g filter="url(#l)"><ellipse cx="41.412" cy="6.333" fill="#47bfff" rx="5.971" ry="9.665" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 41.412 6.333)"/></g><g filter="url(#m)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#n)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#o)"><ellipse cx="35.651" cy="29.907" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 35.651 29.907)"/></g><g filter="url(#p)"><ellipse cx="38.418" cy="32.4" fill="#47bfff" rx="5.971" ry="15.297" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 38.418 32.4)"/></g></g><defs><filter id="b" width="60.045" height="41.654" x="-19.77" y="16.149" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-54.613" y="-7.533" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-49.64" y="2.03" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-45.045" y="20.029" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-43.513" y="21.178" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="15.756" y="-17.901" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-27.636" y="-22.853" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="20.116" y="-38.415" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="24.641" y="-11.323" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="8.244" y="-2.416" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="18.713" y="10.588" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter></defs></svg>
-</file>
-
 <file path="client/public/icons.svg">
 <svg xmlns="http://www.w3.org/2000/svg">
   <symbol id="bluesky-icon" viewBox="0 0 16 17">
@@ -130,685 +128,486 @@ This section contains the contents of the repository's files.
 <svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
 </file>
 
-<file path="client/src/components/AuthForm.jsx">
-import { useState } from 'react';
-import { Activity, Mail, Lock, User } from 'lucide-react';
-import API from '../api';
+<file path="client/src/components/RemedyVisual.jsx">
+const PHASES_BY_SCENE = {
+  shankh: [
+    { step: 'Step 1', caption: 'Wrap the thumb' },
+    { step: 'Step 2', caption: 'Touch the middle finger' },
+    { step: 'Step 3', caption: 'Hold and breathe' },
+  ],
+  udana: [
+    { step: 'Step 1', caption: 'Fingers to thumb' },
+    { step: 'Step 2', caption: 'Little finger straight' },
+    { step: 'Step 3', caption: 'Rest and breathe' },
+  ],
+  hydration: [
+    { step: 'Step 1', caption: 'Sip slowly' },
+    { step: 'Step 2', caption: 'No cold drinks' },
+  ],
+  gargle: [
+    { step: 'Step 1', caption: 'Salt water gargle' },
+    { step: 'Step 2', caption: 'Ginger-tulsi tea' },
+  ],
+  steam: [
+    { step: 'Step 1', caption: 'Inhale warm steam' },
+    { step: 'Step 2', caption: 'Do not talk' },
+    { step: 'Step 3', caption: 'Warm compress' },
+  ],
+  clinic: [
+    { step: 'Step 1', caption: 'See a specialist' },
+    { step: 'Step 2', caption: 'If it lasts 3 days' },
+  ],
+  breathing: [
+    { step: 'Step 1', caption: 'Breathe in' },
+    { step: 'Step 2', caption: 'Breathe out' },
+  ],
+};
 
-export default function AuthForm({ onAuthSuccess }) {
-  const [isLogin, setIsLogin] = useState(true);
-  const [form, setForm] = useState({ name: '', email: '', password: '' });
-  const [error, setError] = useState('');
-  const [loading, setLoading] = useState(false);
+function getSceneKey(remedy) {
+  const title = (remedy?.title || '').toLowerCase();
+  const category = remedy?.category || '';
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setError('');
-    setLoading(true);
-
-    try {
-      const endpoint = isLogin ? '/auth/login' : '/auth/register';
-      const payload = isLogin
-        ? { email: form.email, password: form.password }
-        : form;
-
-      const { data } = await API.post(endpoint, payload);
-      localStorage.setItem('thyropulse_token', data.token);
-      localStorage.setItem('thyropulse_user', JSON.stringify(data.user));
-      onAuthSuccess(data.user);
-    } catch (err) {
-      setError(err.response?.data?.message || 'Something went wrong. Please try again.');
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  return (
-    <div className="min-h-screen flex items-center justify-center px-4">
-      <div className="w-full max-w-md bg-slate-900/90 border border-slate-800 rounded-2xl p-8 shadow-2xl">
-        <div className="flex items-center justify-center gap-2 mb-2">
-          <Activity className="w-7 h-7 text-teal-400" />
-          <h1 className="text-2xl font-bold tracking-tight text-white">ThyroPulse</h1>
-        </div>
-        <p className="text-center text-sm text-slate-400 mb-6">
-          Voice & Vision Thyroid Strain Screening + Cycle Tracker
-        </p>
-
-        {error && (
-          <div className="mb-4 p-3 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-sm">
-            {error}
-          </div>
-        )}
-
-        <form onSubmit={handleSubmit} className="space-y-4">
-          {!isLogin && (
-            <div>
-              <label className="block text-xs font-medium text-slate-400 mb-1">Full Name</label>
-              <div className="relative">
-                <User className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
-                <input
-                  type="text"
-                  required
-                  value={form.name}
-                  onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  placeholder="Enter your name"
-                  className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
-                />
-              </div>
-            </div>
-          )}
-
-          <div>
-            <label className="block text-xs font-medium text-slate-400 mb-1">Email</label>
-            <div className="relative">
-              <Mail className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
-              <input
-                type="email"
-                required
-                value={form.email}
-                onChange={(e) => setForm({ ...form, email: e.target.value })}
-                placeholder="you@example.com"
-                className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-xs font-medium text-slate-400 mb-1">Password</label>
-            <div className="relative">
-              <Lock className="w-4 h-4 text-slate-500 absolute left-3 top-3" />
-              <input
-                type="password"
-                required
-                minLength={6}
-                value={form.password}
-                onChange={(e) => setForm({ ...form, password: e.target.value })}
-                placeholder="••••••••"
-                className="w-full bg-slate-950 border border-slate-800 rounded-lg pl-10 pr-3 py-2.5 text-sm text-white focus:outline-none focus:border-teal-500"
-              />
-            </div>
-          </div>
-
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full bg-teal-500 hover:bg-teal-400 disabled:opacity-50 text-slate-950 font-semibold py-2.5 rounded-lg transition cursor-pointer"
-          >
-            {loading ? 'Please wait...' : isLogin ? 'Sign In' : 'Create Account'}
-          </button>
-        </form>
-
-        <p className="text-center text-sm text-slate-400 mt-6">
-          {isLogin ? "Don't have an account?" : 'Already have an account?'}{' '}
-          <button
-            type="button"
-            onClick={() => {
-              setIsLogin(!isLogin);
-              setError('');
-            }}
-            className="text-teal-400 hover:underline font-medium cursor-pointer"
-          >
-            {isLogin ? 'Sign up' : 'Sign in'}
-          </button>
-        </p>
-      </div>
-    </div>
-  );
+  if (title.includes('shankh') || title.includes('conch')) return 'shankh';
+  if (title.includes('udana')) return 'udana';
+  if (title.includes('water') && (title.includes('lukewarm') || title.includes('hydration'))) {
+    return 'hydration';
+  }
+  if (title.includes('gargle') || title.includes('ginger') || title.includes('tulsi')) {
+    return 'gargle';
+  }
+  if (title.includes('steam') || title.includes('vocal rest')) return 'steam';
+  if (category === 'Medical Alert') return 'clinic';
+  return 'breathing';
 }
-</file>
 
-<file path="client/src/components/CycleTracker.jsx">
-import { useState, useEffect } from 'react';
-import { Calendar, PlusCircle, AlertCircle, CheckCircle2 } from 'lucide-react';
-import API from '../api';
-
-const SYMPTOM_OPTIONS = [
-  'Neck Tightness',
-  'Fatigue',
-  'Mood Swings',
-  'Voice Hoarseness',
-  'Cramps',
-  'Cold Sensitivity',
-];
-
-export default function CycleTracker() {
-  const [summary, setSummary] = useState(null);
-  const [loading, setLoading] = useState(true);
-  const [submitting, setSubmitting] = useState(false);
-  const [form, setForm] = useState({
-    startDate: '',
-    endDate: '',
-    flowIntensity: 'Medium',
-    symptoms: [],
-  });
-
-  const fetchSummary = async () => {
-    try {
-      const { data } = await API.get('/cycles/summary');
-      setSummary(data);
-    } catch (err) {
-      console.error('Failed to load cycle summary:', err);
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  useEffect(() => {
-    fetchSummary();
-  }, []);
-
-  const toggleSymptom = (symptom) => {
-    setForm((prev) => ({
-      ...prev,
-      symptoms: prev.symptoms.includes(symptom)
-        ? prev.symptoms.filter((s) => s !== symptom)
-        : [...prev.symptoms, symptom],
-    }));
-  };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!form.startDate) return;
-    setSubmitting(true);
-
-    try {
-      await API.post('/cycles', form);
-      setForm({ startDate: '', endDate: '', flowIntensity: 'Medium', symptoms: [] });
-      await fetchSummary();
-    } catch (err) {
-      alert(err.response?.data?.message || 'Failed to save cycle log');
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
-  const formatDate = (d) =>
-    d ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—';
+function PhaseOverlays({ phases }) {
+  const isThree = phases.length === 3;
+  const cls = isThree ? ['tp-p3-1', 'tp-p3-2', 'tp-p3-3'] : ['tp-p2-1', 'tp-p2-2'];
 
   return (
-    <div className="space-y-6">
-      {/* Top Summary Cards */}
-      <div className="grid sm:grid-cols-3 gap-4">
-        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
-          <p className="text-xs text-slate-400">Average Cycle Length</p>
-          <p className="text-2xl font-bold text-white mt-1">
-            {summary?.avgCycleLength ?? 28} <span className="text-sm font-normal text-slate-400">days</span>
-          </p>
-        </div>
-
-        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
-          <p className="text-xs text-slate-400">Predicted Next Cycle</p>
-          <p className="text-2xl font-bold text-teal-400 mt-1">
-            {summary?.predictedNextDate ? formatDate(summary.predictedNextDate) : 'Log 1st cycle'}
-          </p>
-        </div>
-
-        <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5">
-          <p className="text-xs text-slate-400">Regularity Status</p>
-          {summary?.irregularCount > 0 ? (
-            <p className="text-sm font-semibold text-amber-400 mt-2 flex items-center gap-1.5">
-              <AlertCircle className="w-4 h-4 shrink-0" />
-              {summary.irregularCount} irregular cycle(s) flagged
-            </p>
-          ) : (
-            <p className="text-sm font-semibold text-emerald-400 mt-2 flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 shrink-0" />
-              Within normal range (21–35d)
-            </p>
-          )}
-        </div>
-      </div>
-
-      {/* Log New Cycle Form */}
-      <form
-        onSubmit={handleSubmit}
-        className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 space-y-4"
-      >
-        <h2 className="text-lg font-semibold text-white flex items-center gap-2">
-          <PlusCircle className="w-5 h-5 text-teal-400" />
-          Log Monthly Cycle
-        </h2>
-
-        <div className="grid sm:grid-cols-3 gap-4">
-          <div>
-            <label className="block text-xs text-slate-400 mb-1">Start Date *</label>
-            <input
-              type="date"
-              required
-              value={form.startDate}
-              onChange={(e) => setForm({ ...form, startDate: e.target.value })}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
-            />
-          </div>
-
-          <div>
-            <label className="block text-xs text-slate-400 mb-1">End Date (Optional)</label>
-            <input
-              type="date"
-              value={form.endDate}
-              onChange={(e) => setForm({ ...form, endDate: e.target.value })}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
-            />
-          </div>
-
-          <div>
-            <label className="block text-xs text-slate-400 mb-1">Flow Intensity</label>
-            <select
-              value={form.flowIntensity}
-              onChange={(e) => setForm({ ...form, flowIntensity: e.target.value })}
-              className="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-teal-500"
+    <>
+      {/* Top-left Step Chip */}
+      <div className="absolute top-2.5 left-2.5 h-6 min-w-[64px] pointer-events-none">
+        {phases.map((p, idx) => {
+          const isFinal = idx === phases.length - 1;
+          return (
+            <span
+              key={p.step}
+              className={`${cls[idx]} ${
+                isFinal ? 'tp-rm-final' : 'tp-rm-hide'
+              } absolute inset-0 inline-flex items-center justify-center px-2.5 py-0.5 rounded-full text-[11px] font-bold text-[#6D4AE0] bg-white/90 border border-[#6D4AE0]/20 shadow-xs whitespace-nowrap`}
             >
-              <option value="Light">Light</option>
-              <option value="Medium">Medium</option>
-              <option value="Heavy">Heavy</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label className="block text-xs text-slate-400 mb-2">Thyroid-Linked Symptoms</label>
-          <div className="flex flex-wrap gap-2">
-            {SYMPTOM_OPTIONS.map((symptom) => {
-              const active = form.symptoms.includes(symptom);
-              return (
-                <button
-                  key={symptom}
-                  type="button"
-                  onClick={() => toggleSymptom(symptom)}
-                  className={`text-xs px-3 py-1.5 rounded-full border transition cursor-pointer ${
-                    active
-                      ? 'bg-teal-500/20 border-teal-400 text-teal-300'
-                      : 'bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700'
-                  }`}
-                >
-                  {symptom}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        <button
-          type="submit"
-          disabled={submitting}
-          className="bg-teal-500 hover:bg-teal-400 disabled:opacity-50 text-slate-950 font-semibold text-sm px-5 py-2.5 rounded-lg transition cursor-pointer"
-        >
-          {submitting ? 'Saving...' : 'Save Cycle Entry'}
-        </button>
-      </form>
-
-      {/* Past Cycle Logs */}
-      <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
-        <h3 className="text-base font-semibold text-white flex items-center gap-2 mb-4">
-          <Calendar className="w-4 h-4 text-teal-400" />
-          Cycle History
-        </h3>
-
-        {loading ? (
-          <p className="text-sm text-slate-400">Loading cycle history...</p>
-        ) : !summary?.logs?.length ? (
-          <p className="text-sm text-slate-400">No cycles logged yet. Add your first entry above.</p>
-        ) : (
-          <div className="space-y-3">
-            {summary.logs.map((log) => (
-              <div
-                key={log._id}
-                className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-950/70 border border-slate-800"
-              >
-                <div>
-                  <div className="flex items-center gap-2 flex-wrap">
-                    <span className="text-sm font-semibold text-white">
-                      {formatDate(log.startDate)}
-                      {log.endDate ? ` → ${formatDate(log.endDate)}` : ''}
-                    </span>
-                    <span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">
-                      {log.flowIntensity} Flow
-                    </span>
-                    {log.isIrregular && (
-                      <span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400">
-                        Irregular ({log.cycleLengthDays}d)
-                      </span>
-                    )}
-                  </div>
-                  {log.symptoms?.length > 0 && (
-                    <p className="text-xs text-slate-400 mt-1">
-                      Symptoms: {log.symptoms.join(', ')}
-                    </p>
-                  )}
-                </div>
-
-                {log.cycleLengthDays && !log.isIrregular && (
-                  <span className="text-xs font-medium text-teal-400">
-                    {log.cycleLengthDays}-day cycle
-                  </span>
-                )}
-              </div>
-            ))}
-          </div>
-        )}
+              {p.step}
+            </span>
+          );
+        })}
       </div>
-    </div>
+
+      {/* Bottom-center Caption */}
+      <div className="absolute bottom-2 left-1/2 -translate-x-1/2 h-6 w-[210px] pointer-events-none">
+        {phases.map((p, idx) => {
+          const isFinal = idx === phases.length - 1;
+          return (
+            <span
+              key={p.caption}
+              className={`${cls[idx]} ${
+                isFinal ? 'tp-rm-final' : 'tp-rm-hide'
+              } absolute inset-0 inline-flex items-center justify-center px-3 py-0.5 rounded-full text-[11px] font-semibold text-[#2A2150] bg-white/85 border border-[#6D4AE0]/15 shadow-xs whitespace-nowrap`}
+            >
+              {p.caption}
+            </span>
+          );
+        })}
+      </div>
+    </>
   );
 }
-</file>
 
-<file path="client/src/components/HistoryPanel.jsx">
-import { useState, useEffect } from 'react';
-import { History, Mic, Camera, Sparkles } from 'lucide-react';
-import API from '../api';
+function ShankhScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Heart-level outline in Phase 3 */}
+      <g className="tp-p3-3 tp-rm-final">
+        <path
+          d="M160 118 C142 104 128 88 128 74 C128 62 138 54 148 54 C155 54 159 58 160 62 C161 58 165 54 172 54 C182 54 192 62 192 74 C192 88 178 104 160 118 Z"
+          fill="none"
+          stroke="#E879B9"
+          strokeOpacity="0.45"
+          strokeWidth="2"
+          strokeDasharray="4 3"
+        />
+      </g>
 
-export default function HistoryPanel() {
-  const [history, setHistory] = useState([]);
-  const [loading, setLoading] = useState(true);
+      <g className="tp-sk-hands">
+        {/* Left Hand (fist with upright thumb + extending middle finger) */}
+        <g>
+          {/* Left Thumb upright */}
+          <rect x="132" y="48" width="16" height="44" rx="8" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          {/* Left Middle Finger extending in Phase 2 */}
+          <g className="tp-sk-mid">
+            <rect x="115" y="44" width="14" height="42" rx="7" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          </g>
+          {/* Left Palm / Fist */}
+          <rect x="96" y="76" width="52" height="58" rx="18" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          {/* Curled fingers on left fist */}
+          <rect x="98" y="80" width="12" height="22" rx="6" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          <rect x="111" y="82" width="12" height="22" rx="6" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        </g>
 
-  useEffect(() => {
-    const fetchHistory = async () => {
-      try {
-        const { data } = await API.get('/assessment/history');
-        setHistory(data);
-      } catch (err) {
-        console.error('Failed to fetch assessment history:', err);
-      } finally {
-        setLoading(false);
-      }
-    };
-    fetchHistory();
-  }, []);
+        {/* Right Hand sliding in and wrapping left thumb */}
+        <g className="tp-sk-rhand">
+          {/* Right Palm */}
+          <rect x="150" y="74" width="54" height="58" rx="18" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          {/* Four wrapping fingers */}
+          <g className="tp-sk-fingers">
+            <rect x="128" y="56" width="38" height="11" rx="5.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+            <rect x="126" y="68" width="40" height="11" rx="5.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+            <rect x="127" y="80" width="39" height="11" rx="5.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+            <rect x="130" y="92" width="36" height="10" rx="5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          </g>
+          {/* Right Thumb rotating to touch left middle finger tip */}
+          <g className="tp-sk-rthumb">
+            <rect x="121" y="42" width="36" height="13" rx="6.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+          </g>
+        </g>
 
-  const badgeStyles = {
-    Mild: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
-    Moderate: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
-    Severe: 'bg-red-500/15 text-red-400 border-red-500/30',
-  };
+        {/* Fingertip Touch Glow */}
+        <g className="tp-p3-2 tp-rm-hide">
+          <circle cx="122" cy="48" r="10" fill="#8B6CF6" className="tp-touch-glow" />
+        </g>
+        <g className="tp-p3-3 tp-rm-final">
+          <circle cx="122" cy="48" r="9" fill="#E879B9" className="tp-touch-glow" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
+function UdanaScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Phase 1 & 2: Close-up palm-up hand */}
+      <g className="tp-p3-1 tp-rm-hide">
+        {/* Hand */}
+        <rect x="130" y="84" width="60" height="58" rx="18" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        {/* Thumb */}
+        <rect x="174" y="64" width="14" height="36" rx="7" transform="rotate(-24 181 94)" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        {/* Index, Middle, Ring curling in with 0.3s stagger */}
+        <g className="tp-ud-f1">
+          <rect x="166" y="40" width="12" height="48" rx="6" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        </g>
+        <g className="tp-ud-f2">
+          <rect x="150" y="34" width="12" height="52" rx="6" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        </g>
+        <g className="tp-ud-f3">
+          <rect x="134" y="40" width="12" height="48" rx="6" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        </g>
+        {/* Little finger straight */}
+        <rect x="118" y="48" width="11" height="44" rx="5.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <circle cx="182" cy="70" r="10" fill="#8B6CF6" className="tp-touch-glow" />
+      </g>
+
+      {/* Phase 2: Little finger straight guide */}
+      <g className="tp-p3-2 tp-rm-hide">
+        <rect x="130" y="84" width="60" height="58" rx="18" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="174" y="64" width="14" height="36" rx="7" transform="rotate(-24 181 94)" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="166" y="60" width="12" height="32" rx="6" transform="rotate(34 172 88)" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="154" y="58" width="12" height="34" rx="6" transform="rotate(34 160 88)" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="142" y="62" width="12" height="32" rx="6" transform="rotate(34 148 88)" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="118" y="46" width="11" height="46" rx="5.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <line x1="112" y1="44" x2="112" y2="94" stroke="#6D4AE0" strokeWidth="2" strokeDasharray="4 3" />
+        <circle cx="112" cy="44" r="7" fill="#6D4AE0" className="tp-touch-glow" />
+        <circle cx="182" cy="70" r="9" fill="#8B6CF6" className="tp-touch-glow" />
+      </g>
+
+      {/* Phase 3 (also reduced-motion final): Two mirrored hands resting on knees */}
+      <g className="tp-p3-3 tp-rm-final">
+        {/* Soft rounded knee shapes */}
+        <rect x="64" y="96" width="76" height="44" rx="22" fill="#EDE7FF" stroke="#8B6CF6" strokeOpacity="0.4" strokeWidth="1.5" />
+        <rect x="180" y="96" width="76" height="44" rx="22" fill="#EDE7FF" stroke="#8B6CF6" strokeOpacity="0.4" strokeWidth="1.5" />
+        {/* Left hand */}
+        <rect x="82" y="76" width="40" height="36" rx="14" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="74" y="52" width="9" height="30" rx="4.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <circle cx="116" cy="72" r="8" fill="#8B6CF6" className="tp-touch-glow" />
+        {/* Right hand */}
+        <rect x="198" y="76" width="40" height="36" rx="14" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <rect x="237" y="52" width="9" height="30" rx="4.5" fill="#F7D6C4" stroke="#D9A98F" strokeWidth="1.5" />
+        <circle cx="204" cy="72" r="8" fill="#E879B9" className="tp-touch-glow" />
+      </g>
+    </svg>
+  );
+}
+
+function HydrationScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Phase 1: Warm water glass tilting toward head profile */}
+      <g className="tp-p2-1 tp-rm-final">
+        {/* Head Profile Outline */}
+        <path
+          d="M110 48 C126 48 136 60 136 74 C136 82 142 86 144 90 C145 92 140 94 137 95 C137 104 132 110 124 112 L124 130 L94 130 L94 106 C84 100 80 86 82 72 C84 56 96 48 110 48 Z"
+          fill="#F7D6C4"
+          stroke="#D9A98F"
+          strokeWidth="1.5"
+        />
+        {/* Tilting Glass with animated water level + warm steam */}
+        <g className="tp-hy-glass">
+          <path d="M174 64 L214 64 L208 122 L180 122 Z" fill="rgba(255,255,255,0.75)" stroke="#6D4AE0" strokeWidth="1.8" strokeLinejoin="round" />
+          <clipPath id="tpGlassClip">
+            <path d="M176 68 L212 68 L206 120 L182 120 Z" />
+          </clipPath>
+          <g clipPath="url(#tpGlassClip)">
+            <rect x="174" y="76" width="40" height="46" fill="#A5B4FC" fillOpacity="0.65" className="tp-hy-water" />
+            <path d="M174 78 Q184 73 194 78 T214 78" fill="none" stroke="#6D4AE0" strokeWidth="1.6" />
+          </g>
+          {/* Faint warm steam */}
+          <path d="M186 58 Q182 50 186 42" fill="none" stroke="#E879B9" strokeWidth="1.6" strokeLinecap="round" className="tp-wisp" />
+          <path d="M200 58 Q204 50 200 42" fill="none" stroke="#8B6CF6" strokeWidth="1.6" strokeLinecap="round" className="tp-wisp" style={{ animationDelay: '0.8s' }} />
+        </g>
+      </g>
+
+      {/* Phase 2: No cold drinks + muted speaker */}
+      <g className="tp-p2-2 tp-rm-hide">
+        {/* Cold cup with ice & straw */}
+        <g>
+          <path d="M116 62 L154 62 L148 122 L122 122 Z" fill="#E0F2FE" stroke="#075985" strokeWidth="1.8" strokeLinejoin="round" />
+          <line x1="138" y1="42" x2="132" y2="62" stroke="#075985" strokeWidth="2" strokeLinecap="round" />
+          <rect x="126" y="72" width="10" height="10" rx="2" fill="#fff" stroke="#075985" strokeWidth="1" />
+          <rect x="137" y="82" width="10" height="10" rx="2" fill="#fff" stroke="#075985" strokeWidth="1" />
+          {/* Slash line */}
+          <circle cx="135" cy="90" r="36" fill="none" stroke="#BE123C" strokeWidth="2.5" strokeOpacity="0.85" />
+          <line x1="110" y1="65" x2="160" y2="115" stroke="#BE123C" strokeWidth="3" strokeLinecap="round" className="tp-slash-draw" />
+        </g>
+        {/* Muted speaker icon */}
+        <g transform="translate(194, 70)">
+          <polygon points="0,14 10,14 20,4 20,34 10,24 0,24" fill="#EDE7FF" stroke="#6D4AE0" strokeWidth="1.8" strokeLinejoin="round" />
+          <line x1="26" y1="12" x2="38" y2="26" stroke="#BE123C" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="38" y1="12" x2="26" y2="26" stroke="#BE123C" strokeWidth="2.2" strokeLinecap="round" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
+function GargleScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Phase 1: Salt water gargle */}
+      <g className="tp-p2-1 tp-rm-hide">
+        {/* Glass with falling salt grains */}
+        <path d="M84 68 L118 68 L113 122 L89 122 Z" fill="rgba(255,255,255,0.8)" stroke="#6D4AE0" strokeWidth="1.8" strokeLinejoin="round" />
+        <rect x="88" y="86" width="26" height="34" fill="#DDD6FE" fillOpacity="0.65" />
+        <circle cx="95" cy="64" r="2" fill="#6D4AE0" className="tp-salt-drop" />
+        <circle cx="102" cy="60" r="2.2" fill="#8B6CF6" className="tp-salt-drop" style={{ animationDelay: '0.4s' }} />
+        <circle cx="107" cy="66" r="1.8" fill="#6D4AE0" className="tp-salt-drop" style={{ animationDelay: '0.8s' }} />
+
+        {/* Head profile tilted back with glowing throat & gargle bubbles */}
+        <g transform="translate(160, 26)">
+          <path
+            d="M36 22 C54 22 66 36 66 52 C66 60 72 64 74 68 C75 70 70 72 66 74 C66 84 60 92 52 94 L52 114 L20 114 L20 88 C10 80 8 64 10 48 C12 32 22 22 36 22 Z"
+            fill="#F7D6C4"
+            stroke="#D9A98F"
+            strokeWidth="1.5"
+          />
+          {/* Glowing throat */}
+          <ellipse cx="42" cy="96" rx="11" ry="13" fill="#E879B9" fillOpacity="0.45" className="tp-touch-glow" />
+          {/* Rising bubbles */}
+          <circle cx="38" cy="92" r="3.5" fill="#fff" stroke="#6D4AE0" strokeWidth="1.2" className="tp-bubble" />
+          <circle cx="46" cy="86" r="2.8" fill="#fff" stroke="#8B6CF6" strokeWidth="1.2" className="tp-bubble" style={{ animationDelay: '0.7s' }} />
+          <circle cx="41" cy="82" r="2.2" fill="#fff" stroke="#E879B9" strokeWidth="1.2" className="tp-bubble" style={{ animationDelay: '1.3s' }} />
+        </g>
+      </g>
+
+      {/* Phase 2 (also reduced-motion final): Ginger-tulsi tea + quiet mic-off */}
+      <g className="tp-p2-2 tp-rm-final">
+        {/* Cup */}
+        <path d="M104 76 L158 76 C158 106 146 122 131 122 C116 122 104 106 104 76 Z" fill="#FFF6EC" stroke="#9A4B0C" strokeWidth="1.8" />
+        <path d="M158 84 C170 84 170 104 156 104" fill="none" stroke="#9A4B0C" strokeWidth="2" strokeLinecap="round" />
+        {/* Ginger slice & Tulsi leaf */}
+        <ellipse cx="122" cy="96" rx="9" ry="6" fill="#FFD9A8" stroke="#9A4B0C" strokeWidth="1.2" />
+        <path d="M134 98 C134 88 148 86 148 96 C148 102 138 104 134 98 Z" fill="#A7F3D0" stroke="#047857" strokeWidth="1.2" />
+        {/* 3 rising steam wisps */}
+        <path d="M118 68 Q112 56 118 44" fill="none" stroke="#8B6CF6" strokeWidth="1.8" strokeLinecap="round" className="tp-wisp" />
+        <path d="M131 66 Q126 52 132 40" fill="none" stroke="#E879B9" strokeWidth="1.8" strokeLinecap="round" className="tp-wisp" style={{ animationDelay: '0.6s' }} />
+        <path d="M144 68 Q138 56 144 44" fill="none" stroke="#8B6CF6" strokeWidth="1.8" strokeLinecap="round" className="tp-wisp" style={{ animationDelay: '1.2s' }} />
+
+        {/* Quiet mic-off icon */}
+        <g transform="translate(198, 72)">
+          <rect x="8" y="4" width="14" height="22" rx="7" fill="#EDE7FF" stroke="#6D4AE0" strokeWidth="1.8" />
+          <path d="M3 18 C3 28 27 28 27 18" fill="none" stroke="#6D4AE0" strokeWidth="1.8" strokeLinecap="round" />
+          <line x1="15" y1="26" x2="15" y2="34" stroke="#6D4AE0" strokeWidth="1.8" strokeLinecap="round" />
+          <line x1="4" y1="4" x2="26" y2="30" stroke="#BE123C" strokeWidth="2.2" strokeLinecap="round" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
+function SteamScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Phase 1: Inhale warm steam */}
+      <g className="tp-p3-1 tp-rm-hide">
+        {/* Bowl */}
+        <path d="M98 104 L164 104 C162 124 148 132 131 132 C114 132 100 124 98 104 Z" fill="#EDE7FF" stroke="#6D4AE0" strokeWidth="1.8" />
+        {/* 3 sine-wave steam wisps */}
+        <path d="M114 96 Q106 82 116 68 T118 42" fill="none" stroke="#8B6CF6" strokeWidth="2" strokeLinecap="round" className="tp-wisp" />
+        <path d="M131 96 Q124 80 134 64 T136 38" fill="none" stroke="#E879B9" strokeWidth="2" strokeLinecap="round" className="tp-wisp" style={{ animationDelay: '0.5s' }} />
+        <path d="M148 96 Q140 82 150 68 T152 44" fill="none" stroke="#8B6CF6" strokeWidth="2" strokeLinecap="round" className="tp-wisp" style={{ animationDelay: '1s' }} />
+        {/* Face profile */}
+        <path
+          d="M196 40 C178 40 166 52 166 68 C166 76 160 80 158 84 C157 86 162 88 166 90 C166 98 172 104 180 106 L180 124 L212 124 L212 96 C220 90 224 76 222 62 C220 48 210 40 196 40 Z"
+          fill="#F7D6C4"
+          stroke="#D9A98F"
+          strokeWidth="1.5"
+        />
+      </g>
+
+      {/* Phase 2: Do not talk or whisper */}
+      <g className="tp-p3-2 tp-rm-hide">
+        {/* Friendly Lips Icon */}
+        <path
+          d="M118 86 C134 72 150 74 160 80 C170 74 186 72 202 86 C188 102 172 106 160 106 C148 106 132 102 118 86 Z"
+          fill="#FFC2D6"
+          stroke="#BE123C"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+        />
+        <path d="M122 86 Q160 92 198 86" fill="none" stroke="#BE123C" strokeWidth="1.5" />
+        {/* No-speaking slash pulsing */}
+        <circle cx="160" cy="88" r="42" fill="none" stroke="#6D4AE0" strokeWidth="2.5" className="tp-touch-glow" />
+        <line x1="128" y1="56" x2="192" y2="120" stroke="#BE123C" strokeWidth="3.5" strokeLinecap="round" />
+      </g>
+
+      {/* Phase 3 (also reduced-motion final): Warm compress on neck */}
+      <g className="tp-p3-3 tp-rm-final">
+        {/* Neck & Chin Outline */}
+        <path
+          d="M128 38 C128 58 136 74 160 76 C184 74 192 58 192 38"
+          fill="#F7D6C4"
+          stroke="#D9A98F"
+          strokeWidth="1.5"
+        />
+        <path
+          d="M138 72 L134 114 L106 130 L214 130 L186 114 L182 72 Z"
+          fill="#F7D6C4"
+          stroke="#D9A98F"
+          strokeWidth="1.5"
+          strokeLinejoin="round"
+        />
+        {/* Warm peach compress on front of neck */}
+        <rect
+          x="136"
+          y="88"
+          width="48"
+          height="24"
+          rx="10"
+          fill="#FFD9A8"
+          stroke="#9A4B0C"
+          strokeWidth="1.6"
+          className="tp-compress-glow"
+          style={{ transformBox: 'fill-box', transformOrigin: 'center' }}
+        />
+      </g>
+    </svg>
+  );
+}
+
+function ClinicScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      {/* Phase 1 (also reduced-motion final): Medical cross with calm rose pulse & heartbeat line */}
+      <g className="tp-p2-1 tp-rm-final">
+        <circle cx="160" cy="84" r="36" fill="#FFE4E6" stroke="#E879B9" strokeWidth="2" className="tp-touch-glow" />
+        <circle cx="160" cy="84" r="32" fill="#fff" stroke="#FECDD3" strokeWidth="2" />
+        <rect x="153" y="64" width="14" height="40" rx="5" fill="#BE123C" fillOpacity="0.85" />
+        <rect x="140" y="77" width="40" height="14" rx="5" fill="#BE123C" fillOpacity="0.85" />
+        <path
+          d="M72 126 H124 L132 114 L140 134 L148 118 L154 126 H248"
+          fill="none"
+          stroke="#E879B9"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </g>
+
+      {/* Phase 2: Calendar with 3 day-dots lighting up one by one */}
+      <g className="tp-p2-2 tp-rm-hide">
+        <rect x="108" y="42" width="104" height="90" rx="16" fill="#fff" stroke="#6D4AE0" strokeOpacity="0.35" strokeWidth="2" />
+        <path d="M108 64 H212" stroke="#6D4AE0" strokeOpacity="0.25" strokeWidth="1.8" />
+        <rect x="128" y="34" width="8" height="16" rx="4" fill="#6D4AE0" />
+        <rect x="184" y="34" width="8" height="16" rx="4" fill="#6D4AE0" />
+        {/* 3 day dots */}
+        <circle cx="132" cy="96" r="8" fill="#E879B9" className="tp-cal-dot1" style={{ transformBox: 'fill-box', transformOrigin: 'center' }} />
+        <circle cx="160" cy="96" r="8" fill="#A23FB8" className="tp-cal-dot2" style={{ transformBox: 'fill-box', transformOrigin: 'center' }} />
+        <circle cx="188" cy="96" r="8" fill="#6D4AE0" className="tp-cal-dot3" style={{ transformBox: 'fill-box', transformOrigin: 'center' }} />
+      </g>
+    </svg>
+  );
+}
+
+function BreathingScene() {
+  return (
+    <svg viewBox="0 0 320 180" className="relative z-10 w-full h-full" aria-hidden="true">
+      <circle
+        cx="160"
+        cy="88"
+        r="34"
+        fill="none"
+        stroke="#8B6CF6"
+        strokeWidth="2"
+        className="tp-touch-glow"
+      />
+      <circle
+        cx="160"
+        cy="88"
+        r="28"
+        fill="#EDE7FF"
+        stroke="#6D4AE0"
+        strokeWidth="2"
+        className="tp-breath-orb"
+      />
+      <circle cx="160" cy="88" r="12" fill="#8B6CF6" fillOpacity="0.65" />
+    </svg>
+  );
+}
+
+export default function RemedyVisual({ remedy }) {
+  const sceneKey = getSceneKey(remedy);
+  const phases = PHASES_BY_SCENE[sceneKey] || PHASES_BY_SCENE.breathing;
 
   return (
-    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
-      <h2 className="text-lg font-semibold text-white flex items-center gap-2 mb-5">
-        <History className="w-5 h-5 text-teal-400" />
-        Past Voice & Camera Screenings
-      </h2>
+    <div
+      role="img"
+      aria-label={`Animated guide: ${remedy?.title || ''}`}
+      className="relative mb-3 overflow-hidden w-full"
+      style={{
+        aspectRatio: '16 / 9',
+        maxHeight: 190,
+        borderRadius: 16,
+        background: 'linear-gradient(135deg, #F6F0FF, #FFF1F6)',
+        border: '1px solid rgba(109, 74, 224, 0.18)',
+      }}
+    >
+      {/* Breathing Orb Backdrop */}
+      <div
+        aria-hidden="true"
+        className="tp-breath-orb absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-36 h-36 rounded-full pointer-events-none"
+        style={{ background: 'radial-gradient(circle, #D7B8FF, transparent 70%)' }}
+      />
 
-      {loading ? (
-        <p className="text-sm text-slate-400">Loading your past reports...</p>
-      ) : history.length === 0 ? (
-        <p className="text-sm text-slate-400">
-          No screenings recorded yet. Run your first check in the Instant Check tab!
-        </p>
-      ) : (
-        <div className="space-y-4">
-          {history.map((item) => (
-            <div
-              key={item._id}
-              className="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-3"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-xs text-slate-400">
-                  {new Date(item.createdAt).toLocaleString('en-IN', {
-                    day: 'numeric',
-                    month: 'short',
-                    year: 'numeric',
-                    hour: '2-digit',
-                    minute: '2-digit',
-                  })}
-                </span>
+      {sceneKey === 'shankh' && <ShankhScene />}
+      {sceneKey === 'udana' && <UdanaScene />}
+      {sceneKey === 'hydration' && <HydrationScene />}
+      {sceneKey === 'gargle' && <GargleScene />}
+      {sceneKey === 'steam' && <SteamScene />}
+      {sceneKey === 'clinic' && <ClinicScene />}
+      {sceneKey === 'breathing' && <BreathingScene />}
 
-                <div className="flex items-center gap-2">
-                  <span className="text-sm font-bold text-white">
-                    Score: {item.totalSeverityScore}/100
-                  </span>
-                  <span
-                    className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
-                      badgeStyles[item.severityLevel] || badgeStyles.Mild
-                    }`}
-                  >
-                    {item.severityLevel}
-                  </span>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap gap-4 text-xs text-slate-300">
-                <span className="flex items-center gap-1.5">
-                  <Mic className="w-3.5 h-3.5 text-teal-400" />
-                  Voice: {item.voiceMetrics?.voiceScore ?? 0}/100
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <Camera className="w-3.5 h-3.5 text-teal-400" />
-                  Camera: {item.cameraResult?.cameraScore ?? 0}/100
-                </span>
-              </div>
-
-              {item.suggestedRemedies?.length > 0 && (
-                <div className="pt-2 border-t border-slate-800/80 flex items-start gap-2 text-xs text-slate-400">
-                  <Sparkles className="w-3.5 h-3.5 text-teal-400 shrink-0 mt-0.5" />
-                  <span>
-                    Suggested:{' '}
-                    <strong className="text-slate-200 font-medium">
-                      {item.suggestedRemedies.map((r) => r.title).join(' • ')}
-                    </strong>
-                  </span>
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-      )}
+      <PhaseOverlays phases={phases} />
     </div>
   );
-}
-</file>
-
-<file path="client/src/api.js">
-import axios from 'axios';
-
-const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
-});
-
-API.interceptors.request.use((req) => {
-  const token = localStorage.getItem('thyropulse_token');
-  if (token) {
-    req.headers.Authorization = `Bearer ${token}`;
-  }
-  return req;
-});
-
-export default API;
-</file>
-
-<file path="client/src/App.css">
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
-
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-}
-
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
-  }
-}
-
-#center {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
-}
-
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
-}
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
-}
-
-.ticks {
-  position: relative;
-  width: 100%;
-
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
-  }
-
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
-  }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
-  }
-}
-</file>
-
-<file path="client/src/index.css">
-@import "tailwindcss";
-
-body {
-  background-color: #090d16;
-  color: #f1f5f9;
-  font-family: system-ui, -apple-system, sans-serif;
 }
 </file>
 
@@ -861,22 +660,6 @@ dist-ssr
     "react/only-export-components": ["warn", { "allowConstantExport": true }]
   }
 }
-</file>
-
-<file path="client/index.html">
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>client</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
 </file>
 
 <file path="client/package.json">
@@ -939,6 +722,9 @@ export default defineConfig({
 </file>
 
 <file path="server/config/db.js">
+const dns = require('dns');
+dns.setServers(['8.8.8.8', '1.1.1.1']);
+
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
@@ -1392,6 +1178,1224 @@ node seedRemedies.js
 npm run dev
 </file>
 
+<file path="client/public/favicon.svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#090d16" />
+  <path d="M12 34h10l5-16 10 28 5-12h10" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
+</file>
+
+<file path="client/src/components/BackgroundScene.jsx">
+function BohrAtom({ width, style, delay = '0s' }) {
+  return (
+    <svg
+      className="tp-bob"
+      width={width}
+      height={width}
+      viewBox="-60 -60 120 120"
+      style={{ position: 'absolute', opacity: 0.6, animationDelay: delay, ...style }}
+      aria-hidden="true"
+    >
+      <g transform="rotate(0)">
+        <ellipse rx="50" ry="18" fill="none" stroke="#8B6CF6" strokeOpacity=".5" strokeWidth="1.6" />
+        <circle r="3.6" fill="#E879B9" className="tp-smil-dot">
+          <animateMotion dur="3.6s" repeatCount="indefinite" path="M-50 0a50 18 0 1 0 100 0a50 18 0 1 0 -100 0" />
+        </circle>
+        <circle cx="50" cy="0" r="3.6" fill="#E879B9" className="tp-smil-static" />
+      </g>
+      <g transform="rotate(60)">
+        <ellipse rx="50" ry="18" fill="none" stroke="#8B6CF6" strokeOpacity=".5" strokeWidth="1.6" />
+        <circle r="3.6" fill="#E879B9" className="tp-smil-dot">
+          <animateMotion dur="4.6s" repeatCount="indefinite" path="M-50 0a50 18 0 1 0 100 0a50 18 0 1 0 -100 0" />
+        </circle>
+        <circle cx="50" cy="0" r="3.6" fill="#E879B9" className="tp-smil-static" />
+      </g>
+      <g transform="rotate(120)">
+        <ellipse rx="50" ry="18" fill="none" stroke="#8B6CF6" strokeOpacity=".5" strokeWidth="1.6" />
+        <circle r="3.6" fill="#E879B9" className="tp-smil-dot">
+          <animateMotion dur="5.8s" repeatCount="indefinite" path="M-50 0a50 18 0 1 0 100 0a50 18 0 1 0 -100 0" />
+        </circle>
+        <circle cx="50" cy="0" r="3.6" fill="#E879B9" className="tp-smil-static" />
+      </g>
+      <circle r="7" fill="#8B6CF6" fillOpacity=".85" />
+      <circle r="2.5" cx="-2" cy="-2" fill="#fff" fillOpacity=".8" />
+    </svg>
+  );
+}
+
+export default function BackgroundScene({ variant = 'app' }) {
+  return (
+    <div
+      style={{
+        position: 'fixed',
+        inset: 0,
+        zIndex: 0,
+        pointerEvents: 'none',
+        overflow: 'hidden',
+      }}
+      aria-hidden="true"
+    >
+      {/* Shared gradient defs (used by Hero visual and BackgroundScene) */}
+      <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true">
+        <defs>
+          <linearGradient id="yg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120">
+            <stop offset="0" stopColor="#8B6CF6" />
+            <stop offset="1" stopColor="#E879B9" />
+          </linearGradient>
+          <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#8B6CF6" stopOpacity=".6" />
+            <stop offset="1" stopColor="#E879B9" stopOpacity=".35" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      {/* Three floating gradient orbs */}
+      <div
+        className="tp-o tp-o1"
+        style={{ width: 480, height: 480, left: -100, top: -140, background: '#D7B8FF' }}
+      />
+      <div
+        className="tp-o tp-o2"
+        style={{ width: 540, height: 540, right: -140, top: 80, background: '#FFC2D6' }}
+      />
+      <div
+        className="tp-o tp-o3"
+        style={{ width: 420, height: 420, left: '33.33%', bottom: -220, background: '#FFD9A8' }}
+      />
+
+      {/* Scrolling DNA Double Helix (hidden below 1024px) */}
+      <svg
+        width="60"
+        height="900"
+        viewBox="0 0 60 900"
+        className="hidden lg:block"
+        style={{ position: 'absolute', left: 0, top: 0, height: '100%', opacity: 0.45 }}
+        aria-hidden="true"
+      >
+        <defs>
+          <pattern id="hx" width="60" height="240" patternUnits="userSpaceOnUse">
+            <line x1="30.0" y1="10" x2="30.0" y2="10" stroke="#8B6CF6" strokeOpacity="0.60" strokeWidth="1.5" />
+            <circle cx="30.0" cy="10" r="4.6" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="30.0" cy="10" r="3.0" fill="#E879B9" fillOpacity=".7" />
+            <line x1="40.0" y1="30" x2="20.0" y2="30" stroke="#8B6CF6" strokeOpacity="0.55" strokeWidth="1.5" />
+            <circle cx="40.0" cy="30" r="4.5" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="20.0" cy="30" r="3.1" fill="#E879B9" fillOpacity=".7" />
+            <line x1="47.3" y1="50" x2="12.7" y2="50" stroke="#8B6CF6" strokeOpacity="0.43" strokeWidth="1.5" />
+            <circle cx="47.3" cy="50" r="4.2" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="12.7" cy="50" r="3.4" fill="#E879B9" fillOpacity=".7" />
+            <line x1="50.0" y1="70" x2="10.0" y2="70" stroke="#8B6CF6" strokeOpacity="0.25" strokeWidth="1.5" />
+            <circle cx="50.0" cy="70" r="3.8" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="10.0" cy="70" r="3.8" fill="#E879B9" fillOpacity=".7" />
+            <line x1="47.3" y1="90" x2="12.7" y2="90" stroke="#8B6CF6" strokeOpacity="0.42" strokeWidth="1.5" />
+            <circle cx="47.3" cy="90" r="3.4" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="12.7" cy="90" r="4.2" fill="#E879B9" fillOpacity=".7" />
+            <line x1="40.0" y1="110" x2="20.0" y2="110" stroke="#8B6CF6" strokeOpacity="0.55" strokeWidth="1.5" />
+            <circle cx="40.0" cy="110" r="3.1" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="20.0" cy="110" r="4.5" fill="#E879B9" fillOpacity=".7" />
+            <line x1="30.0" y1="130" x2="30.0" y2="130" stroke="#8B6CF6" strokeOpacity="0.60" strokeWidth="1.5" />
+            <circle cx="30.0" cy="130" r="3.0" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="30.0" cy="130" r="4.6" fill="#E879B9" fillOpacity=".7" />
+            <line x1="20.0" y1="150" x2="40.0" y2="150" stroke="#8B6CF6" strokeOpacity="0.55" strokeWidth="1.5" />
+            <circle cx="20.0" cy="150" r="3.1" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="40.0" cy="150" r="4.5" fill="#E879B9" fillOpacity=".7" />
+            <line x1="12.7" y1="170" x2="47.3" y2="170" stroke="#8B6CF6" strokeOpacity="0.43" strokeWidth="1.5" />
+            <circle cx="12.7" cy="170" r="3.4" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="47.3" cy="170" r="4.2" fill="#E879B9" fillOpacity=".7" />
+            <line x1="10.0" y1="190" x2="50.0" y2="190" stroke="#8B6CF6" strokeOpacity="0.25" strokeWidth="1.5" />
+            <circle cx="10.0" cy="190" r="3.8" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="50.0" cy="190" r="3.8" fill="#E879B9" fillOpacity=".7" />
+            <line x1="12.7" y1="210" x2="47.3" y2="210" stroke="#8B6CF6" strokeOpacity="0.43" strokeWidth="1.5" />
+            <circle cx="12.7" cy="210" r="4.2" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="47.3" cy="210" r="3.4" fill="#E879B9" fillOpacity=".7" />
+            <line x1="20.0" y1="230" x2="40.0" y2="230" stroke="#8B6CF6" strokeOpacity="0.55" strokeWidth="1.5" />
+            <circle cx="20.0" cy="230" r="4.5" fill="#8B6CF6" fillOpacity=".7" />
+            <circle cx="40.0" cy="230" r="3.1" fill="#E879B9" fillOpacity=".7" />
+          </pattern>
+        </defs>
+        <rect className="tp-helix" width="60" height="1500" fill="url(#hx)" />
+      </svg>
+
+      {/* T4 Hormone Molecule (hidden below 1024px) */}
+      <svg
+        className="tp-bob hidden lg:block"
+        width="230"
+        height="104"
+        viewBox="0 0 200 90"
+        style={{ position: 'absolute', left: '4.86%', top: '47.78%', opacity: 0.55 }}
+        aria-hidden="true"
+      >
+        <g fill="none" stroke="#8B6CF6" strokeWidth="2" strokeLinejoin="round">
+          <polygon points="64.0,36.0 52.0,56.8 28.0,56.8 16.0,36.0 28.0,15.2 52.0,15.2" />
+          <polygon points="136.0,36.0 124.0,56.8 100.0,56.8 88.0,36.0 100.0,15.2 124.0,15.2" />
+          <path d="M64 36h6M82 36h6" />
+          <circle cx="76" cy="36" r="5" />
+          <path d="M136 36l14-13 14 13 14-13" />
+          <path d="M28 57l-7 19M52 57l9 19M100 57l-7 19M124 57l9 19" />
+        </g>
+        <circle cx="61" cy="76" r="7" fill="#8B6CF6" fillOpacity=".6" />
+        <text x="61" y="79" fontSize="9" textAnchor="middle" fill="#fff" fontFamily="sans-serif">
+          I
+        </text>
+        <circle cx="19" cy="76" r="7" fill="#8B6CF6" fillOpacity=".6" />
+        <text x="19" y="79" fontSize="9" textAnchor="middle" fill="#fff" fontFamily="sans-serif">
+          I
+        </text>
+        <circle cx="133" cy="76" r="7" fill="#8B6CF6" fillOpacity=".6" />
+        <text x="133" y="79" fontSize="9" textAnchor="middle" fill="#fff" fontFamily="sans-serif">
+          I
+        </text>
+        <circle cx="91" cy="76" r="7" fill="#8B6CF6" fillOpacity=".6" />
+        <text x="91" y="79" fontSize="9" textAnchor="middle" fill="#fff" fontFamily="sans-serif">
+          I
+        </text>
+      </svg>
+
+      {/* Water Molecule (hidden below 1024px) */}
+      <svg
+        className="tp-bob hidden lg:block"
+        width="90"
+        height="70"
+        viewBox="0 0 90 70"
+        style={{ position: 'absolute', left: '70.14%', top: '4.44%', opacity: 0.55, animationDelay: '-3s' }}
+        aria-hidden="true"
+      >
+        <g stroke="#8B6CF6" strokeWidth="2">
+          <path d="M45 30L18 52M45 30L72 52" />
+        </g>
+        <circle cx="45" cy="28" r="14" fill="#E879B9" fillOpacity=".55" />
+        <circle cx="16" cy="54" r="8" fill="#8B6CF6" fillOpacity=".6" />
+        <circle cx="74" cy="54" r="8" fill="#8B6CF6" fillOpacity=".6" />
+      </svg>
+
+      {/* Bohr Atoms */}
+      <BohrAtom width={130} style={{ right: '5.55%', top: '7.78%' }} delay="0s" />
+      <BohrAtom width={100} style={{ left: '10.42%', top: '25.56%' }} delay="-2s" />
+      <BohrAtom width={80} style={{ left: '44.44%', top: '2.67%' }} delay="-4s" />
+      <BohrAtom width={110} style={{ right: '5.55%', top: '62.22%' }} delay="-1s" />
+
+      {/* Four Yoga Postures (hidden below 1024px) */}
+      {/* 1. Vrikshasana / Tree */}
+      <div
+        className="tp-yg hidden lg:block"
+        style={{ position: 'absolute', left: '4.86%', top: '71.11%', width: 150, height: 150, animationDelay: '-1s' }}
+      >
+        <div
+          className="tp-hl"
+          style={{
+            position: 'absolute',
+            inset: '6%',
+            borderRadius: '50%',
+            background: 'radial-gradient(circle, rgba(215,184,255,.6), transparent 70%)',
+          }}
+        />
+        <svg
+          viewBox="0 0 120 120"
+          width="150"
+          height="150"
+          style={{ position: 'relative', opacity: 0.42 }}
+          fill="none"
+          stroke="url(#yg)"
+          strokeWidth="5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="60" cy="28" r="9" />
+          <path d="M60 39V74M60 42L44 14M60 42L76 14M44 14L60 2L76 14M60 74V114M60 74L86 90L62 98" />
+        </svg>
+      </div>
+
+      {/* 2. Bhujangasana / Cobra */}
+      <div
+        className="tp-yg hidden lg:block"
+        style={{ position: 'absolute', left: '29.17%', top: '81.11%', width: 150, height: 150, animationDelay: '-4s' }}
+      >
+        <div
+          className="tp-hl"
+          style={{
+            position: 'absolute',
+            inset: '6%',
+            borderRadius: '50%',
+            background: 'radial-gradient(circle, rgba(215,184,255,.6), transparent 70%)',
+          }}
+        />
+        <svg
+          viewBox="0 0 120 120"
+          width="150"
+          height="150"
+          style={{ position: 'relative', opacity: 0.42 }}
+          fill="none"
+          stroke="url(#yg)"
+          strokeWidth="5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="94" cy="38" r="9" />
+          <path d="M14 104H112" strokeWidth="2" opacity=".5" />
+          <path d="M18 100L62 98Q84 94 90 50M70 98L78 70" />
+        </svg>
+      </div>
+
+      {/* 3. Sarvangasana / Shoulder Stand */}
+      <div
+        className="tp-yg hidden lg:block"
+        style={{ position: 'absolute', left: '72.22%', top: '80%', width: 150, height: 150, animationDelay: '-2s' }}
+      >
+        <div
+          className="tp-hl"
+          style={{
+            position: 'absolute',
+            inset: '6%',
+            borderRadius: '50%',
+            background: 'radial-gradient(circle, rgba(215,184,255,.6), transparent 70%)',
+          }}
+        />
+        <svg
+          viewBox="0 0 120 120"
+          width="150"
+          height="150"
+          style={{ position: 'relative', opacity: 0.42 }}
+          fill="none"
+          stroke="url(#yg)"
+          strokeWidth="5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="24" cy="96" r="8" />
+          <path d="M12 108H112" strokeWidth="2" opacity=".5" />
+          <path d="M34 104L56 92L62 20M44 102L52 94M62 20L68 12" />
+        </svg>
+      </div>
+
+      {/* 4. Padmasana / Lotus */}
+      <div
+        className="tp-yg hidden lg:block"
+        style={{ position: 'absolute', right: '1.39%', top: '42.22%', width: 120, height: 120, animationDelay: '-5s' }}
+      >
+        <div
+          className="tp-hl"
+          style={{
+            position: 'absolute',
+            inset: '6%',
+            borderRadius: '50%',
+            background: 'radial-gradient(circle, rgba(215,184,255,.6), transparent 70%)',
+          }}
+        />
+        <svg
+          viewBox="0 0 120 120"
+          width="120"
+          height="120"
+          style={{ position: 'relative', opacity: 0.38 }}
+          fill="none"
+          stroke="url(#yg)"
+          strokeWidth="5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="60" cy="24" r="10" />
+          <path d="M60 36V76M60 46L32 68M60 46L88 68M60 80L22 94L48 100M60 80L98 94L72 100" />
+          <circle cx="30" cy="70" r="3.5" />
+          <circle cx="90" cy="70" r="3.5" />
+          <path d="M12 106H108" strokeWidth="2" opacity=".5" />
+        </svg>
+      </div>
+
+      {/* Logged-in App Organ & ECG Accent */}
+      {variant !== 'landing' && (
+        <>
+          <svg
+            className="tp-br"
+            width="340"
+            height="306"
+            viewBox="0 0 200 180"
+            style={{
+              position: 'absolute',
+              right: '-20px',
+              top: '-46px',
+              width: 'clamp(220px, 28vw, 340px)',
+              height: 'auto',
+              opacity: 0.45,
+              overflow: 'visible',
+            }}
+            aria-hidden="true"
+          >
+            <circle className="tp-sec" cx="100" cy="90" r="34" fill="none" stroke="#8B6CF6" strokeWidth="2" />
+            <circle
+              className="tp-sec"
+              cx="100"
+              cy="90"
+              r="34"
+              fill="none"
+              stroke="#E879B9"
+              strokeWidth="2"
+              style={{ animationDelay: '-2s' }}
+            />
+            <ellipse
+              cx="62"
+              cy="90"
+              rx="26"
+              ry="58"
+              transform="rotate(-10 62 90)"
+              fill="url(#tg)"
+              stroke="#8B6CF6"
+              strokeOpacity=".7"
+              strokeWidth="2"
+            />
+            <ellipse
+              cx="138"
+              cy="90"
+              rx="26"
+              ry="58"
+              transform="rotate(10 138 90)"
+              fill="url(#tg)"
+              stroke="#8B6CF6"
+              strokeOpacity=".7"
+              strokeWidth="2"
+            />
+            <rect
+              x="76"
+              y="84"
+              width="48"
+              height="16"
+              rx="8"
+              fill="url(#tg)"
+              stroke="#8B6CF6"
+              strokeOpacity=".7"
+              strokeWidth="2"
+            />
+          </svg>
+
+          <svg
+            width="1200"
+            height="80"
+            viewBox="0 0 1200 80"
+            preserveAspectRatio="none"
+            style={{ position: 'absolute', left: 0, bottom: '10%', width: '100%', height: 80, opacity: 0.45 }}
+            aria-hidden="true"
+          >
+            <path
+              className="tp-ecg"
+              pathLength="1200"
+              d="M0 40H180l12-10 12 10H290l10-8 10 8h24l8-34 14 66 10-48 10 16H560l12-10 12 10H700l10-8 10 8h24l8-34 14 66 10-48 10 16H1200"
+              fill="none"
+              stroke="#E879B9"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </>
+      )}
+
+      {/* Rising Cells */}
+      <div
+        className="tp-cell"
+        style={{
+          left: '7.64%',
+          bottom: -40,
+          width: 14,
+          height: 14,
+          animationDuration: '18s',
+          animationDelay: '-0.0s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #8B6CF6)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '18.06%',
+          bottom: -40,
+          width: 22,
+          height: 22,
+          animationDuration: '24s',
+          animationDelay: '-3.1s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #E879B9)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '29.17%',
+          bottom: -40,
+          width: 10,
+          height: 10,
+          animationDuration: '16s',
+          animationDelay: '-6.2s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #8B6CF6)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '38.89%',
+          bottom: -40,
+          width: 18,
+          height: 18,
+          animationDuration: '28s',
+          animationDelay: '-9.3s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #E879B9)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '48.61%',
+          bottom: -40,
+          width: 26,
+          height: 26,
+          animationDuration: '22s',
+          animationDelay: '-12.4s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #8B6CF6)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '56.94%',
+          bottom: -40,
+          width: 12,
+          height: 12,
+          animationDuration: '19s',
+          animationDelay: '-15.5s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #E879B9)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '66.67%',
+          bottom: -40,
+          width: 20,
+          height: 20,
+          animationDuration: '26s',
+          animationDelay: '-18.6s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #8B6CF6)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '75.00%',
+          bottom: -40,
+          width: 16,
+          height: 16,
+          animationDuration: '17s',
+          animationDelay: '-21.7s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #E879B9)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '84.72%',
+          bottom: -40,
+          width: 24,
+          height: 24,
+          animationDuration: '25s',
+          animationDelay: '-24.8s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #8B6CF6)',
+        }}
+      />
+      <div
+        className="tp-cell"
+        style={{
+          left: '93.06%',
+          bottom: -40,
+          width: 12,
+          height: 12,
+          animationDuration: '21s',
+          animationDelay: '-27.9s',
+          background: 'radial-gradient(circle at 35% 35%, rgba(255,255,255,.95), #E879B9)',
+        }}
+      />
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/api.js">
+// client/src/api.js
+import axios from 'axios';
+
+const API = axios.create({
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+});
+
+API.interceptors.request.use((req) => {
+  const token = localStorage.getItem('thyropulse_token');
+  if (token) {
+    req.headers.Authorization = `Bearer ${token}`;
+  }
+  return req;
+});
+
+export default API;
+</file>
+
+<file path="client/src/App.css">
+/* ThyroPulse component styling lives in index.css via Tailwind CSS v4 @theme tokens */
+</file>
+
+<file path="server/index.js">
+const express = require('express');
+const cors = require('cors');
+require('dotenv').config();
+const connectDB = require('./config/db');
+
+const app = express();
+connectDB();
+
+app.use(cors());
+app.use(express.json({ limit: '10mb' }));
+
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', message: 'ThyroPulse API is running' });
+});
+
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/assessment', require('./routes/assessment'));
+app.use('/api/cycles', require('./routes/cycles'));
+
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+</file>
+
+<file path="client/src/components/AuthForm.jsx">
+import { useState } from 'react';
+import {
+  Activity,
+  Mail,
+  Lock,
+  User,
+  Mic,
+  Camera,
+  Sparkles,
+  CalendarDays,
+  ShieldCheck,
+} from 'lucide-react';
+import API from '../api';
+import BackgroundScene from './BackgroundScene';
+
+export default function AuthForm({ onAuthSuccess }) {
+  const [isLogin, setIsLogin] = useState(true);
+  const [form, setForm] = useState({ name: '', email: '', password: '' });
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError('');
+    setLoading(true);
+
+    try {
+      const endpoint = isLogin ? '/auth/login' : '/auth/register';
+      const payload = isLogin
+        ? { email: form.email, password: form.password }
+        : form;
+
+      const { data } = await API.post(endpoint, payload);
+      localStorage.setItem('thyropulse_token', data.token);
+      localStorage.setItem('thyropulse_user', JSON.stringify(data.user));
+      onAuthSuccess(data.user);
+    } catch (err) {
+      setError(err.response?.data?.message || 'Something went wrong. Please try again.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div
+      id="top"
+      className="tp-landing min-h-screen relative overflow-x-hidden text-[#2A2150]"
+      style={{
+        background: 'linear-gradient(135deg,#FBF5FF 0%,#FFF1F6 55%,#FFF6EC 100%)',
+        backgroundAttachment: 'fixed',
+      }}
+    >
+      <BackgroundScene variant="landing" />
+
+      <div className="relative z-10">
+        {/* 3.1 Top Navigation */}
+        <header
+          className="sticky top-0 z-30 h-[84px] px-[20px] md:px-[56px] backdrop-blur-md"
+          style={{
+            background: 'rgba(251, 245, 255, 0.7)',
+            borderBottom: '1px solid rgba(109, 74, 224, 0.12)',
+          }}
+        >
+          <div className="max-w-[1320px] mx-auto h-full flex items-center justify-between gap-4">
+            <a
+              href="#top"
+              className="flex items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-[#6D4AE0] rounded-xl"
+            >
+              <span
+                className="w-10 h-10 rounded-[12px] flex items-center justify-center shrink-0"
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 20px rgba(109, 74, 224, 0.28)',
+                }}
+              >
+                <Activity className="w-5 h-5 text-white" />
+              </span>
+              <span className="text-[22px] font-extrabold tracking-[-0.02em] text-[#2A2150]">
+                ThyroPulse
+              </span>
+            </a>
+
+            <nav className="hidden md:flex items-center gap-8 text-[15px] font-semibold text-[#5A5280]">
+              <a
+                href="#features"
+                className="hover:text-[#2A2150] transition-colors py-2 focus-visible:outline-2 focus-visible:outline-[#6D4AE0] rounded-lg"
+              >
+                Features
+              </a>
+              <a
+                href="#how"
+                className="hover:text-[#2A2150] transition-colors py-2 focus-visible:outline-2 focus-visible:outline-[#6D4AE0] rounded-lg"
+              >
+                How it works
+              </a>
+              <a
+                href="#safety"
+                className="hover:text-[#2A2150] transition-colors py-2 focus-visible:outline-2 focus-visible:outline-[#6D4AE0] rounded-lg"
+              >
+                Safety
+              </a>
+            </nav>
+
+            <a
+              href="#signin"
+              className="tp-btn-primary inline-flex items-center justify-center text-[15px] font-bold rounded-[14px] px-[26px] py-[12px] min-h-[44px] focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+            >
+              Sign in
+            </a>
+          </div>
+        </header>
+
+        {/* 3.2 Hero */}
+        <section className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-10 lg:py-12 min-h-[620px] grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] items-center gap-10">
+          <div>
+            <div
+              className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full text-[13px] font-bold text-[#6D4AE0] mb-6"
+              style={{
+                background: 'rgba(255, 255, 255, 0.75)',
+                border: '1px solid rgba(109, 74, 224, 0.18)',
+              }}
+            >
+              <span className="tp-dot w-2 h-2 rounded-full bg-[#E879B9] shrink-0" aria-hidden="true" />
+              <span>Voice &amp; Vision Thyroid Strain Screening</span>
+            </div>
+
+            <h1 className="text-[40px] sm:text-[52px] lg:text-[64px] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#2A2150] mb-5">
+              Hear what your
+              <br />
+              <span
+                className="bg-clip-text text-transparent"
+                style={{ backgroundImage: 'linear-gradient(135deg, #6D4AE0, #D1479B)' }}
+              >
+                thyroid is telling you.
+              </span>
+            </h1>
+
+            <p className="text-[18px] text-[#5A5280] max-w-[520px] leading-relaxed mb-8">
+              A 5-second voice recording and a neck photo give you an instant strain score, plus mudras and home remedies you can start right away.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4 mb-5">
+              <a
+                href="#signin"
+                className="tp-btn-primary relative overflow-hidden inline-flex items-center justify-center text-[17px] font-bold text-white rounded-[16px] px-[34px] py-[16px] min-h-[52px] focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-0 pointer-events-none overflow-hidden rounded-[16px]"
+                  style={{ transform: 'skewX(-20deg)' }}
+                >
+                  <span
+                    className="tp-sh block h-full w-[60px]"
+                    style={{
+                      background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent)',
+                    }}
+                  />
+                </span>
+                <span className="relative z-10">Get started</span>
+              </a>
+
+              <a
+                href="#how"
+                className="inline-flex items-center justify-center text-[16px] font-bold text-[#6D4AE0] rounded-[16px] px-7 py-3.5 min-h-[52px] border-[1.5px] border-[#6D4AE0] hover:bg-white hover:-translate-y-0.5 active:scale-[0.97] transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+                style={{ background: 'rgba(255, 255, 255, 0.8)' }}
+              >
+                See how it works
+              </a>
+            </div>
+
+            <p className="text-[13px] text-[#5A5280]">
+              Wellness screening aid only, not a medical diagnosis.
+            </p>
+          </div>
+
+          {/* Hero Visual (4.2) */}
+          <div className="flex items-center justify-center">
+            <svg
+              viewBox="0 0 560 560"
+              width="560"
+              height="560"
+              aria-hidden="true"
+              style={{ width: 'min(100%, 560px)', height: 'auto', overflow: 'visible' }}
+            >
+              <circle cx="280" cy="290" r="250" fill="none" stroke="rgba(109,74,224,.16)" strokeDasharray="4 10" />
+              <circle className="tp-hl" cx="280" cy="300" r="190" fill="rgba(215,184,255,.35)" />
+              <g
+                transform="translate(118 140) scale(2.7)"
+                fill="none"
+                stroke="url(#yg)"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <circle cx="60" cy="24" r="10" />
+                <path d="M60 36V76M60 46L32 68M60 46L88 68M60 80L22 94L48 100M60 80L98 94L72 100" />
+                <circle cx="30" cy="70" r="3.5" />
+                <circle cx="90" cy="70" r="3.5" />
+                <path d="M12 106H108" strokeWidth="2" opacity=".5" />
+              </g>
+              <circle className="tp-ch" cx="280" cy="268" r="46" fill="#E879B9" fillOpacity=".3" />
+              <g transform="translate(280 270) scale(.34) translate(-100 -90)">
+                <circle className="tp-sec" cx="100" cy="90" r="34" fill="none" stroke="#8B6CF6" strokeWidth="3" />
+                <circle
+                  className="tp-sec"
+                  cx="100"
+                  cy="90"
+                  r="34"
+                  fill="none"
+                  stroke="#E879B9"
+                  strokeWidth="3"
+                  style={{ animationDelay: '-2s' }}
+                />
+                <ellipse
+                  cx="62"
+                  cy="90"
+                  rx="26"
+                  ry="58"
+                  transform="rotate(-10 62 90)"
+                  fill="url(#tg)"
+                  stroke="#8B6CF6"
+                  strokeOpacity=".8"
+                  strokeWidth="3"
+                />
+                <ellipse
+                  cx="138"
+                  cy="90"
+                  rx="26"
+                  ry="58"
+                  transform="rotate(10 138 90)"
+                  fill="url(#tg)"
+                  stroke="#8B6CF6"
+                  strokeOpacity=".8"
+                  strokeWidth="3"
+                />
+                <rect
+                  x="76"
+                  y="84"
+                  width="48"
+                  height="16"
+                  rx="8"
+                  fill="url(#tg)"
+                  stroke="#8B6CF6"
+                  strokeOpacity=".8"
+                  strokeWidth="3"
+                />
+              </g>
+              <ellipse cx="96" cy="100" rx="26" ry="17" fill="url(#tg)" stroke="#8B6CF6" strokeWidth="2" />
+              <path d="M96 117v14" stroke="#8B6CF6" strokeWidth="3" strokeLinecap="round" />
+              <text
+                x="96"
+                y="152"
+                fontSize="12"
+                textAnchor="middle"
+                fill="#5A5280"
+                fontFamily="Manrope,sans-serif"
+                fontWeight="600"
+              >
+                Pituitary
+              </text>
+              <path
+                className="tp-fl"
+                d="M118 112Q190 170 262 252"
+                fill="none"
+                stroke="#8B6CF6"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+              />
+              <circle r="5" fill="#8B6CF6" className="tp-smil-dot">
+                <animateMotion dur="3s" repeatCount="indefinite" path="M118 112Q190 170 262 252" />
+              </circle>
+              <circle cx="190" cy="176" r="5" fill="#8B6CF6" className="tp-smil-static" />
+              <text
+                x="180"
+                y="160"
+                fontSize="12"
+                fill="#5A5280"
+                fontFamily="Manrope,sans-serif"
+                fontWeight="700"
+              >
+                TSH
+              </text>
+              <path
+                className="tp-fl"
+                d="M302 262Q410 250 480 340"
+                fill="none"
+                stroke="#E879B9"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+              />
+              <circle r="5" fill="#E879B9" className="tp-smil-dot">
+                <animateMotion dur="3.4s" repeatCount="indefinite" path="M302 262Q410 250 480 340" />
+              </circle>
+              <circle cx="395" cy="286" r="5" fill="#E879B9" className="tp-smil-static" />
+              <text
+                x="410"
+                y="268"
+                fontSize="12"
+                fill="#5A5280"
+                fontFamily="Manrope,sans-serif"
+                fontWeight="700"
+              >
+                T3 · T4
+              </text>
+              <text
+                x="280"
+                y="500"
+                fontSize="13"
+                textAnchor="middle"
+                fill="#5A5280"
+                fontFamily="Manrope,sans-serif"
+                fontWeight="600"
+              >
+                Throat chakra · Vishuddha
+              </text>
+            </svg>
+          </div>
+        </section>
+
+        {/* 3.4 Features Row */}
+        <section id="features" className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[20px]">
+            <div
+              className="tp-fade-up tp-card-hover rounded-[24px] p-[22px] bg-white/80 backdrop-blur-md border border-white/95"
+              style={{ boxShadow: '0 14px 36px rgba(109,74,224,.12)', animationDelay: '0ms' }}
+            >
+              <div
+                className="w-[42px] h-[42px] rounded-[12px] flex items-center justify-center text-white mb-4"
+                style={{ background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)' }}
+              >
+                <Mic className="w-5 h-5" />
+              </div>
+              <h2 className="text-[17px] font-bold text-[#2A2150] mb-1.5">Voice Strain Detector</h2>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Record 5 seconds of speech to measure vocal strain.
+              </p>
+            </div>
+
+            <div
+              className="tp-fade-up tp-card-hover rounded-[24px] p-[22px] bg-white/80 backdrop-blur-md border border-white/95"
+              style={{ boxShadow: '0 14px 36px rgba(109,74,224,.12)', animationDelay: '100ms' }}
+            >
+              <div
+                className="w-[42px] h-[42px] rounded-[12px] flex items-center justify-center text-white mb-4"
+                style={{ background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)' }}
+              >
+                <Camera className="w-5 h-5" />
+              </div>
+              <h2 className="text-[17px] font-bold text-[#2A2150] mb-1.5">Webcam Neck Check</h2>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Capture your neck for a visible-swelling screen.
+              </p>
+            </div>
+
+            <div
+              className="tp-fade-up tp-card-hover rounded-[24px] p-[22px] bg-white/80 backdrop-blur-md border border-white/95"
+              style={{ boxShadow: '0 14px 36px rgba(109,74,224,.12)', animationDelay: '200ms' }}
+            >
+              <div
+                className="w-[42px] h-[42px] rounded-[12px] flex items-center justify-center text-white mb-4"
+                style={{ background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)' }}
+              >
+                <Sparkles className="w-5 h-5" />
+              </div>
+              <h2 className="text-[17px] font-bold text-[#2A2150] mb-1.5">Instant Relief Plan</h2>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Mudras and home remedies matched to your result.
+              </p>
+            </div>
+
+            <div
+              className="tp-fade-up tp-card-hover rounded-[24px] p-[22px] bg-white/80 backdrop-blur-md border border-white/95"
+              style={{ boxShadow: '0 14px 36px rgba(109,74,224,.12)', animationDelay: '300ms' }}
+            >
+              <div
+                className="w-[42px] h-[42px] rounded-[12px] flex items-center justify-center text-white mb-4"
+                style={{ background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)' }}
+              >
+                <CalendarDays className="w-5 h-5" />
+              </div>
+              <h2 className="text-[17px] font-bold text-[#2A2150] mb-1.5">Cycle Tracker</h2>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Log your cycle and keep an eye on irregularities.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* 3.5 How it works */}
+        <section id="how" className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-12">
+          <h2 className="text-[32px] font-extrabold text-center tracking-[-0.02em] text-[#2A2150] mb-10">
+            How it works
+          </h2>
+
+          <div className="relative grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Dashed Animated Connector Line */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 800 20"
+              preserveAspectRatio="none"
+              className="hidden md:block absolute top-10 left-[16%] w-[68%] h-5 pointer-events-none z-0"
+            >
+              <line
+                x1="0"
+                y1="10"
+                x2="800"
+                y2="10"
+                stroke="#8B6CF6"
+                strokeOpacity="0.45"
+                strokeWidth="2.5"
+                strokeDasharray="6 8"
+                className="tp-fl"
+              />
+            </svg>
+
+            <div className="tp-card tp-card-hover p-6 relative z-10">
+              <span
+                className="w-9 h-9 rounded-full inline-flex items-center justify-center text-sm font-extrabold text-white mb-4"
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.28)',
+                }}
+              >
+                1
+              </span>
+              <h3 className="text-[18px] font-bold text-[#2A2150] mb-1.5">Record</h3>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Speak for 5 seconds and let the app listen to your voice.
+              </p>
+            </div>
+
+            <div className="tp-card tp-card-hover p-6 relative z-10">
+              <span
+                className="w-9 h-9 rounded-full inline-flex items-center justify-center text-sm font-extrabold text-white mb-4"
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.28)',
+                }}
+              >
+                2
+              </span>
+              <h3 className="text-[18px] font-bold text-[#2A2150] mb-1.5">Capture</h3>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Take a neck photo with your webcam.
+              </p>
+            </div>
+
+            <div className="tp-card tp-card-hover p-6 relative z-10">
+              <span
+                className="w-9 h-9 rounded-full inline-flex items-center justify-center text-sm font-extrabold text-white mb-4"
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.28)',
+                }}
+              >
+                3
+              </span>
+              <h3 className="text-[18px] font-bold text-[#2A2150] mb-1.5">Relieve</h3>
+              <p className="text-[14px] text-[#5A5280] leading-relaxed">
+                Get your score and an animated mudra and remedy plan.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* 3.6 Safety Band */}
+        <section id="safety" className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-8">
+          <div
+            className="rounded-[24px] p-6 backdrop-blur-md border border-[#6D4AE0]/18 flex flex-col sm:flex-row items-start sm:items-center gap-4"
+            style={{ background: 'rgba(246, 240, 255, 0.85)' }}
+          >
+            <span className="w-11 h-11 rounded-[14px] bg-white border border-[#6D4AE0]/18 flex items-center justify-center text-[#6D4AE0] shrink-0">
+              <ShieldCheck className="w-5 h-5" />
+            </span>
+            <p className="text-[15px] text-[#5A5280] leading-relaxed">
+              <strong className="text-[#2A2150] font-bold">Not a diagnosis.</strong> ThyroPulse is a wellness screening aid. If symptoms last or worsen, please see a doctor.
+            </p>
+          </div>
+        </section>
+
+        {/* 3.7 Footer */}
+        <footer className="max-w-[1320px] mx-auto px-[20px] md:px-[56px] py-10 mt-6 border-t border-[#6D4AE0]/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+            <div className="flex items-center gap-2">
+              <span
+                className="w-8 h-8 rounded-[10px] flex items-center justify-center shrink-0"
+                style={{ background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)' }}
+              >
+                <Activity className="w-4 h-4 text-white" />
+              </span>
+              <span className="font-bold text-base text-[#2A2150]">ThyroPulse</span>
+            </div>
+            <span className="text-sm text-[#5A5280]">
+              Voice &amp; Vision Thyroid Strain Screening + Cycle Tracker
+            </span>
+          </div>
+
+          <a
+            href="#signin"
+            className="text-sm font-semibold text-[#6D4AE0] hover:text-[#A23FB8] hover:underline min-h-[44px] inline-flex items-center focus-visible:outline-2 focus-visible:outline-[#6D4AE0] rounded-lg px-2"
+          >
+            Sign in
+          </a>
+        </footer>
+      </div>
+
+      {/* 3.3 CSS-Only :target Sign-in Popup wrapping the EXISTING form */}
+      <div
+        id="signin"
+        className="tp-modal-wrap"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Sign in to ThyroPulse"
+      >
+        <a href="#top" className="tp-modal-backdrop" aria-label="Close" />
+        <div className="tp-modal">
+          <a
+            href="#top"
+            className="tp-modal-close hover:bg-[#F6F0FF] transition-colors focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+            aria-label="Close"
+          >
+            ×
+          </a>
+
+          <div className="flex items-center justify-center gap-2.5 mb-2">
+            <span
+              className="w-[38px] h-[38px] rounded-[12px] flex items-center justify-center shrink-0"
+              style={{
+                background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                boxShadow: '0 8px 20px rgba(109, 74, 224, 0.30)',
+              }}
+            >
+              <Activity className="w-5 h-5 text-white" />
+            </span>
+            <h2 className="text-2xl font-bold tracking-[-0.01em] bg-gradient-to-r from-[#6D4AE0] to-[#A23FB8] bg-clip-text text-transparent">
+              ThyroPulse
+            </h2>
+          </div>
+          <p className="text-center text-sm text-[#5A5280] mb-6">
+            Voice &amp; Vision Thyroid Strain Screening + Cycle Tracker
+          </p>
+
+          {error && (
+            <div className="mb-4 p-3 rounded-[12px] bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-sm tp-field-enter">
+              {error}
+            </div>
+          )}
+
+          <form onSubmit={handleSubmit} className="space-y-4">
+            {!isLogin && (
+              <div className="tp-field-enter">
+                <label className="block text-[14px] font-semibold text-[#2A2150] mb-1.5">
+                  Full Name
+                </label>
+                <div className="relative group">
+                  <User className="w-4 h-4 text-[#5A5280] group-focus-within:text-[#6D4AE0] transition-colors duration-200 absolute left-3.5 top-4" />
+                  <input
+                    type="text"
+                    required
+                    value={form.name}
+                    onChange={(e) => setForm({ ...form, name: e.target.value })}
+                    placeholder="Enter your name"
+                    className="tp-input w-full h-[48px] pl-10 pr-3.5 text-sm border-[#6D4AE0]/20 placeholder:text-[#5A5280]/60"
+                  />
+                </div>
+              </div>
+            )}
+
+            <div>
+              <label className="block text-[14px] font-semibold text-[#2A2150] mb-1.5">
+                Email
+              </label>
+              <div className="relative group">
+                <Mail className="w-4 h-4 text-[#5A5280] group-focus-within:text-[#6D4AE0] transition-colors duration-200 absolute left-3.5 top-4" />
+                <input
+                  type="email"
+                  required
+                  value={form.email}
+                  onChange={(e) => setForm({ ...form, email: e.target.value })}
+                  placeholder="you@example.com"
+                  className="tp-input w-full h-[48px] pl-10 pr-3.5 text-sm border-[#6D4AE0]/20 placeholder:text-[#5A5280]/60"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-[14px] font-semibold text-[#2A2150] mb-1.5">
+                Password
+              </label>
+              <div className="relative group">
+                <Lock className="w-4 h-4 text-[#5A5280] group-focus-within:text-[#6D4AE0] transition-colors duration-200 absolute left-3.5 top-4" />
+                <input
+                  type="password"
+                  required
+                  minLength={6}
+                  value={form.password}
+                  onChange={(e) => setForm({ ...form, password: e.target.value })}
+                  placeholder="••••••••"
+                  className="tp-input w-full h-[48px] pl-10 pr-3.5 text-sm border-[#6D4AE0]/20 placeholder:text-[#5A5280]/60"
+                />
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              disabled={loading}
+              className="tp-btn-primary w-full min-h-[50px] font-bold py-3 rounded-[14px] disabled:opacity-50 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+            >
+              {loading ? 'Please wait...' : isLogin ? 'Sign In' : 'Create Account'}
+            </button>
+          </form>
+
+          <p className="text-center text-sm text-[#5A5280] mt-6">
+            {isLogin ? "Don't have an account?" : 'Already have an account?'}{' '}
+            <button
+              type="button"
+              onClick={() => {
+                setIsLogin(!isLogin);
+                setError('');
+              }}
+              className="text-[#6D4AE0] hover:text-[#A23FB8] hover:underline font-semibold cursor-pointer transition-colors"
+            >
+              {isLogin ? 'Sign up' : 'Sign in'}
+            </button>
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
 <file path="client/src/components/CameraCheck.jsx">
 import { useState, useRef, useEffect } from 'react';
 import { Camera, RotateCcw, CheckCircle2, AlertTriangle } from 'lucide-react';
@@ -1510,26 +2514,59 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
   };
 
   return (
-    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
-      <div className="flex items-center justify-between mb-3">
+    <div className="tp-card tp-card-hover p-[26px]">
+      <div className="flex items-center justify-between mb-3 gap-2">
         <div>
-          <h2 className="text-lg font-semibold text-white flex items-center gap-2">
-            <Camera className="w-5 h-5 text-teal-400" />
+          <h2 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2">
+            <Camera className="w-5 h-5 text-[#6D4AE0] shrink-0" />
             Step 2: Webcam Neck Check
           </h2>
-          <p className="text-xs text-slate-400 mt-0.5">
+          <p className="text-[14px] text-[#5A5280] mt-1">
             Align your lower neck inside the guide box in good lighting and capture a snapshot.
           </p>
         </div>
         {cameraResult && (
-          <span className="flex items-center gap-1 text-xs font-medium text-teal-400 bg-teal-500/10 border border-teal-500/30 px-2.5 py-1 rounded-full">
+          <span className="flex items-center gap-1 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full shrink-0 tp-pop">
             <CheckCircle2 className="w-3.5 h-3.5" /> Captured
           </span>
         )}
       </div>
 
       {/* Camera / Snapshot Frame */}
-      <div className="relative rounded-xl overflow-hidden border border-slate-800 bg-slate-950 h-56 flex items-center justify-center mb-4">
+      <div
+        className="relative rounded-[16px] overflow-hidden h-56 flex items-center justify-center mb-4"
+        style={{
+          background: 'rgba(246, 240, 255, 0.85)',
+          border: '1px dashed #6D4AE0',
+        }}
+      >
+        {/* Decorative Neck/Head Outline + Scan Line */}
+        {!snapshot && (
+          <>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 180 140"
+              className="absolute inset-0 w-full h-full pointer-events-none"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <g fill="none" stroke="#6D4AE0" strokeOpacity="0.22" strokeWidth="2" strokeDasharray="4 4">
+                <ellipse cx="90" cy="44" rx="26" ry="30" />
+                <path d="M74 72 C74 88 70 100 54 114 L38 126" />
+                <path d="M106 72 C106 88 110 100 126 114 L142 126" />
+                <path d="M76 92 Q90 102 104 92" />
+              </g>
+            </svg>
+            <div
+              aria-hidden="true"
+              className="tp-sc pointer-events-none absolute inset-x-0 h-[3px]"
+              style={{
+                background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                boxShadow: '0 0 14px #6D4AE0',
+              }}
+            />
+          </>
+        )}
+
         {isStreaming ? (
           <>
             <video
@@ -1541,8 +2578,8 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
             />
             {/* Neck Alignment Guide Overlay */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-              <div className="w-40 h-28 border-2 border-dashed border-teal-400/80 rounded-xl flex items-end justify-center pb-1">
-                <span className="text-[10px] bg-slate-950/80 text-teal-300 px-2 py-0.5 rounded">
+              <div className="w-40 h-28 border-2 border-dashed border-[#6D4AE0]/80 rounded-[16px] flex items-end justify-center pb-1.5">
+                <span className="text-[10px] font-semibold bg-white/90 text-[#6D4AE0] px-2.5 py-0.5 rounded-full shadow-xs">
                   Align Lower Neck Here
                 </span>
               </div>
@@ -1551,27 +2588,27 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
         ) : snapshot ? (
           <img src={snapshot} alt="Neck check snapshot" className="w-full h-full object-cover" />
         ) : (
-          <p className="text-xs text-slate-500">Camera preview will appear here</p>
+          <p className="relative z-10 text-xs text-[#5A5280] font-medium">Camera preview will appear here</p>
         )}
         <canvas ref={canvasRef} className="hidden" />
       </div>
 
       {error && (
-        <div className="mb-4 p-2.5 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-xs">
+        <div className="mb-4 p-3 rounded-[12px] bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs tp-field-enter">
           {error}
         </div>
       )}
 
       {/* Optional Red-Flag Toggle */}
-      <label className="flex items-center gap-2.5 text-xs text-slate-300 mb-4 cursor-pointer select-none">
+      <label className="flex items-center gap-2.5 text-xs text-[#2A2150] mb-4 cursor-pointer select-none min-h-[44px]">
         <input
           type="checkbox"
           checked={swellingNoticed}
           onChange={(e) => handleSwellingToggle(e.target.checked)}
-          className="w-4 h-4 accent-teal-500 rounded cursor-pointer"
+          className="w-4 h-4 accent-[#6D4AE0] rounded cursor-pointer"
         />
         <span className="flex items-center gap-1.5">
-          <AlertTriangle className="w-3.5 h-3.5 text-amber-400" />
+          <AlertTriangle className="w-3.5 h-3.5 text-[#92400E] shrink-0" />
           I notice visible neck swelling, tenderness on touch, or difficulty swallowing
         </span>
       </label>
@@ -1582,7 +2619,7 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
           <button
             type="button"
             onClick={startCamera}
-            className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg border border-slate-700 transition cursor-pointer"
+            className="tp-btn-outline flex items-center gap-2 font-semibold text-sm px-4 py-2.5 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
           >
             {snapshot ? <RotateCcw className="w-4 h-4" /> : <Camera className="w-4 h-4" />}
             {snapshot ? 'Retake Neck Photo' : 'Open Camera'}
@@ -1591,7 +2628,7 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
           <button
             type="button"
             onClick={captureAndAnalyze}
-            className="flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
+            className="tp-btn-outline flex items-center gap-2 font-semibold text-sm px-4 py-2.5 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
           >
             <Camera className="w-4 h-4" />
             Capture & Screen Neck
@@ -1600,9 +2637,9 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
       </div>
 
       {cameraResult && (
-        <div className="mt-4 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-          <span className="text-slate-400">{cameraResult.notes}</span>
-          <span className="font-bold text-teal-400">
+        <div className="mt-4 pt-4 border-t border-[#6D4AE0]/18 flex items-center justify-between gap-3 text-xs tp-field-enter">
+          <span className="text-[#5A5280]">{cameraResult.notes}</span>
+          <span className="font-bold text-[#6D4AE0] shrink-0">
             Visual Score: {cameraResult.cameraScore} / 100
           </span>
         </div>
@@ -1612,33 +2649,409 @@ export default function CameraCheck({ onCameraComplete, cameraResult }) {
 }
 </file>
 
+<file path="client/src/components/CycleTracker.jsx">
+import { useState, useEffect } from 'react';
+import { Calendar, PlusCircle, AlertCircle, CheckCircle2 } from 'lucide-react';
+import API from '../api';
+
+const SYMPTOM_OPTIONS = [
+  'Neck Tightness',
+  'Fatigue',
+  'Mood Swings',
+  'Voice Hoarseness',
+  'Cramps',
+  'Cold Sensitivity',
+];
+
+export default function CycleTracker() {
+  const [summary, setSummary] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [submitting, setSubmitting] = useState(false);
+  const [form, setForm] = useState({
+    startDate: '',
+    endDate: '',
+    flowIntensity: 'Medium',
+    symptoms: [],
+  });
+
+  const fetchSummary = async () => {
+    try {
+      const { data } = await API.get('/cycles/summary');
+      setSummary(data);
+    } catch (err) {
+      console.error('Failed to load cycle summary:', err);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchSummary();
+  }, []);
+
+  const toggleSymptom = (symptom) => {
+    setForm((prev) => ({
+      ...prev,
+      symptoms: prev.symptoms.includes(symptom)
+        ? prev.symptoms.filter((s) => s !== symptom)
+        : [...prev.symptoms, symptom],
+    }));
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!form.startDate) return;
+    setSubmitting(true);
+
+    try {
+      await API.post('/cycles', form);
+      setForm({ startDate: '', endDate: '', flowIntensity: 'Medium', symptoms: [] });
+      await fetchSummary();
+    } catch (err) {
+      alert(err.response?.data?.message || 'Failed to save cycle log');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const formatDate = (d) =>
+    d ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '—';
+
+  return (
+    <div className="space-y-6">
+      {/* Top Summary Cards */}
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div className="tp-card tp-card-hover p-5 tp-fade-up" style={{ animationDelay: '0ms' }}>
+          <p className="text-xs font-medium text-[#5A5280]">Average Cycle Length</p>
+          <p className="text-2xl font-bold text-[#2A2150] mt-1">
+            {summary?.avgCycleLength ?? 28} <span className="text-sm font-normal text-[#5A5280]">days</span>
+          </p>
+        </div>
+
+        <div
+          className="tp-card tp-card-hover p-5 tp-fade-up"
+          style={{
+            animationDelay: '80ms',
+            background: 'linear-gradient(135deg, rgba(255,241,246,0.92), rgba(255,217,168,0.38))',
+          }}
+        >
+          <p className="text-xs font-medium text-[#5A5280]">Predicted Next Cycle</p>
+          <p className="text-2xl font-bold bg-gradient-to-r from-[#A23FB8] to-[#E879B9] bg-clip-text text-transparent mt-1">
+            {summary?.predictedNextDate ? formatDate(summary.predictedNextDate) : 'Log 1st cycle'}
+          </p>
+        </div>
+
+        <div className="tp-card tp-card-hover p-5 tp-fade-up" style={{ animationDelay: '160ms' }}>
+          <p className="text-xs font-medium text-[#5A5280]">Regularity Status</p>
+          {summary?.irregularCount > 0 ? (
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#92400E] bg-[#FEF3C7] border border-[#FDE68A] px-3 py-1 rounded-full mt-2">
+              <AlertCircle className="w-4 h-4 shrink-0" />
+              {summary.irregularCount} irregular cycle(s) flagged
+            </p>
+          ) : (
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full mt-2">
+              <CheckCircle2 className="w-4 h-4 shrink-0" />
+              Within normal range (21–35d)
+            </p>
+          )}
+        </div>
+      </div>
+
+      {/* Log New Cycle Form */}
+      <form
+        onSubmit={handleSubmit}
+        className="tp-card p-[26px] space-y-4"
+      >
+        <h2 className="text-[20px] font-bold tracking-[-0.01em] text-[#2A2150] flex items-center gap-2">
+          <PlusCircle className="w-5 h-5 text-[#E879B9]" />
+          Log Monthly Cycle
+        </h2>
+
+        <div className="grid sm:grid-cols-3 gap-4">
+          <div>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">Start Date *</label>
+            <input
+              type="date"
+              required
+              value={form.startDate}
+              onChange={(e) => setForm({ ...form, startDate: e.target.value })}
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">End Date (Optional)</label>
+            <input
+              type="date"
+              value={form.endDate}
+              onChange={(e) => setForm({ ...form, endDate: e.target.value })}
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs font-semibold text-[#2A2150] mb-1.5">Flow Intensity</label>
+            <select
+              value={form.flowIntensity}
+              onChange={(e) => setForm({ ...form, flowIntensity: e.target.value })}
+              className="tp-input w-full min-h-[44px] px-3.5 py-2 text-sm focus:!border-[#E879B9] focus:!shadow-[0_0_0_4px_rgba(232,121,185,0.18)]"
+            >
+              <option value="Light">Light</option>
+              <option value="Medium">Medium</option>
+              <option value="Heavy">Heavy</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label className="block text-xs font-semibold text-[#2A2150] mb-2">Thyroid-Linked Symptoms</label>
+          <div className="flex flex-wrap gap-2">
+            {SYMPTOM_OPTIONS.map((symptom) => {
+              const active = form.symptoms.includes(symptom);
+              return (
+                <button
+                  key={symptom}
+                  type="button"
+                  onClick={() => toggleSymptom(symptom)}
+                  style={
+                    active
+                      ? {
+                          background: 'linear-gradient(135deg, rgba(232, 121, 185, 0.18), rgba(255, 217, 168, 0.55))',
+                          borderColor: '#E879B9',
+                        }
+                      : undefined
+                  }
+                  className={`text-xs min-h-[44px] px-4 py-2 rounded-full border transition-all duration-200 active:scale-[0.97] cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E879B9] ${
+                    active
+                      ? 'text-[#2A2150] font-semibold shadow-2xs'
+                      : 'bg-white border-[#6D4AE0]/18 text-[#5A5280] hover:border-[#E879B9] hover:text-[#2A2150] hover:bg-[#FFF1F6]'
+                  }`}
+                >
+                  {symptom}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          disabled={submitting}
+          style={{
+            background: 'linear-gradient(135deg, #E879B9, #A23FB8)',
+            boxShadow: '0 10px 24px rgba(232, 121, 185, 0.35)',
+          }}
+          className="min-h-[44px] hover:-translate-y-0.5 hover:brightness-105 active:scale-[0.97] disabled:opacity-50 disabled:hover:translate-y-0 text-white font-semibold text-sm px-6 py-2.5 rounded-[12px] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E879B9]"
+        >
+          {submitting ? 'Saving...' : 'Save Cycle Entry'}
+        </button>
+      </form>
+
+      {/* Past Cycle Logs */}
+      <div className="tp-card p-[26px]">
+        <h3 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2 mb-4">
+          <Calendar className="w-5 h-5 text-[#E879B9]" />
+          Cycle History
+        </h3>
+
+        {loading ? (
+          <p className="text-sm text-[#5A5280] animate-pulse">Loading cycle history...</p>
+        ) : !summary?.logs?.length ? (
+          <p className="text-sm text-[#5A5280]">No cycles logged yet. Add your first entry above.</p>
+        ) : (
+          <div className="space-y-3">
+            {summary.logs.map((log, index) => (
+              <div
+                key={log._id}
+                style={{ animationDelay: `${index * 80}ms` }}
+                className="tp-fade-up tp-card-hover flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-[18px] bg-white/90 border border-[#6D4AE0]/18"
+              >
+                <div>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-sm font-semibold text-[#2A2150]">
+                      {formatDate(log.startDate)}
+                      {log.endDate ? ` → ${formatDate(log.endDate)}` : ''}
+                    </span>
+                    <span
+                      className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border border-[#FFD9A8]"
+                      style={{ background: '#FFEBD6', color: '#9A4B0C' }}
+                    >
+                      {log.flowIntensity} Flow
+                    </span>
+                    {log.isIrregular && (
+                      <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#FEF3C7] border border-[#FDE68A] text-[#92400E]">
+                        Irregular ({log.cycleLengthDays}d)
+                      </span>
+                    )}
+                  </div>
+                  {log.symptoms?.length > 0 && (
+                    <p className="text-xs text-[#5A5280] mt-1">
+                      Symptoms: {log.symptoms.join(', ')}
+                    </p>
+                  )}
+                </div>
+
+                {log.cycleLengthDays && !log.isIrregular && (
+                  <span className="text-xs font-semibold text-[#A23FB8]">
+                    {log.cycleLengthDays}-day cycle
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="client/src/components/HistoryPanel.jsx">
+import { useState, useEffect } from 'react';
+import { History, Mic, Camera, Sparkles } from 'lucide-react';
+import API from '../api';
+
+export default function HistoryPanel() {
+  const [history, setHistory] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchHistory = async () => {
+      try {
+        const { data } = await API.get('/assessment/history');
+        setHistory(data);
+      } catch (err) {
+        console.error('Failed to fetch assessment history:', err);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchHistory();
+  }, []);
+
+  const badgeStyles = {
+    Mild: 'bg-[#D1FAE5] text-[#047857] border-[#A7F3D0]',
+    Moderate: 'bg-[#FEF3C7] text-[#92400E] border-[#FDE68A]',
+    Severe: 'bg-[#FFE4E6] text-[#BE123C] border-[#FECDD3]',
+  };
+
+  return (
+    <div className="tp-card p-[26px]">
+      <h2 className="text-[22px] sm:text-[26px] font-bold tracking-[-0.02em] text-[#2A2150] flex items-center gap-2.5 mb-5">
+        <History className="w-6 h-6 text-[#6D4AE0] shrink-0" />
+        Past Voice & Camera Screenings
+      </h2>
+
+      {loading ? (
+        <p className="text-sm text-[#5A5280] animate-pulse">Loading your past reports...</p>
+      ) : history.length === 0 ? (
+        <p className="text-sm text-[#5A5280]">
+          No screenings recorded yet. Run your first check in the Instant Check tab!
+        </p>
+      ) : (
+        <div className="relative pl-6 space-y-4 before:content-[''] before:absolute before:left-[7px] before:top-2 before:bottom-2 before:w-[2px] before:bg-[#6D4AE0]/18">
+          {history.map((item, index) => (
+            <div
+              key={item._id}
+              style={{ animationDelay: `${index * 80}ms` }}
+              className="relative tp-fade-up tp-card-hover p-4 rounded-[18px] bg-white/90 border border-[#6D4AE0]/18 space-y-3"
+            >
+              <span
+                aria-hidden="true"
+                className="absolute -left-[22px] top-5 w-3.5 h-3.5 rounded-full border-2 border-white shadow-xs"
+                style={{ background: 'linear-gradient(135deg, #8B6CF6, #E879B9)' }}
+              />
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-xs font-medium text-[#5A5280]">
+                  {new Date(item.createdAt).toLocaleString('en-IN', {
+                    day: 'numeric',
+                    month: 'short',
+                    year: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                  })}
+                </span>
+
+                <div className="flex items-center gap-2">
+                  <span className="text-sm font-bold text-[#2A2150]">
+                    Score: {item.totalSeverityScore}/100
+                  </span>
+                  <span
+                    className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
+                      badgeStyles[item.severityLevel] || badgeStyles.Mild
+                    }`}
+                  >
+                    {item.severityLevel}
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-4 text-xs text-[#2A2150] font-medium">
+                <span className="flex items-center gap-1.5">
+                  <Mic className="w-3.5 h-3.5 text-[#6D4AE0]" />
+                  Voice: {item.voiceMetrics?.voiceScore ?? 0}/100
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Camera className="w-3.5 h-3.5 text-[#6D4AE0]" />
+                  Camera: {item.cameraResult?.cameraScore ?? 0}/100
+                </span>
+              </div>
+
+              {item.suggestedRemedies?.length > 0 && (
+                <div className="pt-2.5 border-t border-[#6D4AE0]/18 flex items-start gap-2 text-xs text-[#5A5280]">
+                  <Sparkles className="w-3.5 h-3.5 text-[#A23FB8] shrink-0 mt-0.5" />
+                  <span>
+                    Suggested:{' '}
+                    <strong className="text-[#2A2150] font-semibold">
+                      {item.suggestedRemedies.map((r) => r.title).join(' • ')}
+                    </strong>
+                  </span>
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
 <file path="client/src/components/ReliefReport.jsx">
 import { Sparkles, AlertTriangle, Clock, ShieldAlert } from 'lucide-react';
+import RemedyVisual from './RemedyVisual';
 
 export default function ReliefReport({ report }) {
   if (!report) return null;
 
   const badgeStyles = {
-    Mild: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
-    Moderate: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
-    Severe: 'bg-red-500/15 text-red-400 border-red-500/30',
+    Mild: 'bg-[#D1FAE5] text-[#047857] border-[#A7F3D0]',
+    Moderate: 'bg-[#FEF3C7] text-[#92400E] border-[#FDE68A]',
+    Severe: 'bg-[#FFE4E6] text-[#BE123C] border-[#FECDD3]',
+  };
+
+  const categoryChipStyles = {
+    Mudra: 'bg-[#EDE7FF] text-[#5B3FD0] border-[#D7B8FF]',
+    'Home Remedy': 'bg-[#FFEBD6] text-[#9A4B0C] border-[#FFD9A8]',
+    Breathing: 'bg-[#E0F2FE] text-[#075985] border-[#BAE6FD]',
+    'Medical Alert': 'bg-[#FFE4E6] text-[#BE123C] border-[#FECDD3]',
   };
 
   return (
-    <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 space-y-6">
+    <div className="tp-card p-[26px] space-y-6 tp-fade-up">
       {/* Header & Score */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-800">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-[#6D4AE0]/18">
         <div>
-          <p className="text-xs uppercase tracking-wider text-slate-400 font-semibold">
+          <p className="text-xs uppercase tracking-wider text-[#5A5280] font-semibold">
             Composite Screening Report
           </p>
           <div className="flex items-center gap-3 mt-1">
-            <span className="text-3xl font-bold text-white">
+            <span className="text-3xl font-extrabold bg-gradient-to-r from-[#6D4AE0] to-[#A23FB8] bg-clip-text text-transparent">
               {report.totalSeverityScore}
-              <span className="text-base text-slate-500 font-normal"> / 100</span>
+              <span className="text-base text-[#5A5280] font-normal"> / 100</span>
             </span>
             <span
-              className={`text-xs font-semibold px-3 py-1 rounded-full border ${
+              className={`tp-pop text-xs font-semibold px-3 py-1 rounded-full border ${
                 badgeStyles[report.severityLevel] || badgeStyles.Mild
               }`}
             >
@@ -1647,55 +3060,87 @@ export default function ReliefReport({ report }) {
           </div>
         </div>
 
-        <div className="flex gap-4 text-xs">
-          <div className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2">
-            <p className="text-slate-400">Voice (60%)</p>
-            <p className="font-bold text-white">{report.voiceMetrics?.voiceScore ?? 0}/100</p>
+        <div className="flex gap-3 text-xs">
+          <div className="bg-white rounded-[12px] border border-[#6D4AE0]/18 px-3.5 py-2.5 min-w-[116px]">
+            <p className="text-[#5A5280] font-medium">Voice (60%)</p>
+            <p className="font-bold text-[#2A2150] mt-0.5">{report.voiceMetrics?.voiceScore ?? 0}/100</p>
+            <div aria-hidden="true" className="mt-2 h-1.5 w-full rounded-full bg-[#F6F0FF] overflow-hidden">
+              <div
+                className="tp-bar-fill h-full rounded-full"
+                style={{
+                  width: `${Math.min(100, Math.max(0, report.voiceMetrics?.voiceScore ?? 0))}%`,
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                }}
+              />
+            </div>
           </div>
-          <div className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2">
-            <p className="text-slate-400">Camera (40%)</p>
-            <p className="font-bold text-white">{report.cameraResult?.cameraScore ?? 0}/100</p>
+          <div className="bg-white rounded-[12px] border border-[#6D4AE0]/18 px-3.5 py-2.5 min-w-[116px]">
+            <p className="text-[#5A5280] font-medium">Camera (40%)</p>
+            <p className="font-bold text-[#2A2150] mt-0.5">{report.cameraResult?.cameraScore ?? 0}/100</p>
+            <div aria-hidden="true" className="mt-2 h-1.5 w-full rounded-full bg-[#F6F0FF] overflow-hidden">
+              <div
+                className="tp-bar-fill h-full rounded-full"
+                style={{
+                  width: `${Math.min(100, Math.max(0, report.cameraResult?.cameraScore ?? 0))}%`,
+                  background: 'linear-gradient(135deg, #8B6CF6, #E879B9)',
+                }}
+              />
+            </div>
           </div>
         </div>
       </div>
 
       {/* Instant Relief Suggestions */}
       <div>
-        <h3 className="text-base font-semibold text-white flex items-center gap-2 mb-4">
-          <Sparkles className="w-4 h-4 text-teal-400" />
+        <h3 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2 mb-4">
+          <Sparkles className="w-4 h-4 text-[#6D4AE0]" />
           What To Do Immediately
         </h3>
 
-        <div className="grid md:grid-cols-2 gap-4">
-          {report.suggestedRemedies?.map((remedy) => {
+        <div className="grid md:grid-cols-2 gap-5">
+          {report.suggestedRemedies?.map((remedy, index) => {
             const isAlert = remedy.category === 'Medical Alert';
+            const stepCount = Math.min(4, Math.max(2, remedy.steps?.length || 2));
             return (
               <div
                 key={remedy._id}
-                className={`rounded-xl p-4 border ${
+                style={{ animationDelay: `${index * 120}ms` }}
+                className={`tp-remedy tp-card-hover rounded-[22px] p-4 border transition-all ${
                   isAlert
-                    ? 'bg-red-500/10 border-red-500/30'
-                    : 'bg-slate-950/80 border-slate-800'
+                    ? 'bg-[#FFE4E6]/65 border-[#FECDD3]'
+                    : 'bg-white/90 border-[#6D4AE0]/18'
                 }`}
               >
-                <div className="flex items-start justify-between gap-2 mb-2">
-                  <h4 className="font-semibold text-sm text-white flex items-center gap-1.5">
-                    {isAlert && <AlertTriangle className="w-4 h-4 text-red-400 shrink-0" />}
+                {/* 1. Animated Scene */}
+                <RemedyVisual remedy={remedy} />
+
+                {/* 2. Title + Category Chip */}
+                <div className="flex items-start justify-between gap-2 mb-3">
+                  <h4 className="font-bold text-sm text-[#2A2150] flex items-center gap-1.5">
+                    {isAlert && <AlertTriangle className="w-4 h-4 text-[#BE123C] shrink-0" />}
                     {remedy.title}
                   </h4>
-                  <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 shrink-0">
+                  <span
+                    className={`text-[10px] font-semibold px-2.5 py-0.5 rounded-full shrink-0 border ${
+                      categoryChipStyles[remedy.category] || categoryChipStyles.Mudra
+                    }`}
+                  >
                     {remedy.category}
                   </span>
                 </div>
 
-                <ul className="space-y-1.5 text-xs text-slate-300 list-disc pl-4 mb-3">
+                {/* 3. Synced Numbered Step List */}
+                <ul className={`tp-steps tp-steps-${stepCount} space-y-1 text-xs mb-3`}>
                   {remedy.steps?.map((step, i) => (
-                    <li key={i}>{step}</li>
+                    <li key={i} className="tp-step" style={{ '--i': i }}>
+                      <span>{step}</span>
+                    </li>
                   ))}
                 </ul>
 
+                {/* 4. Duration Pill */}
                 {remedy.durationMins > 0 && (
-                  <p className="text-[11px] text-teal-400 flex items-center gap-1">
+                  <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#6D4AE0] bg-[#F6F0FF] border border-[#6D4AE0]/18 px-3 py-1 rounded-full">
                     <Clock className="w-3 h-3" /> Recommended duration: {remedy.durationMins} mins
                   </p>
                 )}
@@ -1706,10 +3151,13 @@ export default function ReliefReport({ report }) {
       </div>
 
       {/* Medical Disclaimer */}
-      <div className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] text-slate-400">
-        <ShieldAlert className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" />
+      <div
+        className="flex items-start gap-2.5 p-3.5 rounded-[16px] border border-[#6D4AE0]/18 text-[11px] text-[#5A5280]"
+        style={{ background: 'rgba(246, 240, 255, 0.85)' }}
+      >
+        <ShieldAlert className="w-4 h-4 text-[#6D4AE0] shrink-0 mt-0.5" />
         <p>
-          <strong>Wellness Screening Aid Only:</strong> This report estimates vocal strain and
+          <strong className="text-[#2A2150]">Wellness Screening Aid Only:</strong> This report estimates vocal strain and
           visible neck contour—it is not a medical diagnosis. Never change thyroid medication
           without consulting an Endocrinologist or ENT specialist.
         </p>
@@ -1784,11 +3232,11 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
         const canvas = canvasRef.current;
         if (canvas) {
           const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#020617';
+          ctx.fillStyle = '#F6F0FF';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
 
           ctx.lineWidth = 2;
-          ctx.strokeStyle = '#2dd4bf';
+          ctx.strokeStyle = '#8B6CF6';
           ctx.beginPath();
 
           const sliceWidth = canvas.width / timeData.length;
@@ -1879,36 +3327,39 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
   };
 
   return (
-    <div className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6">
-      <div className="flex items-center justify-between mb-3">
+    <div className="tp-card tp-card-hover p-[26px]">
+      <div className="flex items-center justify-between mb-3 gap-2">
         <div>
-          <h2 className="text-lg font-semibold text-white flex items-center gap-2">
-            <Mic className="w-5 h-5 text-teal-400" />
+          <h2 className="text-[18px] font-semibold text-[#2A2150] flex items-center gap-2">
+            <Mic className="w-5 h-5 text-[#6D4AE0] shrink-0" />
             Step 1: Voice Strain Check
           </h2>
-          <p className="text-xs text-slate-400 mt-0.5">
+          <p className="text-[14px] text-[#5A5280] mt-1">
             Click record and hold a steady &ldquo;Ahhhh&rdquo; sound for 5 seconds.
           </p>
         </div>
         {voiceMetrics && !isRecording && (
-          <span className="flex items-center gap-1 text-xs font-medium text-teal-400 bg-teal-500/10 border border-teal-500/30 px-2.5 py-1 rounded-full">
+          <span className="flex items-center gap-1 text-xs font-semibold text-[#047857] bg-[#D1FAE5] border border-[#A7F3D0] px-3 py-1 rounded-full shrink-0 tp-pop">
             <CheckCircle2 className="w-3.5 h-3.5" /> Captured
           </span>
         )}
       </div>
 
       {/* Live Waveform Canvas */}
-      <div className="relative rounded-xl overflow-hidden border border-slate-800 bg-slate-950 mb-4">
+      <div
+        className="relative rounded-[16px] overflow-hidden mb-4 border border-[#6D4AE0]/18"
+        style={{ background: 'rgba(246, 240, 255, 0.85)' }}
+      >
         <canvas ref={canvasRef} width={600} height={110} className="w-full h-28 block" />
         {isRecording && (
-          <div className="absolute top-2 right-3 bg-red-500/20 border border-red-500/40 text-red-400 text-xs font-semibold px-2.5 py-1 rounded-full animate-pulse">
+          <div className="absolute top-2.5 right-3 bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs font-semibold px-3 py-1 rounded-full shadow-xs animate-pulse">
             Recording... {countdown}s
           </div>
         )}
       </div>
 
       {error && (
-        <div className="mb-4 p-2.5 rounded-lg bg-red-500/10 border border-red-500/30 text-red-400 text-xs">
+        <div className="mb-4 p-3 rounded-[12px] bg-[#FFE4E6] border border-[#FECDD3] text-[#BE123C] text-xs tp-field-enter">
           {error}
         </div>
       )}
@@ -1916,40 +3367,68 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
       {/* Controls */}
       <div className="flex items-center gap-3">
         {!isRecording ? (
-          <button
-            type="button"
-            onClick={startRecording}
-            className="flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
-          >
-            {voiceMetrics ? <RotateCcw className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
-            {voiceMetrics ? 'Re-record Voice' : 'Start 5s Voice Check'}
-          </button>
+          <div className="flex items-center gap-3">
+            <div className="relative inline-flex items-center justify-center">
+              <span
+                aria-hidden="true"
+                className="tp-ring absolute inset-0 rounded-full pointer-events-none"
+                style={{ background: '#6D4AE0' }}
+              />
+              <button
+                type="button"
+                onClick={startRecording}
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.30)',
+                }}
+                className="relative w-12 h-12 rounded-full flex items-center justify-center text-white hover:brightness-105 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+              >
+                {voiceMetrics ? <RotateCcw className="w-5 h-5" /> : <Mic className="w-5 h-5" />}
+              </button>
+            </div>
+            <span className="text-sm font-semibold text-[#2A2150]">
+              {voiceMetrics ? 'Re-record Voice' : 'Start 5s Voice Check'}
+            </span>
+          </div>
         ) : (
-          <button
-            type="button"
-            onClick={finishRecording}
-            className="flex items-center gap-2 bg-red-500 hover:bg-red-400 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition cursor-pointer"
-          >
-            <Square className="w-4 h-4" />
-            Stop Early
-          </button>
+          <div className="flex items-center gap-3">
+            <div className="relative inline-flex items-center justify-center">
+              <span
+                aria-hidden="true"
+                className="tp-ring absolute inset-0 rounded-full pointer-events-none"
+                style={{ background: '#6D4AE0' }}
+              />
+              <button
+                type="button"
+                onClick={finishRecording}
+                style={{
+                  background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                  boxShadow: '0 8px 18px rgba(109, 74, 224, 0.30)',
+                }}
+                className="relative w-12 h-12 rounded-full flex items-center justify-center text-white hover:brightness-105 active:scale-[0.97] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
+              >
+                <Square className="w-4 h-4" />
+              </button>
+            </div>
+            <span className="text-sm font-semibold text-[#BE123C]">Stop Early</span>
+          </div>
         )}
       </div>
 
       {/* Extracted Metrics Preview */}
       {voiceMetrics && !isRecording && (
-        <div className="grid grid-cols-3 gap-3 mt-4 pt-4 border-t border-slate-800">
-          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
-            <p className="text-[11px] text-slate-400">Avg Pitch</p>
-            <p className="text-base font-bold text-white">{voiceMetrics.avgPitch} Hz</p>
+        <div className="grid grid-cols-3 gap-3 mt-4 pt-4 border-t border-[#6D4AE0]/18">
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Avg Pitch</p>
+            <p className="text-base font-bold text-[#2A2150] mt-0.5">{voiceMetrics.avgPitch} Hz</p>
           </div>
-          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
-            <p className="text-[11px] text-slate-400">Pitch Wobble</p>
-            <p className="text-base font-bold text-white">±{voiceMetrics.pitchVariance} Hz</p>
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Pitch Wobble</p>
+            <p className="text-base font-bold text-[#2A2150] mt-0.5">±{voiceMetrics.pitchVariance} Hz</p>
           </div>
-          <div className="bg-slate-950/70 rounded-lg p-3 border border-slate-800/80">
-            <p className="text-[11px] text-slate-400">Vocal Strain Score</p>
-            <p className="text-base font-bold text-teal-400">{voiceMetrics.voiceScore} / 100</p>
+          <div className="bg-white/90 rounded-[12px] p-3 border border-[#6D4AE0]/18">
+            <p className="text-[11px] font-medium text-[#5A5280]">Vocal Strain Score</p>
+            <p className="text-base font-bold text-[#6D4AE0] mt-0.5">{voiceMetrics.voiceScore} / 100</p>
           </div>
         </div>
       )}
@@ -1958,28 +3437,781 @@ export default function VoiceDetector({ onVoiceComplete, voiceMetrics }) {
 }
 </file>
 
-<file path="server/index.js">
-const express = require('express');
-const cors = require('cors');
-require('dotenv').config();
-const connectDB = require('./config/db');
+<file path="client/src/index.css">
+@import "tailwindcss";
 
-const app = express();
-connectDB();
+@theme {
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --color-ink: #2A2150;
+  --color-muted: #5A5280;
+  --color-accent: #6D4AE0;
+  --color-accent-2: #A23FB8;
+  --color-pair-a: #8B6CF6;
+  --color-pair-b: #E879B9;
+  --color-peach: #FFD9A8;
+  --color-lavender-panel: #F6F0FF;
+}
 
-app.use(cors());
-app.use(express.json({ limit: '10mb' }));
+:root {
+  --tp-ink: #2A2150;
+  --tp-muted: #5A5280;
+  --tp-accent: #6D4AE0;
+  --tp-accent-2: #A23FB8;
+  --tp-grad: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  --tp-pair-grad: linear-gradient(135deg, #8B6CF6, #E879B9);
+  --tp-shadow-primary: rgba(109, 74, 224, 0.30);
+  --tp-shadow-card: 0 18px 44px rgba(109, 74, 224, 0.14);
+  --tp-hairline: rgba(109, 74, 224, 0.18);
+  --tp-panel-tint: rgba(246, 240, 255, 0.85);
+  --tp-focus-ring: 0 0 0 4px rgba(109, 74, 224, 0.15);
+}
 
-app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'ThyroPulse API is running' });
-});
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
 
-app.use('/api/auth', require('./routes/auth'));
-app.use('/api/assessment', require('./routes/assessment'));
-app.use('/api/cycles', require('./routes/cycles'));
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FBF5FF 0%, #FFF1F6 55%, #FFF6EC 100%);
+    background-attachment: fixed;
+    color: #2A2150;
+    font-family: "Manrope", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 
-const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+  ::selection {
+    background-color: #D7B8FF;
+    color: #2A2150;
+  }
+
+  input[type="date"],
+  select {
+    color-scheme: light;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(246, 240, 255, 0.7);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(139, 108, 246, 0.38);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(109, 74, 224, 0.62);
+  }
+}
+
+/* =========================================================
+   Lavender Dawn Background & Mockup Animations (Section 4c)
+   ========================================================= */
+.tp-o {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: .75;
+}
+.tp-o1 { animation: tp-f1 14s ease-in-out infinite alternate; }
+.tp-o2 { animation: tp-f2 18s ease-in-out infinite alternate; }
+.tp-o3 { animation: tp-f3 22s ease-in-out infinite alternate; }
+@keyframes tp-f1 { to { transform: translate(140px, 90px) scale(1.2); } }
+@keyframes tp-f2 { to { transform: translate(-160px, 70px) scale(.85); } }
+@keyframes tp-f3 { to { transform: translate(90px, -100px) scale(1.15); } }
+
+.tp-yg { animation: tp-yf 9s ease-in-out infinite alternate; }
+@keyframes tp-yf { to { transform: translateY(-16px); } }
+
+.tp-hl { animation: tp-hp 5s ease-in-out infinite alternate; }
+@keyframes tp-hp { to { transform: scale(1.14); opacity: .7; } }
+
+.tp-ch {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-chp 3.2s ease-in-out infinite alternate;
+}
+@keyframes tp-chp {
+  from { transform: scale(.85); opacity: .35; }
+  to { transform: scale(1.25); opacity: .8; }
+}
+
+.tp-fl { animation: tp-fw 1.4s linear infinite; }
+@keyframes tp-fw { to { stroke-dashoffset: -28; } }
+
+.tp-ring { animation: tp-rg 2.4s ease-out infinite; }
+@keyframes tp-rg {
+  0% { transform: scale(.85); opacity: .55; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+
+.tp-sc { animation: tp-sn 3.2s ease-in-out infinite alternate; }
+@keyframes tp-sn {
+  from { top: 0; }
+  to { top: calc(100% - 3px); }
+}
+
+.tp-sh { animation: tp-shm 3.5s ease-in-out infinite; }
+@keyframes tp-shm {
+  0% { transform: translateX(-120%); }
+  60%, 100% { transform: translateX(320%); }
+}
+
+.tp-br {
+  animation: tp-br 6s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+@keyframes tp-br { to { transform: scale(1.06) rotate(1.5deg); } }
+
+.tp-sec {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sec 4s ease-out infinite;
+}
+@keyframes tp-sec {
+  0% { transform: scale(.7); opacity: .6; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+.tp-bob { animation: tp-bob 7s ease-in-out infinite alternate; }
+@keyframes tp-bob { to { transform: translateY(-14px) rotate(3deg); } }
+
+.tp-helix { animation: tp-hx 10s linear infinite; }
+@keyframes tp-hx { to { transform: translateY(-240px); } }
+
+.tp-ecg {
+  stroke-dasharray: 260 940;
+  animation: tp-ec 5s linear infinite;
+}
+@keyframes tp-ec {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1200; }
+}
+
+.tp-cell {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .8);
+  animation: tp-rs 20s linear infinite;
+}
+@keyframes tp-rs {
+  0% { transform: translate(0, 0); opacity: 0; }
+  10% { opacity: .6; }
+  90% { opacity: .5; }
+  100% { transform: translate(30px, -900px); opacity: 0; }
+}
+
+.tp-dot { animation: tp-dp 2s ease-in-out infinite; }
+@keyframes tp-dp {
+  50% { transform: scale(1.6); opacity: .5; }
+}
+
+.tp-smil-static {
+  display: none;
+}
+
+/* =========================================================
+   CSS-Only :target Sign-in Modal (Section 3.3)
+   ========================================================= */
+[id] {
+  scroll-margin-top: 96px;
+}
+
+.tp-modal-wrap {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(42, 33, 80, .28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.tp-modal-wrap:target {
+  display: flex;
+}
+.tp-modal-backdrop {
+  position: absolute;
+  inset: 0;
+}
+.tp-modal {
+  position: relative;
+  width: min(440px, 100%);
+  max-height: 92vh;
+  overflow: auto;
+  background: rgba(255, 255, 255, .92);
+  border: 1px solid #fff;
+  border-radius: 28px;
+  padding: 34px;
+  box-shadow: 0 30px 70px rgba(42, 33, 80, .28);
+  animation: tp-mi .45s ease-out both;
+}
+@keyframes tp-mi {
+  from { opacity: 0; transform: translateY(14px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+.tp-modal-close {
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #5A5280;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+/* =========================================================
+   Lavender Dawn UI Surface & Interactive Tokens
+   ========================================================= */
+.tp-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+  box-shadow: 0 18px 44px rgba(109, 74, 224, 0.14);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.tp-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 54px rgba(109, 74, 224, 0.20);
+}
+
+.tp-btn-primary {
+  background: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(109, 74, 224, 0.30);
+  transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease, opacity 200ms ease;
+}
+.tp-btn-primary:not(:disabled):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 14px 30px rgba(109, 74, 224, 0.36);
+}
+.tp-btn-primary:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.tp-btn-outline {
+  background: #ffffff;
+  color: #6D4AE0;
+  border: 1px solid #6D4AE0;
+  border-radius: 12px;
+  min-height: 44px;
+  transition: transform 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+.tp-btn-outline:hover {
+  background: rgba(246, 240, 255, 0.9);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(109, 74, 224, 0.14);
+}
+.tp-btn-outline:active {
+  transform: scale(0.97);
+}
+
+.tp-input {
+  background: #ffffff;
+  border: 1px solid rgba(109, 74, 224, 0.18);
+  border-radius: 12px;
+  color: #2A2150;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.tp-input:focus {
+  outline: none;
+  border-color: #6D4AE0;
+  box-shadow: 0 0 0 4px rgba(109, 74, 224, 0.15);
+}
+
+/* View & Card Entrances */
+@keyframes tp-tab-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-tab-enter {
+  animation: tp-tab-up 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-auth-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.tp-auth-enter {
+  animation: tp-auth-in 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-fade-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-field-enter {
+  animation: tp-fade-in 240ms ease-out both;
+}
+
+@keyframes tp-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.tp-fade-up {
+  animation: tp-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-pop {
+  0% { opacity: 0; transform: scale(0.8); }
+  70% { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.tp-pop {
+  animation: tp-pop 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tp-bar-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.tp-bar-fill {
+  transform-origin: left center;
+  animation: tp-bar-fill 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* =========================================================
+   Relief Report Remedy Cards & Step List Sync (Section 6)
+   ========================================================= */
+.tp-remedy {
+  animation: tp-fade-up 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tp-remedy:hover * {
+  animation-play-state: paused;
+}
+
+.tp-steps {
+  counter-reset: tp-step;
+  list-style: none;
+  padding-left: 0;
+}
+
+.tp-step {
+  counter-increment: tp-step;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  color: #5A5280;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.tp-step::before {
+  content: counter(tp-step);
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #6D4AE0, #A23FB8);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  box-shadow: 0 4px 10px rgba(109, 74, 224, 0.25);
+}
+
+/* Highlight each step for 100/N % of the N*4s loop */
+@keyframes tp-glow-2 {
+  0%, 49% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  50%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-2 {
+  0%, 49% { transform: scale(1.1); }
+  50%, 100% { transform: scale(1); }
+}
+.tp-steps-2 .tp-step {
+  animation: tp-glow-2 8s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-2 .tp-step::before {
+  animation: tp-badge-2 8s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+@keyframes tp-glow-3 {
+  0%, 32.5% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  33.3%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-3 {
+  0%, 32.5% { transform: scale(1.1); }
+  33.3%, 100% { transform: scale(1); }
+}
+.tp-steps-3 .tp-step {
+  animation: tp-glow-3 12s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-3 .tp-step::before {
+  animation: tp-badge-3 12s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+@keyframes tp-glow-4 {
+  0%, 24.5% { background-color: rgba(109, 74, 224, 0.11); color: #2A2150; font-weight: 700; }
+  25%, 100% { background-color: transparent; color: #5A5280; font-weight: 500; }
+}
+@keyframes tp-badge-4 {
+  0%, 24.5% { transform: scale(1.1); }
+  25%, 100% { transform: scale(1); }
+}
+.tp-steps-4 .tp-step {
+  animation: tp-glow-4 16s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+.tp-steps-4 .tp-step::before {
+  animation: tp-badge-4 16s ease-in-out infinite both;
+  animation-delay: calc(var(--i, 0) * 4s);
+}
+
+/* =========================================================
+   RemedyVisual Scene Animations (Section 6.3)
+   ========================================================= */
+.tp-breath-orb {
+  transform-origin: center;
+  animation: tp-breath 8s ease-in-out infinite;
+}
+@keyframes tp-breath {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.18); opacity: 0.95; }
+}
+
+.tp-touch-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-tglow 1.6s ease-out infinite;
+}
+@keyframes tp-tglow {
+  0% { transform: scale(0.6); opacity: 0.7; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* Cross-fade phase labels/captions (2-phase = 8s, 3-phase = 12s) */
+@keyframes tp-p2-1 {
+  0%, 46% { opacity: 1; }
+  50%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes tp-p2-2 {
+  0%, 46% { opacity: 0; }
+  50%, 96% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes tp-p3-1 {
+  0%, 30% { opacity: 1; }
+  34%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes tp-p3-2 {
+  0%, 30% { opacity: 0; }
+  34%, 63% { opacity: 1; }
+  67%, 100% { opacity: 0; }
+}
+@keyframes tp-p3-3 {
+  0%, 63% { opacity: 0; }
+  67%, 96% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.tp-p2-1 { animation: tp-p2-1 8s ease-in-out infinite; }
+.tp-p2-2 { animation: tp-p2-2 8s ease-in-out infinite; }
+.tp-p3-1 { animation: tp-p3-1 12s ease-in-out infinite; }
+.tp-p3-2 { animation: tp-p3-2 12s ease-in-out infinite; }
+.tp-p3-3 { animation: tp-p3-3 12s ease-in-out infinite; }
+
+/* Shankh Mudra (12s) */
+.tp-sk-rhand {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sk-rhand 12s ease-in-out infinite;
+}
+@keyframes tp-sk-rhand {
+  0% { transform: translateX(42px); opacity: 0.4; }
+  12%, 62% { transform: translateX(0); opacity: 1; }
+  72%, 96% { transform: translate(0, -10px); opacity: 1; }
+  100% { transform: translateX(42px); opacity: 0.4; }
+}
+.tp-sk-fingers {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: tp-sk-fingers 12s ease-in-out infinite;
+}
+@keyframes tp-sk-fingers {
+  0%, 8% { transform: rotate(22deg) scaleX(0.95); }
+  20%, 92% { transform: rotate(0deg) scaleX(1); }
+  100% { transform: rotate(22deg) scaleX(0.95); }
+}
+.tp-sk-mid {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-sk-mid 12s ease-in-out infinite;
+}
+@keyframes tp-sk-mid {
+  0%, 32% { transform: translateY(14px) scaleY(0.65); }
+  42%, 92% { transform: translateY(0) scaleY(1); }
+  100% { transform: translateY(14px) scaleY(0.65); }
+}
+.tp-sk-rthumb {
+  transform-box: fill-box;
+  transform-origin: 10% 80%;
+  animation: tp-sk-rthumb 12s ease-in-out infinite;
+}
+@keyframes tp-sk-rthumb {
+  0%, 32% { transform: rotate(28deg); }
+  44%, 92% { transform: rotate(0deg); }
+  100% { transform: rotate(28deg); }
+}
+.tp-sk-hands {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tp-sk-hands 12s ease-in-out infinite;
+}
+@keyframes tp-sk-hands {
+  0%, 64% { transform: translateY(4px); }
+  74%, 94% { transform: translateY(-10px); }
+  100% { transform: translateY(4px); }
+}
+
+/* Udana Vayu Mudra (12s) */
+.tp-ud-f1 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out infinite;
+}
+.tp-ud-f2 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out 0.3s infinite;
+}
+.tp-ud-f3 {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: tp-ud-curl 12s ease-in-out 0.6s infinite;
+}
+@keyframes tp-ud-curl {
+  0%, 6% { transform: rotate(0deg) scaleY(1); }
+  18%, 90% { transform: rotate(34deg) translate(8px, 14px) scaleY(0.72); }
+  100% { transform: rotate(0deg) scaleY(1); }
+}
+
+/* Hydration (8s) */
+.tp-hy-glass {
+  transform-box: fill-box;
+  transform-origin: 70% 80%;
+  animation: tp-hy-tilt 8s ease-in-out infinite;
+}
+@keyframes tp-hy-tilt {
+  0%, 16% { transform: rotate(0deg) translate(0, 0); }
+  26%, 44% { transform: rotate(-28deg) translate(-10px, -6px); }
+  52%, 100% { transform: rotate(0deg) translate(0, 0); }
+}
+.tp-hy-water {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: tp-hy-level 8s ease-in-out infinite;
+}
+@keyframes tp-hy-level {
+  0% { transform: scaleY(0.35); }
+  16% { transform: scaleY(1); }
+  44% { transform: scaleY(0.45); }
+  100% { transform: scaleY(0.95); }
+}
+.tp-slash-draw {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: tp-slash 8s ease-in-out infinite;
+}
+@keyframes tp-slash {
+  0%, 50% { stroke-dashoffset: 80; }
+  64%, 95% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 80; }
+}
+
+/* Gargle & Tea (8s) */
+.tp-salt-drop {
+  animation: tp-salt 4s ease-in infinite;
+}
+@keyframes tp-salt {
+  0% { transform: translateY(-18px); opacity: 0; }
+  25% { opacity: 1; }
+  80% { transform: translateY(20px); opacity: 0.9; }
+  100% { transform: translateY(24px); opacity: 0; }
+}
+.tp-bubble {
+  animation: tp-bub 2.2s ease-out infinite;
+}
+@keyframes tp-bub {
+  0% { transform: translateY(6px) scale(0.7); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: translateY(-16px) scale(1.2); opacity: 0; }
+}
+
+/* Steam & Vocal Rest (12s) */
+.tp-wisp {
+  stroke-dasharray: 48;
+  animation: tp-wisp 3s ease-in-out infinite;
+}
+@keyframes tp-wisp {
+  0% { stroke-dashoffset: 48; transform: translateY(6px); opacity: 0; }
+  45% { stroke-dashoffset: 0; opacity: 0.85; }
+  100% { stroke-dashoffset: -48; transform: translateY(-12px); opacity: 0; }
+}
+.tp-compress-glow {
+  animation: tp-cglow 2.6s ease-in-out infinite;
+}
+@keyframes tp-cglow {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+/* Clinic Visit (8s, <1Hz calm pulse) */
+.tp-cal-dot1 { animation: tp-cdot 8s ease-in-out 0s infinite; }
+.tp-cal-dot2 { animation: tp-cdot 8s ease-in-out 0.6s infinite; }
+.tp-cal-dot3 { animation: tp-cdot 8s ease-in-out 1.2s infinite; }
+@keyframes tp-cdot {
+  0%, 48% { opacity: 0.25; transform: scale(0.85); }
+  56%, 92% { opacity: 1; transform: scale(1.15); }
+  100% { opacity: 0.25; transform: scale(0.85); }
+}
+
+/* =========================================================
+   Reduced Motion Accessibility (Sections 4c & 6.5)
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .tp-o,
+  .tp-yg,
+  .tp-hl,
+  .tp-ch,
+  .tp-fl,
+  .tp-dot,
+  .tp-modal,
+  .tp-ring,
+  .tp-sc,
+  .tp-sh,
+  .tp-br,
+  .tp-sec,
+  .tp-bob,
+  .tp-helix,
+  .tp-ecg,
+  .tp-cell,
+  .tp-tab-enter,
+  .tp-auth-enter,
+  .tp-field-enter,
+  .tp-fade-up,
+  .tp-pop,
+  .tp-bar-fill,
+  .tp-remedy,
+  .tp-breath-orb,
+  .tp-touch-glow,
+  .tp-p2-1,
+  .tp-p2-2,
+  .tp-p3-1,
+  .tp-p3-2,
+  .tp-p3-3,
+  .tp-sk-rhand,
+  .tp-sk-fingers,
+  .tp-sk-mid,
+  .tp-sk-rthumb,
+  .tp-sk-hands,
+  .tp-ud-f1,
+  .tp-ud-f2,
+  .tp-ud-f3,
+  .tp-hy-glass,
+  .tp-hy-water,
+  .tp-slash-draw,
+  .tp-salt-drop,
+  .tp-bubble,
+  .tp-wisp,
+  .tp-compress-glow,
+  .tp-cal-dot1,
+  .tp-cal-dot2,
+  .tp-cal-dot3,
+  .tp-steps-2 .tp-step,
+  .tp-steps-2 .tp-step::before,
+  .tp-steps-3 .tp-step,
+  .tp-steps-3 .tp-step::before,
+  .tp-steps-4 .tp-step,
+  .tp-steps-4 .tp-step::before {
+    animation: none !important;
+  }
+
+  .tp-card-hover:hover {
+    transform: none;
+  }
+
+  /* Leave step list un-highlighted */
+  .tp-step {
+    background-color: transparent !important;
+    color: #5A5280 !important;
+    font-weight: 500 !important;
+  }
+
+  /* Show final completed pose in RemedyVisual */
+  .tp-rm-hide {
+    opacity: 0 !important;
+  }
+  .tp-rm-final {
+    opacity: 1 !important;
+  }
+  .tp-slash-draw {
+    stroke-dashoffset: 0 !important;
+  }
+
+  /* Freeze SMIL animateMotion dots in static positions */
+  .tp-smil-dot {
+    display: none !important;
+  }
+  .tp-smil-static {
+    display: inline !important;
+  }
+}
+</file>
+
+<file path="client/index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FBF5FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>ThyroPulse</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
 </file>
 
 <file path="client/src/App.jsx">
@@ -1992,6 +4224,7 @@ import VoiceDetector from './components/VoiceDetector';
 import { useState } from 'react';
 import { Activity, Mic, Calendar, History, LogOut } from 'lucide-react';
 import AuthForm from './components/AuthForm';
+import BackgroundScene from './components/BackgroundScene';
 
 export default function App() {
   const [user, setUser] = useState(() => {
@@ -2037,37 +4270,75 @@ const handleAnalyze = async () => {
   ];
 
   return (
-    <div className="min-h-screen bg-[#090d16] text-slate-100">
+    <div
+      className="min-h-screen relative overflow-x-hidden text-[#2A2150]"
+      style={{ background: 'linear-gradient(135deg,#FBF5FF 0%,#FFF1F6 55%,#FFF6EC 100%)', backgroundAttachment: 'fixed' }}
+    >
+      <BackgroundScene />
+
       {/* Top Navbar */}
-      <header className="border-b border-slate-800 bg-slate-900/70 backdrop-blur sticky top-0 z-10">
-        <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Activity className="w-6 h-6 text-teal-400" />
-            <span className="font-bold text-lg tracking-tight">ThyroPulse</span>
+      <header
+        className="sticky top-0 z-20 backdrop-blur-md"
+        style={{
+          height: 72,
+          background: 'rgba(255, 255, 255, 0.72)',
+          borderBottom: '1px solid rgba(109, 74, 224, 0.18)',
+        }}
+      >
+        <div className="max-w-5xl mx-auto px-4 h-full flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span
+              className="w-[38px] h-[38px] rounded-[12px] flex items-center justify-center shrink-0"
+              style={{
+                background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                boxShadow: '0 8px 20px rgba(109, 74, 224, 0.30)',
+              }}
+            >
+              <Activity className="w-5 h-5 text-white" />
+            </span>
+            <span className="font-bold text-[20px] tracking-[-0.01em] text-[#2A2150]">
+              ThyroPulse
+            </span>
           </div>
 
-          <nav className="flex items-center gap-1">
+          <nav
+            className="flex items-center gap-1"
+            style={{
+              padding: 5,
+              borderRadius: 999,
+              background: 'rgba(255, 255, 255, 0.65)',
+              border: '1px solid rgba(109, 74, 224, 0.18)',
+            }}
+          >
             {tabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
                 onClick={() => setActiveTab(id)}
-                className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition cursor-pointer ${
+                style={
                   activeTab === id
-                    ? 'bg-teal-500/15 text-teal-400 border border-teal-500/30'
-                    : 'text-slate-400 hover:text-white hover:bg-slate-800/60'
+                    ? {
+                        background: 'linear-gradient(135deg, #6D4AE0, #A23FB8)',
+                        boxShadow: '0 6px 16px rgba(109, 74, 224, 0.30)',
+                      }
+                    : undefined
+                }
+                className={`flex items-center gap-2 px-[14px] sm:px-[18px] py-[9px] min-h-[44px] sm:min-h-0 rounded-full text-[14px] transition-all duration-250 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0] ${
+                  activeTab === id
+                    ? 'text-white font-semibold'
+                    : 'text-[#5A5280] font-medium bg-transparent hover:text-[#2A2150] hover:bg-white/60'
                 }`}
               >
-                <Icon className="w-4 h-4" />
+                <Icon className="w-4 h-4 shrink-0" />
                 <span className="hidden sm:inline">{label}</span>
               </button>
             ))}
           </nav>
 
           <div className="flex items-center gap-3">
-            <span className="text-xs text-slate-400 hidden md:inline">Hi, {user.name}</span>
+            <span className="text-[13px] font-medium text-[#5A5280] hidden md:inline">Hi, {user.name}</span>
             <button
               onClick={handleLogout}
-              className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-red-400 px-2.5 py-1.5 rounded-lg border border-slate-800 hover:border-red-500/30 transition cursor-pointer"
+              className="flex items-center gap-1.5 text-xs font-medium text-[#5A5280] hover:text-[#BE123C] bg-white/70 hover:bg-[#FFE4E6]/80 px-3 min-h-[44px] rounded-[10px] border border-[#6D4AE0]/18 hover:border-[#FECDD3] transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0]"
             >
               <LogOut className="w-3.5 h-3.5" />
               Logout
@@ -2077,9 +4348,9 @@ const handleAnalyze = async () => {
       </header>
 
       {/* Main Content Area */}
-      <main className="max-w-5xl mx-auto px-4 py-8">
+      <main className="relative z-10 max-w-5xl mx-auto px-4 py-8">
         {activeTab === 'check' && (
-  <div className="space-y-6">
+  <div className="space-y-6 tp-tab-enter">
     <div className="grid lg:grid-cols-2 gap-6">
       <VoiceDetector
         voiceMetrics={voiceMetrics}
@@ -2096,17 +4367,46 @@ const handleAnalyze = async () => {
         type="button"
         disabled={(!voiceMetrics && !cameraResult) || analyzing}
         onClick={handleAnalyze}
-        className="bg-teal-500 hover:bg-teal-400 disabled:opacity-40 text-slate-950 font-bold px-8 py-3 rounded-xl shadow-lg transition cursor-pointer"
+        style={{
+          padding: '16px 36px',
+          borderRadius: 16,
+          boxShadow: '0 14px 30px rgba(109, 74, 224, 0.30)',
+        }}
+        className={`tp-btn-primary relative overflow-hidden min-h-[52px] text-[16px] font-bold text-white disabled:opacity-40 disabled:cursor-not-allowed disabled:[&_.tp-sh]:hidden cursor-pointer focus-visible:outline-2 focus-visible:outline-[#6D4AE0] ${
+          analyzing ? 'animate-pulse' : ''
+        }`}
       >
-        {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+        <span
+          aria-hidden="true"
+          className="absolute inset-0 pointer-events-none overflow-hidden rounded-[16px]"
+          style={{ transform: 'skewX(-20deg)' }}
+        >
+          <span
+            className="tp-sh block h-full w-[60px]"
+            style={{
+              background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent)',
+            }}
+          />
+        </span>
+        <span className="relative z-10">
+          {analyzing ? 'Analyzing Signals...' : 'Analyze & Get Instant Relief Plan'}
+        </span>
       </button>
     </div>
 
     <ReliefReport report={report} />
   </div>
 )}
-        {activeTab === 'cycles' && <CycleTracker />}
-{activeTab === 'history' && <HistoryPanel />}
+        {activeTab === 'cycles' && (
+          <div className="tp-tab-enter">
+            <CycleTracker />
+          </div>
+        )}
+{activeTab === 'history' && (
+          <div className="tp-tab-enter">
+            <HistoryPanel />
+          </div>
+        )}
       </main>
     </div>
   );

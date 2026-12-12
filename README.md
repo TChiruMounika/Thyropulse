@@ -22,3 +22,12 @@ cd server
 npm install
 node seedRemedies.js
 npm run dev
+```
+
+## Landing hero
+The logged-out landing hero (`client/src/components/hero/HeroParticles.jsx`) pairs a `#140B33` deep plum-night backdrop with a zero-dependency 2D canvas particle morph engine (`ParticleMorphCanvas.jsx`). On a seamless 14-second `requestAnimationFrame` loop, up to 9,000 depth-sorted particles (3,500 on mobile/low-core devices) drift with periodic trigonometric orbits and morph between five offscreen-sampled shapes (`THYROID`, `VOICE`, `CYCLE`, `LEAF`, `PULSE`) using `Float32Array` buffers, additive blending, and a downscaled bloom pass. It automatically pauses when hidden or off-screen, auto-degrades particle count if frame times exceed 24 ms, and renders a static `THYROID` frame when `prefers-reduced-motion: reduce` is enabled.
+
+### Adding a new shape
+1. Add a new drawer function to `SHAPE_DRAWERS` and keyframe entries (`[startSec, endSec, fromKey, toKey]`) to `HERO_KEYFRAMES` in `client/src/components/hero/shapes.js`.
+2. Register the shape key in `SHAPE_KEYS` in `client/src/components/hero/ParticleMorphCanvas.jsx`.
+
